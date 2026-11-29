@@ -5,8 +5,10 @@
  ],
  "terms": {
   "국민연금": {
-   "at": "2026-11-22",
-   "added": [],
+   "at": "2026-11-30",
+   "added": [
+    "국민연금 환급"
+   ],
    "measured": 4,
    "withVolume": 4
   },
@@ -17,7 +19,7 @@
    "withVolume": 8
   },
   "기초연금": {
-   "at": "2026-11-23",
+   "at": "2026-11-30",
    "added": [],
    "measured": 2,
    "withVolume": 2
@@ -29,7 +31,7 @@
    "withVolume": 2
   },
   "최저임금": {
-   "at": "2026-11-23",
+   "at": "2026-11-30",
    "added": [],
    "measured": 3,
    "withVolume": 3
@@ -41,16 +43,16 @@
    "withVolume": 5
   },
   "청년월세": {
-   "at": "2026-11-23",
+   "at": "2026-11-30",
    "added": [],
    "measured": 2,
    "withVolume": 2
   },
   "전입신고": {
-   "at": "2026-11-20",
+   "at": "2026-11-30",
    "added": [],
-   "measured": 3,
-   "withVolume": 3
+   "measured": 2,
+   "withVolume": 2
   },
   "여권 재발급": {
    "at": "2026-11-29",
@@ -119,8 +121,10 @@
    "manual": true
   },
   "전세보증보험": {
-   "at": "2026-11-20",
-   "added": [],
+   "at": "2026-11-30",
+   "added": [
+    "전세보증보험 연장"
+   ],
    "measured": 2,
    "withVolume": 2
   },
