@@ -25,7 +25,7 @@
    "withVolume": 2
   },
   "주휴수당": {
-   "at": "2026-11-22",
+   "at": "2026-12-01",
    "added": [],
    "measured": 2,
    "withVolume": 2
@@ -149,10 +149,10 @@
    "withVolume": 2
   },
   "종합소득세": {
-   "at": "2026-11-21",
+   "at": "2026-12-01",
    "added": [],
-   "measured": 2,
-   "withVolume": 2
+   "measured": 3,
+   "withVolume": 3
   },
   "연말정산": {
    "at": "2026-11-25",
@@ -169,7 +169,7 @@
    "withVolume": 2
   },
   "부가세 신고": {
-   "at": "2026-11-24",
+   "at": "2026-12-01",
    "added": [],
    "measured": 0,
    "withVolume": 0
@@ -241,7 +241,7 @@
    "withVolume": 2
   },
   "자동차세 연납": {
-   "at": "2026-11-24",
+   "at": "2026-12-01",
    "added": [],
    "measured": 1,
    "withVolume": 1
@@ -291,14 +291,10 @@
    "withVolume": 0
   },
   "햇살론": {
-   "at": "2026-11-24",
-   "added": [
-    "햇살론 특례",
-    "햇살론 대출자격",
-    "햇살론 대출 자격"
-   ],
-   "measured": 4,
-   "withVolume": 4
+   "at": "2026-12-01",
+   "added": [],
+   "measured": 1,
+   "withVolume": 1
   },
   "햇살론유스": {
    "at": "2026-11-28",
@@ -404,6 +400,12 @@
   },
   "고용보험료": {
    "at": "2026-11-26",
+   "added": [],
+   "measured": 0,
+   "withVolume": 0
+  },
+  "전기차 세액공제": {
+   "at": "2026-12-01",
    "added": [],
    "measured": 0,
    "withVolume": 0
