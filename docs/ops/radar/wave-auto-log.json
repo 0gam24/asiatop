@@ -143,7 +143,7 @@
    "withVolume": 1
   },
   "연금저축": {
-   "at": "2026-11-25",
+   "at": "2026-12-02",
    "added": [],
    "measured": 2,
    "withVolume": 2
@@ -155,12 +155,10 @@
    "withVolume": 3
   },
   "연말정산": {
-   "at": "2026-11-25",
-   "added": [
-    "연말정산 신청기간"
-   ],
-   "measured": 4,
-   "withVolume": 4
+   "at": "2026-12-02",
+   "added": [],
+   "measured": 5,
+   "withVolume": 5
   },
   "실손보험": {
    "at": "2026-11-26",
@@ -235,7 +233,7 @@
    "withVolume": 2
   },
   "자녀장려금": {
-   "at": "2026-11-25",
+   "at": "2026-12-02",
    "added": [],
    "measured": 2,
    "withVolume": 2
@@ -247,10 +245,10 @@
    "withVolume": 1
   },
   "재산세": {
-   "at": "2026-11-25",
+   "at": "2026-12-02",
    "added": [],
-   "measured": 3,
-   "withVolume": 3
+   "measured": 2,
+   "withVolume": 2
   },
   "전세사기": {
    "at": "2026-11-26",
@@ -265,10 +263,8 @@
    "withVolume": 1
   },
   "종부세": {
-   "at": "2026-11-25",
-   "added": [
-    "종부세 고지서"
-   ],
+   "at": "2026-12-02",
+   "added": [],
    "measured": 6,
    "withVolume": 7
   },
@@ -409,6 +405,14 @@
    "added": [],
    "measured": 0,
    "withVolume": 0
+  },
+  "세이브택스 환급": {
+   "at": "2026-12-02",
+   "added": [
+    "세이브택스 환급 수수료"
+   ],
+   "measured": 1,
+   "withVolume": 1
   }
  }
 }
