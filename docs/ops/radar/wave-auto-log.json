@@ -105,10 +105,10 @@
    "withVolume": 2
   },
   "건강보험료": {
-   "at": "2026-11-27",
+   "at": "2026-12-04",
    "added": [],
    "measured": 6,
-   "withVolume": 7
+   "withVolume": 6
   },
   "근로장려금": {
    "at": "2026-11-28",
@@ -129,18 +129,16 @@
    "withVolume": 2
   },
   "청년미래적금": {
-   "at": "2026-11-27",
+   "at": "2026-12-04",
    "added": [],
-   "measured": 5,
-   "withVolume": 5
+   "measured": 6,
+   "withVolume": 7
   },
   "청년도약계좌": {
-   "at": "2026-11-20",
-   "added": [
-    "청년도약계좌 청년미래적금"
-   ],
-   "measured": 1,
-   "withVolume": 1
+   "at": "2026-12-04",
+   "added": [],
+   "measured": 0,
+   "withVolume": 0
   },
   "연금저축": {
    "at": "2026-12-02",
@@ -191,7 +189,7 @@
    "withVolume": 2
   },
   "버팀목전세자금대출": {
-   "at": "2026-11-23",
+   "at": "2026-12-04",
    "added": [],
    "measured": 1,
    "withVolume": 1
@@ -413,6 +411,18 @@
    ],
    "measured": 1,
    "withVolume": 1
+  },
+  "양도세": {
+   "at": "2026-12-04",
+   "added": [],
+   "measured": 2,
+   "withVolume": 2
+  },
+  "종부세 공제": {
+   "at": "2026-12-04",
+   "added": [],
+   "measured": 0,
+   "withVolume": 0
   }
  }
 }
