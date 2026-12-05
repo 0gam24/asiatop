@@ -79,7 +79,7 @@
    "withVolume": 1
   },
   "아동수당": {
-   "at": "2026-11-29",
+   "at": "2026-12-06",
    "added": [],
    "measured": 3,
    "withVolume": 3
@@ -97,12 +97,10 @@
    "manual": true
   },
   "청약통장": {
-   "at": "2026-11-23",
-   "added": [
-    "청약통장 해지방법"
-   ],
-   "measured": 2,
-   "withVolume": 2
+   "at": "2026-12-06",
+   "added": [],
+   "measured": 1,
+   "withVolume": 1
   },
   "건강보험료": {
    "at": "2026-12-04",
@@ -207,19 +205,19 @@
    "withVolume": 1
   },
   "신용점수 올리기": {
-   "at": "2026-11-24",
+   "at": "2026-12-06",
    "added": [],
    "measured": 0,
    "withVolume": 0
   },
   "실손보험 청구": {
-   "at": "2026-11-24",
+   "at": "2026-12-06",
    "added": [],
    "measured": 1,
    "withVolume": 1
   },
   "연차수당": {
-   "at": "2026-11-24",
+   "at": "2026-12-06",
    "added": [],
    "measured": 3,
    "withVolume": 3
@@ -255,10 +253,12 @@
    "withVolume": 1
   },
   "조기재취업수당": {
-   "at": "2026-11-27",
-   "added": [],
-   "measured": 1,
-   "withVolume": 1
+   "at": "2026-12-06",
+   "added": [
+    "조기재취업수당 금액"
+   ],
+   "measured": 2,
+   "withVolume": 2
   },
   "종부세": {
    "at": "2026-12-02",
