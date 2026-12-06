@@ -19,10 +19,10 @@
    "withVolume": 8
   },
   "기초연금": {
-   "at": "2026-11-30",
+   "at": "2026-12-07",
    "added": [],
-   "measured": 2,
-   "withVolume": 2
+   "measured": 1,
+   "withVolume": 1
   },
   "주휴수당": {
    "at": "2026-12-01",
@@ -71,9 +71,9 @@
    "manual": true
   },
   "본인부담상한제": {
-   "at": "2026-11-26",
+   "at": "2026-12-07",
    "added": [
-    "본인부담상한제 소득분위"
+    "본인부담상한제 실비"
    ],
    "measured": 1,
    "withVolume": 1
@@ -85,12 +85,13 @@
    "withVolume": 3
   },
   "부모급여": {
-   "at": "2026-11-26",
+   "at": "2026-12-07",
    "added": [
-    "부모급여 언제까지"
+    "부모급여 지급일",
+    "부모급여 지연"
    ],
-   "measured": 3,
-   "withVolume": 3
+   "measured": 4,
+   "withVolume": 4
   },
   "ISA": {
    "at": "2026-10-07",
@@ -157,7 +158,7 @@
    "withVolume": 5
   },
   "실손보험": {
-   "at": "2026-11-26",
+   "at": "2026-12-07",
    "added": [],
    "measured": 2,
    "withVolume": 2
@@ -223,7 +224,7 @@
    "withVolume": 3
   },
   "원천징수영수증": {
-   "at": "2026-11-25",
+   "at": "2026-12-07",
    "added": [],
    "measured": 2,
    "withVolume": 2
@@ -247,7 +248,7 @@
    "withVolume": 2
   },
   "전세사기": {
-   "at": "2026-11-26",
+   "at": "2026-12-07",
    "added": [],
    "measured": 1,
    "withVolume": 1

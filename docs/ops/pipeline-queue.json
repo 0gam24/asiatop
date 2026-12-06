@@ -9,7 +9,7 @@
   "hold 중 holdBy=pipeline 은 naver-pipeline.mjs 재측정에서 한 번 닫힌 항목이다. 다음 측정에서 열리면 proposed 로 돌아오고, 또 닫혀 있으면 rejected(21일 뒤 삭제). 운영자가 건 hold 는 파이프라인이 건드리지 않는다.",
   "hold 중 holdBy=sister 는 자매 사이트 awoo 주제(지자체 지원금·지역화폐·상품권 사용처·반값여행)라 naver-pipeline.mjs 가 뺀 항목이다(2026-09-30 운영자 결정). 다시 재지 않고 마지막 측정 21일 뒤 삭제된다. approved 인 awoo 주제는 상태를 두되 재측정을 멈추고 remeasureWarn 을 남긴다. sisterTop=N 은 웹문서 상위 N위에 자매 사이트가 있어 파이프라인이 autoPick 을 끈 표시다. 자매가 빠지면 autoPick 을 다시 계산하므로, 그런 항목을 확실히 막으려면 autoPick 대신 hold 나 rejected 로 둔다."
  ],
- "updatedAt": "2026-12-06",
+ "updatedAt": "2026-12-07",
  "measuredBy": "naver-pipeline.mjs (naver-scout·naver-ledger·naver-volume + 블로그·웹문서 제목 접미어, 지식iN 미사용 2026-10-16~) · naver-longtail.mjs (빈틈: 롱키워드 항목)",
  "anchor": "실업급여=100",
  "items": [
@@ -36,15 +36,15 @@
     "검색량 눈금 1.4"
    ],
    "condition": "실업급여 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 롱키워드 항목(앞말 \"실업급여\")",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
     "rel30": 1.4,
-    "ratio7": 0.97,
+    "ratio7": 0.91,
     "activeDays30": 30
    },
    "serp": {
     "rank": null,
-    "webDocCount": 263223,
+    "webDocCount": 261961,
     "openSlots": 8,
     "wallTop5": 1,
     "mainGovAbove": 1,
@@ -58,16 +58,16 @@
     "verdictT2": "open",
     "warn": [],
     "top10": [
-     "gov:1350.moel.go.kr",
-     "commercial:makewiselife.com",
      "commercial:benefits.moamoang.co.kr",
+     "commercial:makewiselife.com",
      "commercial:bizachieve.com",
+     "gov:1350.moel.go.kr",
      "commercial:bizachieve.com",
      "gov:1350.moel.go.kr",
      "commercial:findsemusa.com",
-     "commercial:tjinmoney.com",
+     "commercial:yellowit.co.kr",
      "commercial:gov.jjyu.co.kr",
-     "commercial:adbles.com"
+     "commercial:tjinmoney.com"
     ]
    },
    "ledger": {
@@ -117,14 +117,14 @@
     "검색량 눈금 1"
    ],
    "condition": "본인부담상한제 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 기존 본인부담상한제 글 1편과 세부 키워드 다르게. 선점 항목(주제 \"본인부담상한제\")",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
     "rel30": 1,
-    "ratio7": 1.03
+    "ratio7": 1.01
    },
    "serp": {
     "rank": null,
-    "webDocCount": 24611,
+    "webDocCount": 24288,
     "openSlots": 6,
     "wallTop5": 3,
     "mainGovAbove": 1,
@@ -132,7 +132,7 @@
     "toolAbove": 0,
     "fincoAbove": 0,
     "naverAbove": 0,
-    "newsWall": 1,
+    "newsWall": 2,
     "eyeOffset": null,
     "verdictT1": "open",
     "verdictT2": "open",
@@ -143,10 +143,10 @@
      "commercial:benefit.studygov.kr",
      "public:nhis.or.kr",
      "commercial:help.3o3.co.kr",
-     "commercial:benefits.moamoang.co.kr",
      "ugc:mway2.tistory.com",
      "public:nhis.or.kr",
      "commercial:cheerful24.com",
+     "commercial:benefits.moamoang.co.kr",
      "stale-commercial:moneyureka.com"
     ]
    },
@@ -180,15 +180,15 @@
     "검색 신호 없음(눈금·블로그 제목)"
    ],
    "condition": "ISA 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 롱키워드 항목(앞말 \"ISA 중도인출\")",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
     "rel30": 0,
-    "ratio7": 5.17,
+    "ratio7": 2.36,
     "activeDays30": 8
    },
    "serp": {
     "rank": null,
-    "webDocCount": 7335,
+    "webDocCount": 7141,
     "openSlots": 9,
     "wallTop5": 0,
     "mainGovAbove": 0,
@@ -211,7 +211,7 @@
      "commercial:ggotflower.com",
      "commercial:finance.monheca.com",
      "commercial:dglmoney.com",
-     "commercial:cboard.net"
+     "commercial:aff.hyunpost.com"
     ]
    },
    "ledger": {
@@ -258,18 +258,18 @@
     "빈자리 10",
     "상위 5 관공서·공단·도구 없음",
     "뉴스 벽 없음",
-    "웹문서 9932건",
+    "웹문서 9813건",
     "비슷한 우리 글 1편"
    ],
    "condition": "햇살론 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 기존 햇살론 글 9편과 세부 키워드 다르게. 선점 항목(주제 \"햇살론유스\")",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
     "rel30": 0.7,
-    "ratio7": 0.73
+    "ratio7": 0.74
    },
    "serp": {
     "rank": null,
-    "webDocCount": 9932,
+    "webDocCount": 9813,
     "openSlots": 10,
     "wallTop5": 0,
     "mainGovAbove": 0,
@@ -288,8 +288,8 @@
      "ugc:namu.wiki",
      "commercial:support99year.com",
      "commercial:2020yaer.com",
-     "commercial:seomin.kr",
      "commercial:infogov.kr",
+     "commercial:seomin.kr",
      "commercial:alohafive.com",
      "commercial:infogov.kr",
      "commercial:shinyoh.co.kr"
@@ -329,7 +329,7 @@
     "최근 7일 1.78배"
    ],
    "condition": "연차 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 롱키워드 항목(앞말 \"연차수당\")",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
     "rel30": 0.1,
     "ratio7": 1.78,
@@ -337,7 +337,7 @@
    },
    "serp": {
     "rank": null,
-    "webDocCount": 160993,
+    "webDocCount": 163220,
     "openSlots": 6,
     "wallTop5": 2,
     "mainGovAbove": 2,
@@ -355,9 +355,9 @@
      "commercial:yellowit.co.kr",
      "gov:1350.moel.go.kr",
      "ugc:gall.dcinside.com",
-     "commercial:lawtalknews.co.kr",
      "commercial:findsemusa.com",
      "gov:1350.moel.go.kr",
+     "commercial:lawtalknews.co.kr",
      "commercial:a-ha.io",
      "law:lawtalk.co.kr",
      "commercial:lawtalknews.co.kr"
@@ -409,14 +409,14 @@
     "검색량 눈금 3.3"
    ],
    "condition": "청년도약계좌 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 기존 청년도약계좌 글 6편과 세부 키워드 다르게. 선점 항목(주제 \"청년도약계좌\")",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
     "rel30": 3.3,
-    "ratio7": 0.88
+    "ratio7": 0.93
    },
    "serp": {
     "rank": null,
-    "webDocCount": 20950,
+    "webDocCount": 20914,
     "openSlots": 2,
     "wallTop5": 3,
     "mainGovAbove": 3,
@@ -467,24 +467,25 @@
    "addedBy": "wave-split",
    "wave": "햇살론",
    "addedAt": "2026-11-24",
-   "score": 70,
+   "score": 75,
    "label": "높음",
    "reasons": [
     "자리 열림",
     "3단어 이상",
     "빈자리 4",
+    "뉴스 벽 없음",
     "웹문서 15만건",
-    "검색량 눈금 5.5"
+    "검색량 눈금 5.4"
    ],
    "condition": "햇살론 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 기존 햇살론 글 9편과 세부 키워드 다르게. 선점 항목(주제 \"햇살론\")",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
-    "rel30": 5.5,
-    "ratio7": 0.93
+    "rel30": 5.4,
+    "ratio7": 0.94
    },
    "serp": {
     "rank": null,
-    "webDocCount": 154559,
+    "webDocCount": 152261,
     "openSlots": 4,
     "wallTop5": 3,
     "mainGovAbove": 0,
@@ -492,7 +493,7 @@
     "toolAbove": 0,
     "fincoAbove": 2,
     "naverAbove": 0,
-    "newsWall": 4,
+    "newsWall": 3,
     "eyeOffset": null,
     "verdictT1": "open",
     "verdictT2": "open",
@@ -501,11 +502,11 @@
      "public:koreg.or.kr",
      "finco:thekbank.co.kr",
      "public:fsb.or.kr",
-     "commercial:loandream.kr",
      "public:fsb.or.kr",
-     "ugc:namu.wiki",
+     "commercial:loandream.kr",
      "gov:bokgwon.go.kr",
      "commercial:infogov.kr",
+     "ugc:namu.wiki",
      "finco:banksalad.com",
      "ugc:namu.wiki"
     ]
@@ -544,14 +545,14 @@
     "검색량 눈금 1"
    ],
    "condition": "청약 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 기존 청약 글 16편과 세부 키워드 다르게. 선점 항목(주제 \"청약통장\")",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
     "rel30": 1,
-    "ratio7": 0.62
+    "ratio7": 0.63
    },
    "serp": {
     "rank": null,
-    "webDocCount": 243749,
+    "webDocCount": 244516,
     "openSlots": 6,
     "wallTop5": 1,
     "mainGovAbove": 1,
@@ -567,14 +568,14 @@
     "top10": [
      "commercial:mingom-how-to-earn.com",
      "gov:myhome.go.kr",
-     "commercial:mingom-how-to-earn.com",
      "commercial:seedmoa.com",
+     "commercial:mingom-how-to-earn.com",
      "commercial:zippoom.com",
      "finco:branch.nonghyup.com",
      "finco:banking.nonghyup.com",
      "commercial:mingom-how-to-earn.com",
      "commercial:support99year.com",
-     "finco:banksalad.com"
+     "finco:obank.kbstar.com"
     ]
    },
    "ledger": {
@@ -609,20 +610,20 @@
     "검색량 눈금 5.4"
    ],
    "condition": "청년도약계좌 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 기존 청년도약계좌 글 6편과 세부 키워드 다르게. 선점 항목(주제 \"청년도약계좌\")",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
     "rel30": 5.4,
-    "ratio7": 0.68
+    "ratio7": 0.71
    },
    "serp": {
     "rank": null,
-    "webDocCount": 64243,
+    "webDocCount": 64360,
     "openSlots": 2,
     "wallTop5": 3,
     "mainGovAbove": 3,
     "publicAbove": 0,
     "toolAbove": 0,
-    "fincoAbove": 1,
+    "fincoAbove": 2,
     "naverAbove": 0,
     "newsWall": 3,
     "eyeOffset": null,
@@ -639,7 +640,7 @@
      "gov:fsc.go.kr",
      "gov:fsc.go.kr",
      "commercial:mingom-how-to-earn.com",
-     "gov:fsc.go.kr"
+     "finco:bank.shinhan.com"
     ]
    },
    "ledger": {
@@ -676,15 +677,15 @@
     "웹문서 52만건"
    ],
    "condition": "전입신고 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 롱키워드 항목(앞말 \"전입신고\")",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
     "rel30": 0,
-    "ratio7": 1.27,
+    "ratio7": 0.55,
     "activeDays30": 6
    },
    "serp": {
     "rank": null,
-    "webDocCount": 522896,
+    "webDocCount": 522152,
     "openSlots": 8,
     "wallTop5": 0,
     "mainGovAbove": 0,
@@ -755,7 +756,7 @@
     "비슷한 우리 글 1편"
    ],
    "condition": "청년미래적금 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 롱키워드 항목(앞말 \"청년미래적금 갈아타기\")",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
     "rel30": 0.1,
     "ratio7": 0,
@@ -763,7 +764,7 @@
    },
    "serp": {
     "rank": null,
-    "webDocCount": 29399,
+    "webDocCount": 29247,
     "openSlots": 1,
     "wallTop5": 3,
     "mainGovAbove": 1,
@@ -834,7 +835,7 @@
     "검색 신호 없음(눈금·블로그 제목)"
    ],
    "condition": "건강보험료 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 기존 건강보험료 글 9편과 세부 키워드 다르게",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
     "blogFreq": 0,
     "rel30": 0,
@@ -842,7 +843,7 @@
    },
    "serp": {
     "rank": null,
-    "webDocCount": 39419,
+    "webDocCount": 39502,
     "openSlots": 6,
     "wallTop5": 0,
     "mainGovAbove": 0,
@@ -859,10 +860,10 @@
      "commercial:ai.bznav.com",
      "org:kcie.or.kr",
      "commercial:findsemusa.com",
-     "commercial:radiancereport.kr",
      "press:mlbpark.donga.com",
-     "commercial:tosspayments.com",
+     "commercial:radiancereport.kr",
      "finco:cardcarcare.com",
+     "commercial:tosspayments.com",
      "stale-commercial:lifecheatkeys.com",
      "tool:k-stock-simulator.com",
      "finco:cardcarcare.com"
@@ -898,7 +899,7 @@
     "검색 신호 없음(눈금·블로그 제목)"
    ],
    "condition": "전입신고 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 기존 전입신고 글 4편과 세부 키워드 다르게. 검색 신호 없음(검색량 눈금·블로그 제목 모두 0, 지식iN 질문만 있음) — 운영자 지정 필요",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
     "blogFreq": 0,
     "rel30": 0,
@@ -906,7 +907,7 @@
    },
    "serp": {
     "rank": null,
-    "webDocCount": 4636,
+    "webDocCount": 4638,
     "openSlots": 9,
     "wallTop5": 0,
     "mainGovAbove": 0,
@@ -928,8 +929,8 @@
      "commercial:cboard.net",
      "commercial:cboard.net",
      "commercial:cboard.net",
-     "commercial:cboard.net",
-     "org:kohom.or.kr"
+     "org:kohom.or.kr",
+     "commercial:cboard.net"
     ]
    },
    "ledger": {
@@ -961,7 +962,7 @@
     "검색 신호 없음(눈금·블로그 제목)"
    ],
    "condition": "주휴수당 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 기존 주휴수당 글 2편과 세부 키워드 다르게",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
     "blogFreq": 0,
     "rel30": 0,
@@ -969,7 +970,7 @@
    },
    "serp": {
     "rank": null,
-    "webDocCount": 402,
+    "webDocCount": 397,
     "openSlots": 10,
     "wallTop5": 0,
     "mainGovAbove": 0,
@@ -1024,7 +1025,7 @@
     "웹문서 27만건"
    ],
    "condition": "신용점수 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 기존 신용점수 글 4편과 세부 키워드 다르게. 수요 신호 없음(같은 질문·블로그 제목·검색량 모두 미미) — 운영자 지정 필요",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
     "blogFreq": 0,
     "rel30": 0,
@@ -1032,7 +1033,7 @@
    },
    "serp": {
     "rank": null,
-    "webDocCount": 270549,
+    "webDocCount": 270885,
     "openSlots": 6,
     "wallTop5": 0,
     "mainGovAbove": 0,
@@ -1051,8 +1052,8 @@
      "finco:card.hyundaicard.com",
      "finco:contents.kakaopay.com",
      "commercial:youngwoo.kr",
-     "finco:banksalad.com",
      "press:seoul.co.kr",
+     "finco:banksalad.com",
      "commercial:help.3o3.co.kr",
      "commercial:gseek.kr",
      "commercial:bs-net.kr"
@@ -1089,7 +1090,7 @@
     "웹문서 40만건"
    ],
    "condition": "신용점수 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 기존 신용점수 글 4편과 세부 키워드 다르게. 수요 신호 없음(같은 질문·블로그 제목·검색량 모두 미미) — 운영자 지정 필요",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
     "blogFreq": 0,
     "rel30": 0,
@@ -1097,7 +1098,7 @@
    },
    "serp": {
     "rank": null,
-    "webDocCount": 396934,
+    "webDocCount": 403156,
     "openSlots": 8,
     "wallTop5": 0,
     "mainGovAbove": 0,
@@ -1117,10 +1118,10 @@
      "commercial:credit.ledgolf.kr",
      "commercial:sbsnewstech.co.kr",
      "commercial:financialtechinfo.com",
-     "commercial:peterjuninfo.com",
      "org:k-incorp.org",
      "public:kinfa.or.kr",
-     "commercial:info.dasgno.com"
+     "commercial:info.dasgno.com",
+     "commercial:ezloan.io"
     ]
    },
    "ledger": {
@@ -1155,7 +1156,7 @@
     "검색 신호 없음(눈금·블로그 제목)"
    ],
    "condition": "권고사직 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 기존 권고사직 글 6편과 세부 키워드 다르게. 수요 신호 없음(같은 질문·블로그 제목·검색량 모두 미미) — 운영자 지정 필요",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
     "blogFreq": 0,
     "rel30": 0,
@@ -1163,7 +1164,7 @@
    },
    "serp": {
     "rank": null,
-    "webDocCount": 796,
+    "webDocCount": 802,
     "openSlots": 7,
     "wallTop5": 0,
     "mainGovAbove": 0,
@@ -1223,7 +1224,7 @@
     "웹문서 17만건"
    ],
    "condition": "퇴사 후 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 롱키워드 항목(앞말 \"퇴사 후 건강보험\")",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
     "rel30": 0,
     "ratio7": null,
@@ -1231,7 +1232,7 @@
    },
    "serp": {
     "rank": null,
-    "webDocCount": 167168,
+    "webDocCount": 167918,
     "openSlots": 7,
     "wallTop5": 0,
     "mainGovAbove": 0,
@@ -1249,12 +1250,12 @@
      "press:yna.co.kr",
      "commercial:yellowit.co.kr",
      "commercial:npsonair.kr",
-     "commercial:ai.bznav.com",
      "law:lawtalk.co.kr",
-     "public:nhis.or.kr",
+     "commercial:ai.bznav.com",
      "commercial:digitalnmd.com",
+     "public:nhis.or.kr",
      "commercial:0ceanews.com",
-     "commercial:findsemusa.com"
+     "commercial:a-ha.io"
     ]
    },
    "ledger": {
@@ -1288,23 +1289,24 @@
    "addedBy": "wave-split",
    "wave": "햇살론",
    "addedAt": "2026-11-24",
-   "score": 60,
+   "score": 65,
    "label": "중간",
    "reasons": [
     "자리 열림",
     "빈자리 4",
+    "뉴스 벽 없음",
     "웹문서 15만건",
-    "검색량 눈금 5.5"
+    "검색량 눈금 5.4"
    ],
    "condition": "햇살론 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 기존 햇살론 글 9편과 세부 키워드 다르게. 선점 항목(주제 \"햇살론\")",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
-    "rel30": 5.5,
-    "ratio7": 0.93
+    "rel30": 5.4,
+    "ratio7": 0.94
    },
    "serp": {
     "rank": null,
-    "webDocCount": 154559,
+    "webDocCount": 152261,
     "openSlots": 4,
     "wallTop5": 3,
     "mainGovAbove": 0,
@@ -1312,7 +1314,7 @@
     "toolAbove": 0,
     "fincoAbove": 2,
     "naverAbove": 0,
-    "newsWall": 4,
+    "newsWall": 3,
     "eyeOffset": null,
     "verdictT1": "open",
     "verdictT2": "open",
@@ -1321,11 +1323,11 @@
      "public:koreg.or.kr",
      "finco:thekbank.co.kr",
      "public:fsb.or.kr",
-     "commercial:loandream.kr",
      "public:fsb.or.kr",
-     "ugc:namu.wiki",
+     "commercial:loandream.kr",
      "gov:bokgwon.go.kr",
      "commercial:infogov.kr",
+     "ugc:namu.wiki",
      "finco:banksalad.com",
      "ugc:namu.wiki"
     ]
@@ -1353,17 +1355,18 @@
    "manual": true,
    "addedBy": "naver-longtail",
    "addedAt": "2026-10-16",
-   "score": 60,
+   "score": 65,
    "label": "중간",
    "reasons": [
     "자리 열림",
     "3단어 이상",
+    "빈자리 4",
     "상위 5 관공서·공단·도구 없음",
-    "금융사 7",
+    "금융사 6",
     "비슷한 우리 글 2편"
    ],
    "condition": "ISA 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 롱키워드 항목(앞말 \"ISA 계좌\")",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
     "rel30": 0.1,
     "ratio7": 0.59,
@@ -1371,32 +1374,32 @@
    },
    "serp": {
     "rank": null,
-    "webDocCount": 72432,
-    "openSlots": 3,
+    "webDocCount": 72165,
+    "openSlots": 4,
     "wallTop5": 0,
     "mainGovAbove": 0,
     "publicAbove": 0,
     "toolAbove": 0,
-    "fincoAbove": 7,
+    "fincoAbove": 6,
     "naverAbove": 0,
-    "newsWall": 13,
+    "newsWall": 11,
     "eyeOffset": null,
     "verdictT1": "open",
     "verdictT2": "open",
     "warn": [
-     "금융사 7 — 상업 의도, 광고 블록이 위에 설 수 있다"
+     "금융사 6 — 상업 의도, 광고 블록이 위에 설 수 있다"
     ],
     "top10": [
      "finco:shinhansec.com",
      "finco:blog.kbsec.com",
-     "finco:securities.miraeasset.com",
      "finco:obank.kbstar.com",
-     "commercial:ai.bznav.com",
      "finco:securities.miraeasset.com",
-     "commercial:ofloor.co.kr",
+     "commercial:ai.bznav.com",
      "finco:truefriend.com",
      "commercial:namsieon.com",
-     "finco:kebhana.com"
+     "commercial:ofloor.co.kr",
+     "commercial:maybeconomy.com",
+     "finco:kbsec.com"
     ]
    },
    "ledger": {
@@ -1424,6 +1427,72 @@
    }
   },
   {
+   "id": "빈틈:연차수당 미지급",
+   "query": "연차수당 미지급",
+   "altQueries": [],
+   "track": "T2",
+   "family": "B",
+   "cluster": "office-tips",
+   "status": "proposed",
+   "autoPick": false,
+   "manual": true,
+   "addedBy": "wave-split",
+   "wave": "연차수당",
+   "addedAt": "2026-10-29",
+   "score": 65,
+   "label": "중간",
+   "reasons": [
+    "자리 열림",
+    "빈자리 5",
+    "뉴스 벽 없음",
+    "웹문서 22만건",
+    "최근 7일 1.5배"
+   ],
+   "condition": "연차 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 기존 연차 글 4편과 세부 키워드 다르게. 선점 항목(주제 \"연차수당\")",
+   "measuredAt": "2026-12-07",
+   "demand": {
+    "rel30": 0.6,
+    "ratio7": 1.5
+   },
+   "serp": {
+    "rank": null,
+    "webDocCount": 215587,
+    "openSlots": 5,
+    "wallTop5": 2,
+    "mainGovAbove": 2,
+    "publicAbove": 0,
+    "toolAbove": 0,
+    "fincoAbove": 0,
+    "naverAbove": 0,
+    "newsWall": 2,
+    "eyeOffset": null,
+    "verdictT1": "open",
+    "verdictT2": "open",
+    "warn": [],
+    "top10": [
+     "gov:1350.moel.go.kr",
+     "commercial:jab-guyver.co.kr",
+     "gov:1350.moel.go.kr",
+     "org:dfwc.or.kr",
+     "commercial:yellowit.co.kr",
+     "gov:1350.moel.go.kr",
+     "commercial:findsemusa.com",
+     "commercial:botoai.co",
+     "gov:cheongwon.go.kr",
+     "gov:1350.moel.go.kr"
+    ]
+   },
+   "ledger": {
+    "verdict": "PASS",
+    "relatedSlugs": [
+     "annual-leave-1year-vs-prorated",
+     "annual-leave-cash-claim",
+     "annual-leave-forced-use-response",
+     "annual-leave-promotion-system-mandatory"
+    ]
+   }
+  },
+  {
    "id": "빈틈:유족연금 조건",
    "query": "유족연금 조건",
    "altQueries": [],
@@ -1445,22 +1514,22 @@
     "검색량 눈금 1"
    ],
    "condition": "유족연금 조건 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 선점 항목(주제 \"유족연금\")",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
     "rel30": 1,
-    "ratio7": 0.41
+    "ratio7": 0.4
    },
    "serp": {
     "rank": null,
-    "webDocCount": 249723,
+    "webDocCount": 254198,
     "openSlots": 4,
-    "wallTop5": 2,
+    "wallTop5": 3,
     "mainGovAbove": 1,
     "publicAbove": 1,
     "toolAbove": 1,
     "fincoAbove": 0,
     "naverAbove": 0,
-    "newsWall": 7,
+    "newsWall": 8,
     "eyeOffset": null,
     "verdictT1": "open",
     "verdictT2": "open",
@@ -1470,8 +1539,8 @@
      "gov:mohw.go.kr",
      "org:geps.or.kr",
      "commercial:npsonair.kr",
-     "org:kcie.or.kr",
      "tool:gov.kr",
+     "org:kcie.or.kr",
      "gov:portal.scourt.go.kr",
      "gov:law.go.kr",
      "gov:law.go.kr",
@@ -1506,7 +1575,7 @@
     "비슷한 우리 글 1편"
    ],
    "condition": "ISA 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 롱키워드 항목(앞말 \"ISA 계좌\")",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
     "rel30": 0,
     "ratio7": null,
@@ -1514,7 +1583,7 @@
    },
    "serp": {
     "rank": null,
-    "webDocCount": 48202,
+    "webDocCount": 46002,
     "openSlots": 6,
     "wallTop5": 0,
     "mainGovAbove": 0,
@@ -1531,10 +1600,10 @@
      "ugc:in.naver.com",
      "commercial:korcham.net",
      "ugc:namu.wiki",
-     "press:news.kbs.co.kr",
-     "commercial:jinipost.com",
      "press:imnews.imbc.com",
+     "commercial:jinipost.com",
      "gov:nsp.nanet.go.kr",
+     "press:news.kbs.co.kr",
      "press:edaily.co.kr",
      "ugc:in.naver.com",
      "ugc:in.naver.com"
@@ -1581,20 +1650,20 @@
    "reasons": [
     "자리 열림",
     "3단어 이상",
-    "빈자리 4",
-    "웹문서 355만건"
+    "빈자리 5",
+    "웹문서 358만건"
    ],
    "condition": "전세보증보험 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 롱키워드 항목(앞말 \"전세보증보험 가입\")",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
     "rel30": 0.4,
-    "ratio7": 1.21,
+    "ratio7": 1.09,
     "activeDays30": 24
    },
    "serp": {
     "rank": null,
-    "webDocCount": 3554703,
-    "openSlots": 4,
+    "webDocCount": 3577084,
+    "openSlots": 5,
     "wallTop5": 2,
     "mainGovAbove": 0,
     "publicAbove": 2,
@@ -1616,7 +1685,7 @@
      "finco:banksalad.com",
      "naver:fin.land.naver.com",
      "commercial:sportscom.co.kr",
-     "gov:housing.seoul.go.kr"
+     "commercial:life.etf-rebalancing.com"
     ]
    },
    "ledger": {
@@ -1663,18 +1732,18 @@
     "빈자리 5",
     "상위 5 관공서·공단·도구 없음",
     "웹문서 18만건",
-    "검색량 눈금 1.1"
+    "검색량 눈금 1"
    ],
    "condition": "ISA 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 롱키워드 항목(앞말 \"ISA 계좌\")",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
-    "rel30": 1.1,
-    "ratio7": 0.91,
+    "rel30": 1,
+    "ratio7": 0.87,
     "activeDays30": 30
    },
    "serp": {
     "rank": null,
-    "webDocCount": 181388,
+    "webDocCount": 180527,
     "openSlots": 5,
     "wallTop5": 0,
     "mainGovAbove": 0,
@@ -1691,14 +1760,14 @@
     ],
     "top10": [
      "finco:banksalad.com",
-     "commercial:wedigital.co.kr",
      "org:alog.auric.or.kr",
+     "commercial:wedigital.co.kr",
      "commercial:nicesongtoyou.com",
      "commercial:mingom-how-to-earn.com",
      "finco:kiwoom.com",
      "ugc:in.naver.com",
-     "finco:securities.miraeasset.com",
      "finco:shinhansec.com",
+     "finco:truefriend.com",
      "finco:kbsec.com"
     ]
    },
@@ -1727,71 +1796,6 @@
    }
   },
   {
-   "id": "빈틈:연차수당 미지급",
-   "query": "연차수당 미지급",
-   "altQueries": [],
-   "track": "T2",
-   "family": "B",
-   "cluster": "office-tips",
-   "status": "proposed",
-   "autoPick": false,
-   "manual": true,
-   "addedBy": "wave-split",
-   "wave": "연차수당",
-   "addedAt": "2026-10-29",
-   "score": 60,
-   "label": "중간",
-   "reasons": [
-    "자리 열림",
-    "빈자리 5",
-    "뉴스 벽 없음",
-    "웹문서 21만건"
-   ],
-   "condition": "연차 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 기존 연차 글 4편과 세부 키워드 다르게. 선점 항목(주제 \"연차수당\")",
-   "measuredAt": "2026-12-06",
-   "demand": {
-    "rel30": 0.6,
-    "ratio7": 1.46
-   },
-   "serp": {
-    "rank": null,
-    "webDocCount": 213371,
-    "openSlots": 5,
-    "wallTop5": 2,
-    "mainGovAbove": 2,
-    "publicAbove": 0,
-    "toolAbove": 0,
-    "fincoAbove": 0,
-    "naverAbove": 0,
-    "newsWall": 1,
-    "eyeOffset": null,
-    "verdictT1": "open",
-    "verdictT2": "open",
-    "warn": [],
-    "top10": [
-     "gov:1350.moel.go.kr",
-     "commercial:jab-guyver.co.kr",
-     "gov:1350.moel.go.kr",
-     "org:dfwc.or.kr",
-     "commercial:yellowit.co.kr",
-     "commercial:findsemusa.com",
-     "gov:1350.moel.go.kr",
-     "commercial:botoai.co",
-     "gov:cheongwon.go.kr",
-     "gov:1350.moel.go.kr"
-    ]
-   },
-   "ledger": {
-    "verdict": "PASS",
-    "relatedSlugs": [
-     "annual-leave-1year-vs-prorated",
-     "annual-leave-cash-claim",
-     "annual-leave-forced-use-response",
-     "annual-leave-promotion-system-mandatory"
-    ]
-   }
-  },
-  {
    "id": "gap:2026-09-17:비상금대출-연장",
    "query": "비상금대출 연장",
    "altQueries": [
@@ -1803,50 +1807,49 @@
    "cluster": "savings",
    "status": "proposed",
    "autoPick": false,
-   "score": 60,
+   "score": 55,
    "label": "중간",
    "reasons": [
     "자리 열림",
-    "빈자리 4",
     "상위 5 관공서·공단·도구 없음",
     "뉴스 벽 없음",
-    "웹문서 76만건",
-    "금융사 7"
+    "웹문서 77만건",
+    "금융사 8"
    ],
    "condition": "비상금대출 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 민간 대출 주제 — 운영자 지정 필요. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
     "blogFreq": 5,
     "rel30": 0.2,
-    "ratio7": 0.8
+    "ratio7": 0.5
    },
    "serp": {
     "rank": null,
-    "webDocCount": 758536,
-    "openSlots": 4,
+    "webDocCount": 769851,
+    "openSlots": 3,
     "wallTop5": 0,
     "mainGovAbove": 0,
     "publicAbove": 0,
     "toolAbove": 0,
-    "fincoAbove": 7,
+    "fincoAbove": 8,
     "naverAbove": 0,
-    "newsWall": 0,
+    "newsWall": 1,
     "eyeOffset": null,
     "verdictT1": "open",
     "verdictT2": "open",
     "warn": [
-     "금융사 7 — 상업 의도, 광고 블록이 위에 설 수 있다"
+     "금융사 8 — 상업 의도, 광고 블록이 위에 설 수 있다"
     ],
     "top10": [
      "finco:kakaobank.com",
      "finco:kakaobank.com",
      "finco:kakaobank.com",
-     "commercial:finnq.com",
      "finco:spot.wooribank.com",
+     "commercial:finnq.com",
      "finco:banksalad.com",
      "finco:kbthink.com",
      "stale-finco:kebhana.com",
-     "commercial:tjinmoney.com",
+     "finco:obank.kbstar.com",
      "commercial:tjinmoney.com"
     ]
    },
@@ -1877,15 +1880,15 @@
     "비슷한 우리 글 1편"
    ],
    "condition": "국민연금 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 롱키워드 항목(앞말 \"국민연금 유족연금\")",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
     "rel30": 0.1,
-    "ratio7": 0.15,
+    "ratio7": 0,
     "activeDays30": 25
    },
    "serp": {
     "rank": null,
-    "webDocCount": 225628,
+    "webDocCount": 230566,
     "openSlots": 3,
     "wallTop5": 3,
     "mainGovAbove": 1,
@@ -1907,8 +1910,8 @@
      "gov:law.go.kr",
      "org:kcie.or.kr",
      "gov:portal.scourt.go.kr",
-     "gov:law.go.kr",
-     "public:nps.or.kr"
+     "public:nps.or.kr",
+     "gov:law.go.kr"
     ]
    },
    "ledger": {
@@ -1956,16 +1959,16 @@
     "웹문서 13만건"
    ],
    "condition": "원천징수 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 기존 원천징수 글 2편과 세부 키워드 다르게. 선점 항목(주제 \"원천징수영수증\")",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
     "rel30": 0.2,
     "ratio7": 0.78
    },
    "serp": {
     "rank": null,
-    "webDocCount": 127264,
+    "webDocCount": 131281,
     "openSlots": 6,
-    "wallTop5": 2,
+    "wallTop5": 3,
     "mainGovAbove": 2,
     "publicAbove": 0,
     "toolAbove": 1,
@@ -1981,8 +1984,8 @@
      "commercial:watax.kr",
      "gov:nts.go.kr",
      "commercial:help.3o3.co.kr",
-     "commercial:studygov.kr",
      "tool:hometax.go.kr",
+     "commercial:studygov.kr",
      "commercial:help.naver.com",
      "gov:nts.go.kr",
      "ugc:in.naver.com",
@@ -2018,14 +2021,14 @@
     "금융사 4"
    ],
    "condition": "청년미래적금 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 기존 청년미래적금 글 8편과 세부 키워드 다르게. 선점 항목(주제 \"청년미래적금\")",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
     "rel30": 1.6,
-    "ratio7": 0.76
+    "ratio7": 0.75
    },
    "serp": {
     "rank": null,
-    "webDocCount": 77541,
+    "webDocCount": 77138,
     "openSlots": 2,
     "wallTop5": 2,
     "mainGovAbove": 1,
@@ -2083,15 +2086,15 @@
     "금융사 7"
    ],
    "condition": "비상금대출 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 민간 대출 주제 — 운영자 지정 필요. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
     "blogFreq": 3,
     "rel30": 0.6,
-    "ratio7": 0.94
+    "ratio7": 0.98
    },
    "serp": {
     "rank": null,
-    "webDocCount": 174228,
+    "webDocCount": 174307,
     "openSlots": 3,
     "wallTop5": 0,
     "mainGovAbove": 0,
@@ -2109,14 +2112,14 @@
     "top10": [
      "finco:spot.wooribank.com",
      "finco:tossbank.com",
-     "finco:kakaobank.com",
      "finco:banksalad.com",
+     "finco:kakaobank.com",
      "finco:tossbank.com",
-     "org:futm.org",
      "finco:post.finda.co.kr",
      "finco:banksalad.com",
      "commercial:prettyloan.com",
-     "commercial:youngwoo.kr"
+     "commercial:youngwoo.kr",
+     "org:futm.org"
     ]
    },
    "ledger": {
@@ -2141,10 +2144,10 @@
     "빈자리 5",
     "상위 5 관공서·공단·도구 없음",
     "뉴스 벽 없음",
-    "웹문서 56만건"
+    "웹문서 57만건"
    ],
    "condition": "신용점수 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 기존 신용점수 글 4편과 세부 키워드 다르게. 수요 신호 없음(같은 질문·블로그 제목·검색량 모두 미미) — 운영자 지정 필요",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
     "blogFreq": 0,
     "rel30": 0,
@@ -2152,7 +2155,7 @@
    },
    "serp": {
     "rank": null,
-    "webDocCount": 563130,
+    "webDocCount": 568380,
     "openSlots": 5,
     "wallTop5": 0,
     "mainGovAbove": 0,
@@ -2174,8 +2177,8 @@
      "commercial:myallinfo.com",
      "commercial:info.dasgno.com",
      "commercial:afsc5.com",
-     "finco:tossbank.com",
      "commercial:dapjimoa.com",
+     "finco:tossbank.com",
      "finco:card.hyundaicard.com",
      "finco:card-gorilla.com"
     ]
@@ -2188,69 +2191,6 @@
      "credit-score-grade-table-thresholds",
      "credit-score-improvement",
      "credit-score-up-100-points-5-steps"
-    ]
-   }
-  },
-  {
-   "id": "빈틈:전입신고 확정일자",
-   "query": "전입신고 확정일자",
-   "altQueries": [],
-   "track": "T2",
-   "family": "A",
-   "cluster": "realestate",
-   "status": "proposed",
-   "autoPick": false,
-   "manual": true,
-   "addedBy": "wave-split",
-   "wave": "전입신고",
-   "score": 55,
-   "label": "중간",
-   "reasons": [
-    "자리 열림",
-    "웹문서 95만건",
-    "검색량 눈금 8.3"
-   ],
-   "condition": "전입신고 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 기존 전입신고 글 4편과 세부 키워드 다르게. 선점 항목(다음 물결 \"전입신고\"), 운영자 [발행 지시]로만 쓴다",
-   "measuredAt": "2026-12-06",
-   "demand": {
-    "rel30": 8.3,
-    "ratio7": 1.07
-   },
-   "serp": {
-    "rank": null,
-    "webDocCount": 953519,
-    "openSlots": 2,
-    "wallTop5": 2,
-    "mainGovAbove": 1,
-    "publicAbove": 0,
-    "toolAbove": 1,
-    "fincoAbove": 2,
-    "naverAbove": 0,
-    "newsWall": 10,
-    "eyeOffset": null,
-    "verdictT1": "open",
-    "verdictT2": "open",
-    "warn": [],
-    "top10": [
-     "tool:gov.kr",
-     "commercial:goldpond.kr",
-     "ugc:in.naver.com",
-     "gov:yongin.go.kr",
-     "finco:banksalad.com",
-     "gov:samcheok.go.kr",
-     "gov:yeonje.go.kr",
-     "gov:michuhol.go.kr",
-     "finco:toss.im",
-     "gov:sejong.go.kr"
-    ]
-   },
-   "ledger": {
-    "verdict": "PASS",
-    "relatedSlugs": [
-     "move-in-14day-deadline-fine",
-     "move-in-report-missing-fine",
-     "move-in-report-required-documents",
-     "online-resident-transfer-procedure"
     ]
    }
   },
@@ -2274,7 +2214,7 @@
     "비슷한 우리 글 1편"
    ],
    "condition": "햇살론 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 기존 햇살론 글 6편과 세부 키워드 다르게. 검색 신호 없음(검색량 눈금·블로그 제목 모두 0, 지식iN 질문만 있음) — 운영자 지정 필요",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
     "blogFreq": 0,
     "rel30": 0,
@@ -2282,7 +2222,7 @@
    },
    "serp": {
     "rank": null,
-    "webDocCount": 7883,
+    "webDocCount": 7928,
     "openSlots": 10,
     "wallTop5": 0,
     "mainGovAbove": 0,
@@ -2302,10 +2242,10 @@
      "commercial:cboard.net",
      "commercial:cboard.net",
      "commercial:cboard.net",
-     "commercial:cboard.net",
      "commercial:a-ha.io",
      "commercial:loan.chansuta.com",
-     "commercial:a-ha.io"
+     "commercial:a-ha.io",
+     "ugc:gall.dcinside.com"
     ]
    },
    "ledger": {
@@ -2342,14 +2282,14 @@
     "금융사 7"
    ],
    "condition": "비상금대출 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 민간 대출 주제 — 운영자 지정 필요. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 선점 항목(주제 \"비상금대출\"). cluster 미정, 운영자 지정 필요",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
     "rel30": 0.9,
-    "ratio7": 0.72
+    "ratio7": 0.73
    },
    "serp": {
     "rank": null,
-    "webDocCount": 954598,
+    "webDocCount": 945813,
     "openSlots": 3,
     "wallTop5": 0,
     "mainGovAbove": 0,
@@ -2368,12 +2308,12 @@
      "finco:kebhana.com",
      "finco:banksalad.com",
      "finco:obank.kbstar.com",
+     "finco:spot.wooribank.com",
      "commercial:misssun.co.kr",
      "commercial:etaloans.com",
-     "finco:spot.wooribank.com",
      "finco:digital.pepperbank.kr",
-     "finco:spot.wooribank.com",
      "finco:kbanknow.com",
+     "finco:spot.wooribank.com",
      "commercial:daolsb.com"
     ]
    },
@@ -2400,17 +2340,17 @@
    "reasons": [
     "자리 열림",
     "빈자리 4",
-    "웹문서 45만건"
+    "웹문서 47만건"
    ],
    "condition": "전세보증보험 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 기존 전세보증보험 글 6편과 세부 키워드 다르게. 선점 항목(주제 \"전세보증보험\")",
-   "measuredAt": "2026-12-05",
+   "measuredAt": "2026-12-07",
    "demand": {
     "rel30": 0.6,
-    "ratio7": 0.57
+    "ratio7": 0.73
    },
    "serp": {
     "rank": null,
-    "webDocCount": 454798,
+    "webDocCount": 472364,
     "openSlots": 4,
     "wallTop5": 3,
     "mainGovAbove": 0,
@@ -2418,7 +2358,7 @@
     "toolAbove": 0,
     "fincoAbove": 0,
     "naverAbove": 0,
-    "newsWall": 7,
+    "newsWall": 6,
     "eyeOffset": null,
     "verdictT1": "open",
     "verdictT2": "open",
@@ -2430,10 +2370,10 @@
      "commercial:ajd.co.kr",
      "public:khug.or.kr",
      "law:mylawstory.com",
-     "commercial:safehomes.kr",
      "public:khug.or.kr",
      "public:khug.or.kr",
-     "ugc:namu.wiki"
+     "ugc:namu.wiki",
+     "ugc:in.naver.com"
     ]
    },
    "ledger": {
@@ -2456,18 +2396,18 @@
    "cluster": "tax",
    "status": "proposed",
    "autoPick": false,
-   "score": 50,
+   "score": 55,
    "label": "중간",
    "reasons": [
     "자리 열림",
     "3단어 이상",
-    "빈자리 6",
+    "빈자리 7",
     "뉴스 벽 없음",
-    "웹문서 176만건",
+    "웹문서 177만건",
     "검색 신호 없음(눈금·블로그 제목)"
    ],
    "condition": "근로장려금 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 기존 근로장려금 글 12편과 세부 키워드 다르게. 검색 신호 없음(검색량 눈금·블로그 제목 모두 0, 지식iN 질문만 있음) — 운영자 지정 필요",
-   "measuredAt": "2026-12-06",
+   "measuredAt": "2026-12-07",
    "demand": {
     "blogFreq": 0,
     "rel30": 0,
@@ -2475,12 +2415,12 @@
    },
    "serp": {
     "rank": null,
-    "webDocCount": 1763611,
-    "openSlots": 6,
-    "wallTop5": 2,
+    "webDocCount": 1772064,
+    "openSlots": 7,
+    "wallTop5": 1,
     "mainGovAbove": 1,
     "publicAbove": 0,
-    "toolAbove": 1,
+    "toolAbove": 0,
     "fincoAbove": 0,
     "naverAbove": 0,
     "newsWall": 1,
@@ -2491,14 +2431,14 @@
     "top10": [
      "gov:nts.go.kr",
      "ugc:namu.wiki",
-     "tool:hometax.go.kr",
      "org:esingo.or.kr",
      "commercial:leadernam.com",
      "commercial:gov.jjyu.co.kr",
      "gov:nts.go.kr",
-     "commercial:tjinmoney.com",
      "commercial:korcham.net",
-     "gov:law.go.kr"
+     "gov:law.go.kr",
+     "commercial:blog.3o3.co.kr",
+     "commercial:leadernam.com"
     ]
    },
    "ledger": {
@@ -2521,17 +2461,18 @@
    "cluster": "unemployment",
    "status": "proposed",
    "autoPick": false,
-   "score": 50,
+   "score": 55,
    "label": "중간",
    "reasons": [
     "자리 열림",
-    "빈자리 9",
+    "빈자리 10",
+    "상위 5 관공서·공단·도구 없음",
     "뉴스 벽 없음",
-    "웹문서 11만건",
+    "웹문서 10만건",
     "검색 신호 없음(눈금·블로그 제목)"
    ],
    "condition": "건강보험료 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 기존 건강보험료 글 9편과 세부 키워드 다르게. 검색 신호 없음(검색량 눈금·블로그 제목 모두 0, 지식iN 질문만 있음) — 운영자 지정 필요",
-   "measuredAt": "2026-12-05",
+   "measuredAt": "2026-12-07",
    "demand": {
     "blogFreq": 0,
     "rel30": 0,
@@ -2539,12 +2480,12 @@
    },
    "serp": {
     "rank": null,
-    "webDocCount": 105306,
-    "openSlots": 9,
-    "wallTop5": 1,
+    "webDocCount": 103501,
+    "openSlots": 10,
+    "wallTop5": 0,
     "mainGovAbove": 0,
     "publicAbove": 0,
-    "toolAbove": 1,
+    "toolAbove": 0,
     "fincoAbove": 0,
     "naverAbove": 0,
     "newsWall": 0,
@@ -2555,13 +2496,13 @@
     "top10": [
      "commercial:a-ha.io",
      "commercial:ai.bznav.com",
-     "tool:geonbocalc.com",
      "ugc:namu.wiki",
      "ugc:namu.wiki",
      "commercial:ai.bznav.com",
      "commercial:makewiselife.com",
-     "commercial:a-ha.io",
      "commercial:cboard.net",
+     "commercial:lifeforhouse.com",
+     "commercial:a-ha.io",
      "commercial:a-ha.io"
     ]
    },
@@ -2573,6 +2514,134 @@
      "health-insurance-rate-2027-frozen",
      "health-insurance-reduction",
      "health-insurance-settlement-installment-2026-july"
+    ]
+   }
+  },
+  {
+   "id": "빈틈:청년도약계좌 신청기간",
+   "query": "청년도약계좌 신청기간",
+   "altQueries": [],
+   "track": "T2",
+   "family": "A",
+   "cluster": "savings",
+   "status": "proposed",
+   "autoPick": false,
+   "manual": true,
+   "addedBy": "wave-split",
+   "wave": "청년도약계좌",
+   "addedAt": "2026-11-02",
+   "score": 55,
+   "label": "중간",
+   "reasons": [
+    "자리 열림",
+    "웹문서 37만건",
+    "최근 7일 1.67배"
+   ],
+   "condition": "청년도약계좌 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 기존 청년도약계좌 글 6편과 세부 키워드 다르게. 선점 항목(주제 \"청년도약계좌\")",
+   "measuredAt": "2026-12-07",
+   "demand": {
+    "rel30": 0.2,
+    "ratio7": 1.67
+   },
+   "serp": {
+    "rank": null,
+    "webDocCount": 369223,
+    "openSlots": 2,
+    "wallTop5": 3,
+    "mainGovAbove": 2,
+    "publicAbove": 1,
+    "toolAbove": 1,
+    "fincoAbove": 3,
+    "naverAbove": 0,
+    "newsWall": 8,
+    "eyeOffset": null,
+    "verdictT1": "open",
+    "verdictT2": "open",
+    "warn": [],
+    "top10": [
+     "public:fill4young.kinfa.or.kr",
+     "ugc:namu.wiki",
+     "gov:fsc.go.kr",
+     "finco:obank.kbstar.com",
+     "gov:job.gg.go.kr",
+     "gov:fsc.go.kr",
+     "stale-finco:banksalad.com",
+     "finco:kbthink.com",
+     "tool:gov.kr",
+     "gov:fsc.go.kr"
+    ]
+   },
+   "ledger": {
+    "verdict": "PASS",
+    "relatedSlugs": [
+     "youth-asset-formation-3policy-compare",
+     "youth-leap-account-eligibility-closed",
+     "youth-leap-account-missed-contribution",
+     "youth-leap-account-non-applicants-june-final-check",
+     "youth-leap-account-simulation"
+    ]
+   }
+  },
+  {
+   "id": "빈틈:조기재취업수당 금액",
+   "query": "조기재취업수당 금액",
+   "altQueries": [],
+   "track": "T2",
+   "family": "A",
+   "cluster": "unemployment",
+   "status": "proposed",
+   "autoPick": true,
+   "manual": true,
+   "addedBy": "wave-split",
+   "wave": "조기재취업수당",
+   "addedAt": "2026-12-06",
+   "score": 55,
+   "label": "중간",
+   "reasons": [
+    "자리 열림",
+    "뉴스 벽 없음",
+    "웹문서 11만건"
+   ],
+   "condition": "조기재취업수당 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 기존 조기재취업수당 글 2편과 세부 키워드 다르게. 선점 항목(주제 \"조기재취업수당\")",
+   "measuredAt": "2026-12-06",
+   "demand": {
+    "rel30": 0.5,
+    "ratio7": 1.05,
+    "born": false
+   },
+   "serp": {
+    "rank": null,
+    "openSlots": 3,
+    "wallTop5": 3,
+    "mainGovAbove": 2,
+    "publicAbove": 0,
+    "toolAbove": 2,
+    "fincoAbove": 0,
+    "naverAbove": 0,
+    "newsWall": 0,
+    "eyeOffset": null,
+    "webDocCount": 108502,
+    "verdictT1": "open",
+    "verdictT2": "open",
+    "warn": [],
+    "top10": [
+     "tool:gov.kr",
+     "gov:law.go.kr",
+     "gov:portal.scourt.go.kr",
+     "commercial:yellowit.co.kr",
+     "commercial:nicesongtoyou.com",
+     "commercial:gov.jjyu.co.kr",
+     "law:nodong.kr",
+     "gov:portal.scourt.go.kr",
+     "tool:work24.go.kr",
+     "gov:moel.go.kr"
+    ]
+   },
+   "ledger": {
+    "verdict": "PASS",
+    "relatedSlugs": [
+     "early-reemployment-allowance-application",
+     "early-reemployment-allowance-deadline"
     ]
    }
   },
@@ -2593,19 +2662,19 @@
    "label": "중간",
    "reasons": [
     "자리 열림",
-    "웹문서 305만건",
+    "웹문서 254만건",
     "검색량 눈금 1.5"
    ],
    "condition": "전세보증보험 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 기존 전세보증보험 글 5편과 세부 키워드 다르게. 선점 항목(주제 \"전세보증보험\")",
-   "measuredAt": "2026-12-05",
+   "measuredAt": "2026-12-07",
    "demand": {
     "rel30": 1.5,
-    "ratio7": 0.94
+    "ratio7": 0.99
    },
    "serp": {
     "rank": null,
-    "webDocCount": 3053528,
-    "openSlots": 3,
+    "webDocCount": 2542283,
+    "openSlots": 2,
     "wallTop5": 2,
     "mainGovAbove": 0,
     "publicAbove": 2,
@@ -2623,11 +2692,11 @@
      "commercial:zippoom.com",
      "finco:toss.im",
      "public:khug.or.kr",
-     "gov:myhome.go.kr",
      "public:khug.or.kr",
-     "gov:housing.seoul.go.kr",
-     "commercial:life.etf-rebalancing.com",
-     "commercial:goldpond.kr"
+     "gov:myhome.go.kr",
+     "commercial:sgic.co.kr",
+     "naver:fin.land.naver.com",
+     "gov:housing.seoul.go.kr"
     ]
    },
    "ledger": {
@@ -2658,26 +2727,26 @@
    "label": "중간",
    "reasons": [
     "자리 열림",
-    "빈자리 5",
-    "웹문서 271만건"
+    "빈자리 4",
+    "웹문서 209만건"
    ],
    "condition": "전세사기 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 기존 전세사기 글 3편과 세부 키워드 다르게. 선점 항목(주제 \"전세사기\")",
-   "measuredAt": "2026-12-05",
+   "measuredAt": "2026-12-07",
    "demand": {
     "rel30": 0.7,
-    "ratio7": 0.97
+    "ratio7": 0.83
    },
    "serp": {
     "rank": null,
-    "webDocCount": 2707641,
-    "openSlots": 5,
+    "webDocCount": 2088930,
+    "openSlots": 4,
     "wallTop5": 2,
     "mainGovAbove": 1,
     "publicAbove": 1,
     "toolAbove": 0,
     "fincoAbove": 2,
     "naverAbove": 0,
-    "newsWall": 4,
+    "newsWall": 6,
     "eyeOffset": null,
     "verdictT1": "open",
     "verdictT2": "open",
@@ -2689,10 +2758,10 @@
      "commercial:zippoom.com",
      "finco:kbthink.com",
      "finco:banksalad.com",
-     "commercial:finispot.com",
+     "gov:archive.much.go.kr",
      "ugc:namu.wiki",
-     "press:mylovekbs.kbs.co.kr",
-     "commercial:stibee.com"
+     "commercial:finispot.com",
+     "press:mylovekbs.kbs.co.kr"
     ]
    },
    "ledger": {
@@ -2724,18 +2793,18 @@
     "자리 열림",
     "빈자리 5",
     "웹문서 29만건",
-    "검색량 눈금 5.9",
+    "검색량 눈금 5.8",
     "비슷한 우리 글 2편"
    ],
    "condition": "청약 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 기존 청약 글 16편과 세부 키워드 다르게. 선점 항목(주제 \"청약통장\")",
-   "measuredAt": "2026-12-05",
+   "measuredAt": "2026-12-07",
    "demand": {
-    "rel30": 5.9,
-    "ratio7": 0.7
+    "rel30": 5.8,
+    "ratio7": 0.77
    },
    "serp": {
     "rank": null,
-    "webDocCount": 288703,
+    "webDocCount": 289073,
     "openSlots": 5,
     "wallTop5": 2,
     "mainGovAbove": 1,
@@ -2743,7 +2812,7 @@
     "toolAbove": 0,
     "fincoAbove": 3,
     "naverAbove": 0,
-    "newsWall": 6,
+    "newsWall": 5,
     "eyeOffset": null,
     "verdictT1": "open",
     "verdictT2": "open",
@@ -2752,13 +2821,13 @@
      "gov:myhome.go.kr",
      "ugc:namu.wiki",
      "finco:branch.nonghyup.com",
-     "commercial:kbcapital.co.kr",
      "public:khug.or.kr",
-     "finco:banking.nonghyup.com",
-     "commercial:zippoom.com",
+     "commercial:kbcapital.co.kr",
      "finco:toss.im",
+     "finco:banking.nonghyup.com",
+     "commercial:seedmoa.com",
      "commercial:support99year.com",
-     "commercial:seedmoa.com"
+     "commercial:zippoom.com"
     ]
    },
    "ledger": {
@@ -2789,26 +2858,26 @@
    "label": "중간",
    "reasons": [
     "자리 열림",
-    "웹문서 657만건",
+    "웹문서 654만건",
     "검색량 눈금 1.3"
    ],
    "condition": "퇴직금 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 기존 퇴직금 글 10편과 세부 키워드 다르게. 선점 항목(주제 \"퇴직금\")",
-   "measuredAt": "2026-12-05",
+   "measuredAt": "2026-12-07",
    "demand": {
     "rel30": 1.3,
     "ratio7": 0.88
    },
    "serp": {
     "rank": null,
-    "webDocCount": 6574300,
+    "webDocCount": 6541694,
     "openSlots": 3,
     "wallTop5": 3,
     "mainGovAbove": 1,
     "publicAbove": 1,
-    "toolAbove": 1,
+    "toolAbove": 2,
     "fincoAbove": 0,
     "naverAbove": 0,
-    "newsWall": 11,
+    "newsWall": 10,
     "eyeOffset": null,
     "verdictT1": "open",
     "verdictT2": "open",
@@ -2820,9 +2889,9 @@
      "gov:lll.paju.go.kr",
      "commercial:helpdesk.daouoffice.co.kr",
      "gov:moel.go.kr",
+     "tool:hometax.go.kr",
      "public:fss.or.kr",
      "org:eum.cw.or.kr",
-     "gov:yeongju.go.kr",
      "gov:health.yangyang.go.kr"
     ]
    },
@@ -2834,149 +2903,6 @@
      "severance-interim-settlement-documents-by-reason",
      "severance-irp-lump-sum-vs-pension",
      "severance-lump-vs-installment-tax"
-    ]
-   }
-  },
-  {
-   "id": "빈틈:퇴직금 수령방법 일시금",
-   "query": "퇴직금 수령방법 일시금",
-   "altQueries": [],
-   "track": "T2",
-   "family": "A",
-   "cluster": "office-tips",
-   "status": "proposed",
-   "autoPick": false,
-   "manual": true,
-   "addedBy": "naver-longtail",
-   "addedAt": "2026-10-19",
-   "score": 50,
-   "label": "중간",
-   "reasons": [
-    "자리 열림",
-    "3단어 이상",
-    "웹문서 57만건",
-    "비슷한 우리 글 1편"
-   ],
-   "condition": "퇴직금 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 롱키워드 항목(앞말 \"퇴직금 수령방법\")",
-   "measuredAt": "2026-12-05",
-   "demand": {
-    "rel30": 0.2,
-    "ratio7": 1.12,
-    "activeDays30": 17
-   },
-   "serp": {
-    "rank": null,
-    "webDocCount": 565979,
-    "openSlots": 3,
-    "wallTop5": 3,
-    "mainGovAbove": 2,
-    "publicAbove": 1,
-    "toolAbove": 1,
-    "fincoAbove": 3,
-    "naverAbove": 0,
-    "newsWall": 4,
-    "eyeOffset": null,
-    "verdictT1": "open",
-    "verdictT2": "open",
-    "warn": [],
-    "top10": [
-     "finco:kbthink.com",
-     "finco:kbthink.com",
-     "public:eiec.kdi.re.kr",
-     "gov:moel.go.kr",
-     "gov:jinan.go.kr",
-     "tool:gov.kr",
-     "finco:okbfex.kbstar.com",
-     "commercial:lifekeep.kr",
-     "commercial:get-infom.com",
-     "ugc:namu.wiki"
-    ]
-   },
-   "ledger": {
-    "verdict": "PASS",
-    "relatedSlugs": [
-     "severance-3month-average-vs-ordinary",
-     "severance-interim-settlement-conditions",
-     "severance-interim-settlement-documents-by-reason",
-     "severance-irp-lump-sum-vs-pension",
-     "severance-lump-vs-installment-tax"
-    ]
-   },
-   "longtail": {
-    "words": 3,
-    "site": {
-     "cell": "3단어 이상 · 열림",
-     "cellN": 101,
-     "cellTop10": 30,
-     "cellRate": 29.7,
-     "band": "30만~100만",
-     "bandN": 189,
-     "bandTop10": 11,
-     "bandRate": 5.8
-    }
-   }
-  },
-  {
-   "id": "빈틈:청년도약계좌 신청기간",
-   "query": "청년도약계좌 신청기간",
-   "altQueries": [],
-   "track": "T2",
-   "family": "A",
-   "cluster": "savings",
-   "status": "proposed",
-   "autoPick": false,
-   "manual": true,
-   "addedBy": "wave-split",
-   "wave": "청년도약계좌",
-   "addedAt": "2026-11-02",
-   "score": 50,
-   "label": "중간",
-   "reasons": [
-    "자리 열림",
-    "웹문서 36만건"
-   ],
-   "condition": "청년도약계좌 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 기존 청년도약계좌 글 6편과 세부 키워드 다르게. 선점 항목(주제 \"청년도약계좌\")",
-   "measuredAt": "2026-12-06",
-   "demand": {
-    "rel30": 0.2,
-    "ratio7": 1.46
-   },
-   "serp": {
-    "rank": null,
-    "webDocCount": 361695,
-    "openSlots": 2,
-    "wallTop5": 3,
-    "mainGovAbove": 2,
-    "publicAbove": 1,
-    "toolAbove": 1,
-    "fincoAbove": 3,
-    "naverAbove": 0,
-    "newsWall": 8,
-    "eyeOffset": null,
-    "verdictT1": "open",
-    "verdictT2": "open",
-    "warn": [],
-    "top10": [
-     "public:fill4young.kinfa.or.kr",
-     "ugc:namu.wiki",
-     "gov:fsc.go.kr",
-     "finco:obank.kbstar.com",
-     "gov:job.gg.go.kr",
-     "gov:fsc.go.kr",
-     "finco:kbthink.com",
-     "stale-finco:banksalad.com",
-     "tool:gov.kr",
-     "gov:fsc.go.kr"
-    ]
-   },
-   "ledger": {
-    "verdict": "PASS",
-    "relatedSlugs": [
-     "youth-asset-formation-3policy-compare",
-     "youth-leap-account-eligibility-closed",
-     "youth-leap-account-missed-contribution",
-     "youth-leap-account-non-applicants-june-final-check",
-     "youth-leap-account-simulation"
     ]
    }
   },
@@ -3104,6 +3030,224 @@
    }
   },
   {
+   "id": "빈틈:청약통장 납입횟수",
+   "query": "청약통장 납입횟수",
+   "altQueries": [],
+   "track": "T2",
+   "family": "A",
+   "cluster": "realestate",
+   "status": "proposed",
+   "autoPick": false,
+   "manual": true,
+   "addedBy": "wave-split",
+   "wave": "청약통장",
+   "addedAt": "2026-11-05",
+   "score": 50,
+   "label": "중간",
+   "reasons": [
+    "자리 열림",
+    "뉴스 벽 없음",
+    "검색량 눈금 2.7",
+    "금융사 4",
+    "비슷한 우리 글 2편"
+   ],
+   "condition": "청약 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 기존 청약 글 16편과 세부 키워드 다르게. 선점 항목(주제 \"청약통장\")",
+   "measuredAt": "2026-12-07",
+   "demand": {
+    "rel30": 2.7,
+    "ratio7": 0.98
+   },
+   "serp": {
+    "rank": null,
+    "webDocCount": 76695,
+    "openSlots": 2,
+    "wallTop5": 3,
+    "mainGovAbove": 2,
+    "publicAbove": 1,
+    "toolAbove": 0,
+    "fincoAbove": 4,
+    "naverAbove": 0,
+    "newsWall": 3,
+    "eyeOffset": null,
+    "verdictT1": "open",
+    "verdictT2": "open",
+    "warn": [
+     "금융사 4 — 상업 의도, 광고 블록이 위에 설 수 있다"
+    ],
+    "top10": [
+     "finco:cardif.co.kr",
+     "finco:oland.kbstar.com",
+     "public:khug.or.kr",
+     "gov:molit.go.kr",
+     "gov:molit.go.kr",
+     "finco:toss.im",
+     "commercial:seedmoa.com",
+     "finco:toss.im",
+     "commercial:gobang.kr",
+     "public:khug.or.kr"
+    ]
+   },
+   "ledger": {
+    "verdict": "PASS",
+    "relatedSlugs": [
+     "apartment-pre-sale-transfer-restriction-tax",
+     "housing-subscription-account-strategy",
+     "housing-subscription-conversion-deadline-2026",
+     "housing-subscription-income-deduction-2026",
+     "housing-subscription-ineligible-rewin-restriction"
+    ]
+   }
+  },
+  {
+   "id": "빈틈:햇살론 뱅크",
+   "query": "햇살론 뱅크",
+   "altQueries": [],
+   "track": "T2",
+   "family": "A",
+   "cluster": "credit-loan",
+   "status": "proposed",
+   "autoPick": false,
+   "manual": true,
+   "addedBy": "wave-split",
+   "wave": "햇살론",
+   "addedAt": "2026-11-17",
+   "score": 50,
+   "label": "중간",
+   "reasons": [
+    "자리 열림",
+    "금융사 7"
+   ],
+   "condition": "햇살론 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 기존 햇살론 글 9편과 세부 키워드 다르게. 선점 항목(주제 \"햇살론\")",
+   "measuredAt": "2026-12-07",
+   "demand": {
+    "rel30": 0.5,
+    "ratio7": 0.68
+   },
+   "serp": {
+    "rank": null,
+    "webDocCount": 88173,
+    "openSlots": 1,
+    "wallTop5": 1,
+    "mainGovAbove": 0,
+    "publicAbove": 1,
+    "toolAbove": 0,
+    "fincoAbove": 7,
+    "naverAbove": 0,
+    "newsWall": 9,
+    "eyeOffset": null,
+    "verdictT1": "open",
+    "verdictT2": "open",
+    "warn": [
+     "금융사 7 — 상업 의도, 광고 블록이 위에 설 수 있다"
+    ],
+    "top10": [
+     "public:kinfa.or.kr",
+     "finco:spot.wooribank.com",
+     "ugc:namu.wiki",
+     "finco:toss.im",
+     "finco:tossbank.com",
+     "public:fss.or.kr",
+     "finco:kbanknow.com",
+     "finco:tossbank.com",
+     "finco:spot.wooribank.com",
+     "finco:mybank.ibk.co.kr"
+    ]
+   },
+   "ledger": {
+    "verdict": "PASS",
+    "relatedSlugs": [
+     "haetsalon-card-june-self-employed-application",
+     "mid-range-loan-comparison-2026",
+     "misogeumyung-vs-sunshine-loan",
+     "sunshine-loan-17-vs-card-comparison",
+     "sunshine-loan-comparison"
+    ]
+   }
+  },
+  {
+   "id": "빈틈:퇴직금 수령방법 일시금",
+   "query": "퇴직금 수령방법 일시금",
+   "altQueries": [],
+   "track": "T2",
+   "family": "A",
+   "cluster": "office-tips",
+   "status": "proposed",
+   "autoPick": false,
+   "manual": true,
+   "addedBy": "naver-longtail",
+   "addedAt": "2026-10-19",
+   "score": 45,
+   "label": "중간",
+   "reasons": [
+    "자리 열림",
+    "3단어 이상",
+    "뉴스 벽 없음",
+    "웹문서 57만건",
+    "금융사 4",
+    "비슷한 우리 글 1편"
+   ],
+   "condition": "퇴직금 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 롱키워드 항목(앞말 \"퇴직금 수령방법\")",
+   "measuredAt": "2026-12-07",
+   "demand": {
+    "rel30": 0.2,
+    "ratio7": 0.69,
+    "activeDays30": 17
+   },
+   "serp": {
+    "rank": null,
+    "webDocCount": 568241,
+    "openSlots": 2,
+    "wallTop5": 2,
+    "mainGovAbove": 1,
+    "publicAbove": 1,
+    "toolAbove": 1,
+    "fincoAbove": 4,
+    "naverAbove": 0,
+    "newsWall": 3,
+    "eyeOffset": null,
+    "verdictT1": "open",
+    "verdictT2": "open",
+    "warn": [
+     "금융사 4 — 상업 의도, 광고 블록이 위에 설 수 있다"
+    ],
+    "top10": [
+     "finco:kbthink.com",
+     "commercial:lifekeep.kr",
+     "gov:moel.go.kr",
+     "public:eiec.kdi.re.kr",
+     "finco:kbthink.com",
+     "gov:jinan.go.kr",
+     "finco:okbfex.kbstar.com",
+     "tool:gov.kr",
+     "finco:banksalad.com",
+     "commercial:financefairy.co.kr"
+    ]
+   },
+   "ledger": {
+    "verdict": "PASS",
+    "relatedSlugs": [
+     "severance-3month-average-vs-ordinary",
+     "severance-interim-settlement-conditions",
+     "severance-interim-settlement-documents-by-reason",
+     "severance-irp-lump-sum-vs-pension",
+     "severance-lump-vs-installment-tax"
+    ]
+   },
+   "longtail": {
+    "words": 3,
+    "site": {
+     "cell": "3단어 이상 · 열림",
+     "cellN": 101,
+     "cellTop10": 30,
+     "cellRate": 29.7,
+     "band": "30만~100만",
+     "bandN": 189,
+     "bandTop10": 11,
+     "bandRate": 5.8
+    }
+   }
+  },
+  {
    "id": "빈틈:연말정산 신청기간",
    "query": "연말정산 신청기간",
    "altQueries": [],
@@ -3184,23 +3328,23 @@
    "label": "중간",
    "reasons": [
     "자리 열림",
-    "웹문서 23만건"
+    "웹문서 22만건"
    ],
    "condition": "청년미래적금 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 기존 청년미래적금 글 8편과 세부 키워드 다르게. 선점 항목(주제 \"청년미래적금\")",
-   "measuredAt": "2026-12-05",
+   "measuredAt": "2026-12-07",
    "demand": {
-    "rel30": 0.5,
-    "ratio7": 0.78
+    "rel30": 0.6,
+    "ratio7": 0.64
    },
    "serp": {
     "rank": null,
-    "webDocCount": 226790,
+    "webDocCount": 216413,
     "openSlots": 1,
     "wallTop5": 2,
     "mainGovAbove": 2,
     "publicAbove": 0,
     "toolAbove": 0,
-    "fincoAbove": 3,
+    "fincoAbove": 2,
     "naverAbove": 0,
     "newsWall": 15,
     "eyeOffset": null,
@@ -3214,10 +3358,10 @@
      "finco:kbthink.com",
      "ugc:namu.wiki",
      "gov:fsc.go.kr",
-     "gov:fsc.go.kr",
      "gov:job.gg.go.kr",
-     "finco:spot.wooribank.com",
-     "gov:fsc.go.kr"
+     "gov:fsc.go.kr",
+     "gov:fsc.go.kr",
+     "gov:youthcenter.go.kr"
     ]
    },
    "ledger": {
@@ -3253,7 +3397,7 @@
     "검색 신호 없음(눈금·블로그 제목)"
    ],
    "condition": "청년미래적금 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 롱키워드 항목(앞말 \"청년미래적금 신청방법\")",
-   "measuredAt": "2026-12-05",
+   "measuredAt": "2026-12-07",
    "demand": {
     "rel30": 0,
     "ratio7": null,
@@ -3261,7 +3405,7 @@
    },
    "serp": {
     "rank": null,
-    "webDocCount": 120362,
+    "webDocCount": 119203,
     "openSlots": 1,
     "wallTop5": 3,
     "mainGovAbove": 3,
@@ -3276,8 +3420,8 @@
     "warn": [],
     "top10": [
      "commercial:studygov.kr",
-     "gov:fsc.go.kr",
      "gov:youthcenter.go.kr",
+     "gov:fsc.go.kr",
      "finco:toss.im",
      "gov:fsc.go.kr",
      "gov:fsc.go.kr",
@@ -3312,74 +3456,6 @@
    }
   },
   {
-   "id": "빈틈:청약통장 납입횟수",
-   "query": "청약통장 납입횟수",
-   "altQueries": [],
-   "track": "T2",
-   "family": "A",
-   "cluster": "realestate",
-   "status": "proposed",
-   "autoPick": false,
-   "manual": true,
-   "addedBy": "wave-split",
-   "wave": "청약통장",
-   "addedAt": "2026-11-05",
-   "score": 45,
-   "label": "중간",
-   "reasons": [
-    "자리 열림",
-    "검색량 눈금 2.7",
-    "금융사 4",
-    "비슷한 우리 글 2편"
-   ],
-   "condition": "청약 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 기존 청약 글 16편과 세부 키워드 다르게. 선점 항목(주제 \"청약통장\")",
-   "measuredAt": "2026-12-05",
-   "demand": {
-    "rel30": 2.7,
-    "ratio7": 1
-   },
-   "serp": {
-    "rank": null,
-    "webDocCount": 76366,
-    "openSlots": 2,
-    "wallTop5": 3,
-    "mainGovAbove": 2,
-    "publicAbove": 1,
-    "toolAbove": 0,
-    "fincoAbove": 4,
-    "naverAbove": 0,
-    "newsWall": 4,
-    "eyeOffset": null,
-    "verdictT1": "open",
-    "verdictT2": "open",
-    "warn": [
-     "금융사 4 — 상업 의도, 광고 블록이 위에 설 수 있다"
-    ],
-    "top10": [
-     "finco:cardif.co.kr",
-     "finco:oland.kbstar.com",
-     "public:khug.or.kr",
-     "gov:molit.go.kr",
-     "gov:molit.go.kr",
-     "finco:toss.im",
-     "finco:toss.im",
-     "public:apply.lh.or.kr",
-     "commercial:gobang.kr",
-     "commercial:seedmoa.com"
-    ]
-   },
-   "ledger": {
-    "verdict": "PASS",
-    "relatedSlugs": [
-     "apartment-pre-sale-transfer-restriction-tax",
-     "housing-subscription-account-strategy",
-     "housing-subscription-conversion-deadline-2026",
-     "housing-subscription-income-deduction-2026",
-     "housing-subscription-ineligible-rewin-restriction"
-    ]
-   }
-  },
-  {
    "id": "빈틈:청년미래적금 갈아타기 조건",
    "query": "청년미래적금 갈아타기 조건",
    "altQueries": [],
@@ -3401,7 +3477,7 @@
     "비슷한 우리 글 1편"
    ],
    "condition": "청년미래적금 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 롱키워드 항목(앞말 \"청년미래적금 갈아타기\")",
-   "measuredAt": "2026-12-05",
+   "measuredAt": "2026-12-07",
    "demand": {
     "rel30": 0,
     "ratio7": null,
@@ -3409,7 +3485,7 @@
    },
    "serp": {
     "rank": null,
-    "webDocCount": 42113,
+    "webDocCount": 40714,
     "openSlots": 1,
     "wallTop5": 3,
     "mainGovAbove": 3,
@@ -3431,8 +3507,8 @@
      "gov:bokjiro.go.kr",
      "gov:fsc.go.kr",
      "finco:toss.im",
-     "gov:korea.kr",
-     "gov:fsc.go.kr"
+     "gov:fsc.go.kr",
+     "gov:korea.kr"
     ]
    },
    "ledger": {
@@ -3457,138 +3533,6 @@
      "bandTop10": 8,
      "bandRate": 17.8
     }
-   }
-  },
-  {
-   "id": "빈틈:디딤돌대출 서류",
-   "query": "디딤돌대출 서류",
-   "altQueries": [],
-   "track": "T2",
-   "family": "A",
-   "cluster": "realestate",
-   "status": "proposed",
-   "autoPick": false,
-   "manual": true,
-   "addedBy": "wave-split",
-   "wave": "디딤돌대출",
-   "addedAt": "2026-10-27",
-   "score": 45,
-   "label": "중간",
-   "reasons": [
-    "자리 열림",
-    "뉴스 벽 없음",
-    "웹문서 23만건",
-    "비슷한 우리 글 3편"
-   ],
-   "condition": "디딤돌 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 기존 디딤돌 글 5편과 세부 키워드 다르게. 선점 항목(주제 \"디딤돌대출\")",
-   "measuredAt": "2026-12-05",
-   "demand": {
-    "rel30": 0.7,
-    "ratio7": 0.71
-   },
-   "serp": {
-    "rank": null,
-    "webDocCount": 227837,
-    "openSlots": 2,
-    "wallTop5": 3,
-    "mainGovAbove": 3,
-    "publicAbove": 0,
-    "toolAbove": 1,
-    "fincoAbove": 2,
-    "naverAbove": 0,
-    "newsWall": 0,
-    "eyeOffset": null,
-    "verdictT1": "open",
-    "verdictT2": "open",
-    "warn": [],
-    "top10": [
-     "gov:bank.hf.go.kr",
-     "commercial:jungbuhome.com",
-     "finco:spot.wooribank.com",
-     "gov:housing.seoul.go.kr",
-     "gov:myhome.go.kr",
-     "gov:incheon.go.kr",
-     "tool:gov.kr",
-     "gov:nhuf.molit.go.kr",
-     "commercial:findsemusa.com",
-     "finco:kbthink.com"
-    ]
-   },
-   "ledger": {
-    "verdict": "PASS",
-    "relatedSlugs": [
-     "didimdol-2026-h2-limit-change-checklist",
-     "didimdol-bogeumjari-general-mortgage",
-     "didimdol-vs-bogeumjari-comparison",
-     "newlywed-didimdol-june-vs-july-decision",
-     "youth-housing-support-limits-2026"
-    ]
-   }
-  },
-  {
-   "id": "빈틈:햇살론 뱅크",
-   "query": "햇살론 뱅크",
-   "altQueries": [],
-   "track": "T2",
-   "family": "A",
-   "cluster": "credit-loan",
-   "status": "proposed",
-   "autoPick": false,
-   "manual": true,
-   "addedBy": "wave-split",
-   "wave": "햇살론",
-   "addedAt": "2026-11-17",
-   "score": 45,
-   "label": "중간",
-   "reasons": [
-    "자리 열림",
-    "금융사 6"
-   ],
-   "condition": "햇살론 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 기존 햇살론 글 9편과 세부 키워드 다르게. 선점 항목(주제 \"햇살론\")",
-   "measuredAt": "2026-12-05",
-   "demand": {
-    "rel30": 0.5,
-    "ratio7": 0.59
-   },
-   "serp": {
-    "rank": null,
-    "webDocCount": 89020,
-    "openSlots": 1,
-    "wallTop5": 2,
-    "mainGovAbove": 0,
-    "publicAbove": 2,
-    "toolAbove": 0,
-    "fincoAbove": 6,
-    "naverAbove": 0,
-    "newsWall": 10,
-    "eyeOffset": null,
-    "verdictT1": "open",
-    "verdictT2": "open",
-    "warn": [
-     "금융사 6 — 상업 의도, 광고 블록이 위에 설 수 있다"
-    ],
-    "top10": [
-     "public:kinfa.or.kr",
-     "finco:spot.wooribank.com",
-     "ugc:namu.wiki",
-     "public:kinfa.or.kr",
-     "finco:toss.im",
-     "finco:tossbank.com",
-     "public:fss.or.kr",
-     "finco:kbanknow.com",
-     "finco:tossbank.com",
-     "finco:spot.wooribank.com"
-    ]
-   },
-   "ledger": {
-    "verdict": "PASS",
-    "relatedSlugs": [
-     "haetsalon-card-june-self-employed-application",
-     "mid-range-loan-comparison-2026",
-     "misogeumyung-vs-sunshine-loan",
-     "sunshine-loan-17-vs-card-comparison",
-     "sunshine-loan-comparison"
-    ]
    }
   },
   {
@@ -3757,10 +3701,10 @@
     "3단어 이상",
     "빈자리 10",
     "상위 5 관공서·공단·도구 없음",
-    "웹문서 2249건"
+    "웹문서 2078건"
    ],
    "condition": "세이브택스 환급 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 선점 항목(주제 \"세이브택스 환급\"). cluster 미정, 운영자 지정 필요",
-   "measuredAt": "2026-12-05",
+   "measuredAt": "2026-12-07",
    "demand": {
     "rel30": 0.7,
     "ratio7": 1.05,
@@ -3768,7 +3712,7 @@
    },
    "serp": {
     "rank": null,
-    "webDocCount": 2249,
+    "webDocCount": 2078,
     "openSlots": 10,
     "wallTop5": 0,
     "mainGovAbove": 0,
@@ -3788,12 +3732,12 @@
      "commercial:assetnote.co.kr",
      "commercial:ssohanday.com",
      "commercial:moneytus.com",
-     "commercial:cboard.net",
+     "commercial:ssohanday.com",
      "commercial:jdi-insite.com",
-     "commercial:getdir.app",
      "commercial:economyfactory.com",
-     "commercial:cboard.net",
-     "commercial:ssohanday.com"
+     "commercial:getdir.app",
+     "commercial:refund.save-tax.co.kr",
+     "commercial:cboard.net"
     ]
    },
    "ledger": {
@@ -3801,7 +3745,75 @@
     "relatedSlugs": []
    },
    "holdBy": "pipeline",
-   "holdReason": "재측정 2026-12-05: 7일 기사 21"
+   "holdReason": "재측정 2026-12-07: 7일 기사 21"
+  },
+  {
+   "id": "빈틈:디딤돌대출 서류",
+   "query": "디딤돌대출 서류",
+   "altQueries": [],
+   "track": "T2",
+   "family": "A",
+   "cluster": "realestate",
+   "status": "hold",
+   "autoPick": false,
+   "manual": true,
+   "addedBy": "wave-split",
+   "wave": "디딤돌대출",
+   "addedAt": "2026-10-27",
+   "score": 40,
+   "label": "낮음",
+   "reasons": [
+    "자리 열림",
+    "뉴스 벽 없음",
+    "웹문서 22만건",
+    "비슷한 우리 글 3편"
+   ],
+   "condition": "디딤돌 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 기존 디딤돌 글 5편과 세부 키워드 다르게. 선점 항목(주제 \"디딤돌대출\")",
+   "measuredAt": "2026-12-07",
+   "demand": {
+    "rel30": 0.6,
+    "ratio7": 0.9
+   },
+   "serp": {
+    "rank": null,
+    "webDocCount": 221487,
+    "openSlots": 1,
+    "wallTop5": 3,
+    "mainGovAbove": 3,
+    "publicAbove": 0,
+    "toolAbove": 1,
+    "fincoAbove": 2,
+    "naverAbove": 0,
+    "newsWall": 0,
+    "eyeOffset": null,
+    "verdictT1": "open",
+    "verdictT2": "open",
+    "warn": [],
+    "top10": [
+     "gov:bank.hf.go.kr",
+     "commercial:jungbuhome.com",
+     "finco:spot.wooribank.com",
+     "gov:housing.seoul.go.kr",
+     "gov:nhuf.molit.go.kr",
+     "gov:myhome.go.kr",
+     "gov:nhuf.molit.go.kr",
+     "finco:svc.wooribank.com",
+     "gov:nhuf.molit.go.kr",
+     "tool:gov.kr"
+    ]
+   },
+   "ledger": {
+    "verdict": "PASS",
+    "relatedSlugs": [
+     "didimdol-2026-h2-limit-change-checklist",
+     "didimdol-bogeumjari-general-mortgage",
+     "didimdol-vs-bogeumjari-comparison",
+     "newlywed-didimdol-june-vs-july-decision",
+     "youth-housing-support-limits-2026"
+    ]
+   },
+   "holdBy": "pipeline",
+   "holdReason": "재측정 2026-12-07: 점수 40"
   },
   {
    "id": "빈틈:청년미래적금 갈아타기 신청",
@@ -3824,7 +3836,7 @@
     "비슷한 우리 글 1편"
    ],
    "condition": "청년미래적금 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 롱키워드 항목(앞말 \"청년미래적금 갈아타기\")",
-   "measuredAt": "2026-12-05",
+   "measuredAt": "2026-12-07",
    "demand": {
     "rel30": 0,
     "ratio7": null,
@@ -3832,7 +3844,7 @@
    },
    "serp": {
     "rank": null,
-    "webDocCount": 37036,
+    "webDocCount": 36182,
     "openSlots": 1,
     "wallTop5": 3,
     "mainGovAbove": 3,
@@ -3848,13 +3860,13 @@
     "top10": [
      "ugc:namu.wiki",
      "gov:fsc.go.kr",
-     "gov:fsc.go.kr",
      "finco:kbthink.com",
      "gov:fsc.go.kr",
+     "gov:fsc.go.kr",
      "gov:job.gg.go.kr",
+     "gov:fsc.go.kr",
+     "gov:fsc.go.kr",
      "gov:bokjiro.go.kr",
-     "gov:fsc.go.kr",
-     "gov:fsc.go.kr",
      "gov:fsc.go.kr"
     ]
    },
@@ -3882,7 +3894,7 @@
     }
    },
    "holdBy": "pipeline",
-   "holdReason": "재측정 2026-12-05: 점수 40"
+   "holdReason": "재측정 2026-12-07: 점수 40"
   },
   {
    "id": "빈틈:국민연금 조기수령 신청방법",
@@ -3902,11 +3914,11 @@
     "3단어 이상",
     "빈자리 4",
     "뉴스 벽 없음",
-    "웹문서 33만건",
+    "웹문서 34만건",
     "검색량 눈금 1.6"
    ],
    "condition": "국민연금 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 롱키워드 항목(앞말 \"국민연금 조기수령\")",
-   "measuredAt": "2026-12-05",
+   "measuredAt": "2026-12-07",
    "demand": {
     "rel30": 1.6,
     "ratio7": 1.14,
@@ -3914,7 +3926,7 @@
    },
    "serp": {
     "rank": null,
-    "webDocCount": 328569,
+    "webDocCount": 340245,
     "openSlots": 4,
     "wallTop5": 4,
     "mainGovAbove": 0,
@@ -3930,14 +3942,14 @@
     "top10": [
      "public:nps.or.kr",
      "public:nps.or.kr",
+     "public:nps.or.kr",
      "commercial:help.3o3.co.kr",
      "public:nps.or.kr",
      "public:nps.or.kr",
      "ugc:in.naver.com",
-     "commercial:npsonair.kr",
      "public:nps.or.kr",
-     "public:nps.or.kr",
-     "commercial:ksw-news.com"
+     "commercial:ksw-news.com",
+     "commercial:pension.sakurakdh.com"
     ]
    },
    "ledger": {
@@ -3960,7 +3972,7 @@
     }
    },
    "holdBy": "pipeline",
-   "holdReason": "재측정 2026-12-05: 상위5 관공서·공단·도구 4"
+   "holdReason": "재측정 2026-12-07: 상위5 관공서·공단·도구 4"
   },
   {
    "id": "빈틈:국민연금 추납 금액",
@@ -4211,43 +4223,43 @@
    "label": "낮음",
    "reasons": [
     "3단어 이상",
-    "빈자리 4",
+    "빈자리 6",
     "비슷한 우리 글 1편"
    ],
    "condition": "ISA 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 기존 ISA 글 10편과 세부 키워드 다르게. 선점 항목(주제 \"ISA 계좌\")",
-   "measuredAt": "2026-12-05",
+   "measuredAt": "2026-12-07",
    "demand": {
     "rel30": 0.1,
     "ratio7": null
    },
    "serp": {
     "rank": null,
-    "webDocCount": 44018,
-    "openSlots": 4,
+    "webDocCount": 43841,
+    "openSlots": 6,
     "wallTop5": 2,
     "mainGovAbove": 2,
     "publicAbove": 0,
     "toolAbove": 0,
     "fincoAbove": 1,
     "naverAbove": 0,
-    "newsWall": 24,
+    "newsWall": 23,
     "eyeOffset": null,
     "verdictT1": "open",
     "verdictT2": "closed",
     "warn": [
-     "뉴스 블록 경고 (7일 기사 24)"
+     "뉴스 블록 경고 (7일 기사 23)"
     ],
     "top10": [
      "gov:fsc.go.kr",
-     "commercial:korcham.net",
      "gov:fsc.go.kr",
+     "commercial:korcham.net",
      "finco:toss.im",
      "ugc:in.naver.com",
      "press:biz.chosun.com",
-     "press:news.kbs.co.kr",
-     "press:joongang.co.kr",
      "commercial:kcgf.kr",
-     "commercial:korcham.net"
+     "commercial:wealthmoa.com",
+     "ugc:in.naver.com",
+     "commercial:dogdrip.net"
     ]
    },
    "ledger": {
@@ -4261,78 +4273,7 @@
     ]
    },
    "holdBy": "pipeline",
-   "holdReason": "재측정 2026-12-05: 7일 기사 24"
-  },
-  {
-   "id": "빈틈:국민연금 환급",
-   "query": "국민연금 환급",
-   "altQueries": [],
-   "track": "T2",
-   "family": "A",
-   "cluster": "pension",
-   "status": "hold",
-   "autoPick": true,
-   "manual": true,
-   "addedBy": "wave-split",
-   "wave": "국민연금",
-   "addedAt": "2026-11-30",
-   "score": 20,
-   "label": "낮음",
-   "reasons": [
-    "빈자리 4",
-    "웹문서 90만건",
-    "검색량 눈금 1",
-    "최근 7일 1.59배"
-   ],
-   "condition": "국민연금 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 기존 국민연금 글 33편과 세부 키워드 다르게. 선점 항목(주제 \"국민연금\")",
-   "measuredAt": "2026-12-05",
-   "demand": {
-    "rel30": 1,
-    "ratio7": 1.59,
-    "born": false
-   },
-   "serp": {
-    "rank": null,
-    "webDocCount": 903284,
-    "openSlots": 4,
-    "wallTop5": 3,
-    "mainGovAbove": 0,
-    "publicAbove": 2,
-    "toolAbove": 2,
-    "fincoAbove": 0,
-    "naverAbove": 0,
-    "newsWall": 16,
-    "eyeOffset": null,
-    "verdictT1": "open",
-    "verdictT2": "closed",
-    "warn": [
-     "뉴스 블록 경고 (7일 기사 16)"
-    ],
-    "top10": [
-     "commercial:edithvolo.com",
-     "commercial:edithvolo.com",
-     "public:nps.or.kr",
-     "tool:si4n.nhis.or.kr",
-     "public:nps.or.kr",
-     "public:nps.or.kr",
-     "commercial:bananawork.tokyo",
-     "commercial:npsonair.kr",
-     "tool:gov.kr",
-     "public:nps.or.kr"
-    ]
-   },
-   "ledger": {
-    "verdict": "PASS",
-    "relatedSlugs": [
-     "national-pension-cancel-withdrawal-by-member-type",
-     "national-pension-credit-birth-military-unemployment",
-     "national-pension-early-receive-breakeven",
-     "national-pension-expected-amount-lookup",
-     "national-pension-first-premium-support-2009"
-    ]
-   },
-   "holdBy": "pipeline",
-   "holdReason": "재측정 2026-12-05: 7일 기사 16"
+   "holdReason": "재측정 2026-12-07: 7일 기사 23"
   },
   {
    "id": "빈틈:퇴직연금 DC형 수령방법",
@@ -4567,6 +4508,160 @@
    "holdReason": "재측정 2026-12-06: 상위5 관공서·공단·도구 5"
   },
   {
+   "id": "빈틈:ISA 계좌 연장",
+   "query": "ISA 계좌 연장",
+   "altQueries": [],
+   "track": "T2",
+   "family": "A",
+   "cluster": "savings",
+   "status": "hold",
+   "autoPick": true,
+   "manual": true,
+   "addedBy": "naver-longtail",
+   "addedAt": "2026-10-25",
+   "score": 20,
+   "label": "낮음",
+   "reasons": [
+    "3단어 이상",
+    "빈자리 4",
+    "상위 5 관공서·공단·도구 없음",
+    "금융사 6",
+    "비슷한 우리 글 1편"
+   ],
+   "condition": "ISA 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 롱키워드 항목(앞말 \"ISA 계좌\")",
+   "measuredAt": "2026-12-07",
+   "demand": {
+    "rel30": 0.4,
+    "ratio7": 0.9,
+    "activeDays30": 27
+   },
+   "serp": {
+    "rank": null,
+    "webDocCount": 81127,
+    "openSlots": 4,
+    "wallTop5": 0,
+    "mainGovAbove": 0,
+    "publicAbove": 0,
+    "toolAbove": 0,
+    "fincoAbove": 6,
+    "naverAbove": 0,
+    "newsWall": 49,
+    "eyeOffset": null,
+    "verdictT1": "closed",
+    "verdictT2": "closed",
+    "warn": [
+     "금융사 6 — 상업 의도, 광고 블록이 위에 설 수 있다"
+    ],
+    "top10": [
+     "commercial:ai.bznav.com",
+     "finco:truefriend.com",
+     "finco:kbsec.com",
+     "finco:shinhansec.com",
+     "finco:obank.kbstar.com",
+     "commercial:tjinmoney.com",
+     "commercial:allinfoland.com",
+     "finco:obank.kbstar.com",
+     "commercial:financefairy.co.kr",
+     "finco:kebhana.com"
+    ]
+   },
+   "ledger": {
+    "verdict": "PASS",
+    "relatedSlugs": [
+     "isa-account-advantages-tax-exempt-basis",
+     "isa-account-comparison",
+     "isa-disadvantages-principal-withdrawal",
+     "isa-discretionary-vs-trust-comparison",
+     "isa-early-termination-tax"
+    ]
+   },
+   "longtail": {
+    "words": 3,
+    "site": {
+     "cell": "3단어 이상 · 열림",
+     "cellN": 101,
+     "cellTop10": 30,
+     "cellRate": 29.7,
+     "band": "3만~10만",
+     "bandN": 45,
+     "bandTop10": 8,
+     "bandRate": 17.8
+    }
+   },
+   "holdBy": "pipeline",
+   "holdReason": "재측정 2026-12-07: 7일 기사 49"
+  },
+  {
+   "id": "빈틈:국민연금 환급",
+   "query": "국민연금 환급",
+   "altQueries": [],
+   "track": "T2",
+   "family": "A",
+   "cluster": "pension",
+   "status": "hold",
+   "autoPick": true,
+   "manual": true,
+   "addedBy": "wave-split",
+   "wave": "국민연금",
+   "addedAt": "2026-11-30",
+   "score": 15,
+   "label": "낮음",
+   "reasons": [
+    "웹문서 91만건",
+    "검색량 눈금 1",
+    "최근 7일 1.59배"
+   ],
+   "condition": "국민연금 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 기존 국민연금 글 33편과 세부 키워드 다르게. 선점 항목(주제 \"국민연금\")",
+   "measuredAt": "2026-12-07",
+   "demand": {
+    "rel30": 1,
+    "ratio7": 1.59,
+    "born": false
+   },
+   "serp": {
+    "rank": null,
+    "webDocCount": 907644,
+    "openSlots": 3,
+    "wallTop5": 3,
+    "mainGovAbove": 0,
+    "publicAbove": 1,
+    "toolAbove": 3,
+    "fincoAbove": 0,
+    "naverAbove": 0,
+    "newsWall": 17,
+    "eyeOffset": null,
+    "verdictT1": "closed",
+    "verdictT2": "closed",
+    "warn": [
+     "뉴스 블록 경고 (7일 기사 17)"
+    ],
+    "top10": [
+     "commercial:edithvolo.com",
+     "commercial:edithvolo.com",
+     "public:nps.or.kr",
+     "tool:si4n.nhis.or.kr",
+     "tool:gov.kr",
+     "public:nps.or.kr",
+     "commercial:bananawork.tokyo",
+     "public:nps.or.kr",
+     "tool:gov.kr",
+     "public:nps.or.kr"
+    ]
+   },
+   "ledger": {
+    "verdict": "PASS",
+    "relatedSlugs": [
+     "national-pension-cancel-withdrawal-by-member-type",
+     "national-pension-credit-birth-military-unemployment",
+     "national-pension-early-receive-breakeven",
+     "national-pension-expected-amount-lookup",
+     "national-pension-first-premium-support-2009"
+    ]
+   },
+   "holdBy": "pipeline",
+   "holdReason": "재측정 2026-12-07: 도구 3 · 7일 기사 17"
+  },
+  {
    "id": "빈틈:부모급여 언제까지",
    "query": "부모급여 언제까지",
    "altQueries": [],
@@ -4631,89 +4726,6 @@
    },
    "holdBy": "pipeline",
    "holdReason": "재측정 2026-12-06: 7일 기사 21"
-  },
-  {
-   "id": "빈틈:ISA 계좌 연장",
-   "query": "ISA 계좌 연장",
-   "altQueries": [],
-   "track": "T2",
-   "family": "A",
-   "cluster": "savings",
-   "status": "hold",
-   "autoPick": true,
-   "manual": true,
-   "addedBy": "naver-longtail",
-   "addedAt": "2026-10-25",
-   "score": 15,
-   "label": "낮음",
-   "reasons": [
-    "3단어 이상",
-    "상위 5 관공서·공단·도구 없음",
-    "금융사 7",
-    "비슷한 우리 글 1편"
-   ],
-   "condition": "ISA 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 롱키워드 항목(앞말 \"ISA 계좌\")",
-   "measuredAt": "2026-12-05",
-   "demand": {
-    "rel30": 0.4,
-    "ratio7": 0.9,
-    "activeDays30": 27
-   },
-   "serp": {
-    "rank": null,
-    "webDocCount": 82876,
-    "openSlots": 3,
-    "wallTop5": 0,
-    "mainGovAbove": 0,
-    "publicAbove": 0,
-    "toolAbove": 0,
-    "fincoAbove": 7,
-    "naverAbove": 0,
-    "newsWall": 49,
-    "eyeOffset": null,
-    "verdictT1": "closed",
-    "verdictT2": "closed",
-    "warn": [
-     "금융사 7 — 상업 의도, 광고 블록이 위에 설 수 있다"
-    ],
-    "top10": [
-     "finco:truefriend.com",
-     "commercial:ai.bznav.com",
-     "finco:kbsec.com",
-     "commercial:tjinmoney.com",
-     "finco:shinhansec.com",
-     "finco:obank.kbstar.com",
-     "finco:kbsec.com",
-     "commercial:allinfoland.com",
-     "finco:obank.kbstar.com",
-     "finco:toss.im"
-    ]
-   },
-   "ledger": {
-    "verdict": "PASS",
-    "relatedSlugs": [
-     "isa-account-advantages-tax-exempt-basis",
-     "isa-account-comparison",
-     "isa-disadvantages-principal-withdrawal",
-     "isa-discretionary-vs-trust-comparison",
-     "isa-early-termination-tax"
-    ]
-   },
-   "longtail": {
-    "words": 3,
-    "site": {
-     "cell": "3단어 이상 · 열림",
-     "cellN": 101,
-     "cellTop10": 30,
-     "cellRate": 29.7,
-     "band": "3만~10만",
-     "bandN": 45,
-     "bandTop10": 8,
-     "bandRate": 17.8
-    }
-   },
-   "holdBy": "pipeline",
-   "holdReason": "재측정 2026-12-05: 7일 기사 49"
   },
   {
    "id": "빈틈:종부세 고지서",
@@ -4852,6 +4864,72 @@
    "holdReason": "재측정 2026-12-06: 7일 기사 33"
   },
   {
+   "id": "빈틈:전입신고 확정일자",
+   "query": "전입신고 확정일자",
+   "altQueries": [],
+   "track": "T2",
+   "family": "A",
+   "cluster": "realestate",
+   "status": "hold",
+   "autoPick": false,
+   "manual": true,
+   "addedBy": "wave-split",
+   "wave": "전입신고",
+   "score": 10,
+   "label": "낮음",
+   "reasons": [
+    "웹문서 96만건",
+    "검색량 눈금 8.3"
+   ],
+   "condition": "전입신고 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 기존 전입신고 글 4편과 세부 키워드 다르게. 선점 항목(다음 물결 \"전입신고\"), 운영자 [발행 지시]로만 쓴다",
+   "measuredAt": "2026-12-07",
+   "demand": {
+    "rel30": 8.3,
+    "ratio7": 1.07
+   },
+   "serp": {
+    "rank": null,
+    "webDocCount": 957485,
+    "openSlots": 2,
+    "wallTop5": 2,
+    "mainGovAbove": 1,
+    "publicAbove": 0,
+    "toolAbove": 1,
+    "fincoAbove": 1,
+    "naverAbove": 0,
+    "newsWall": 16,
+    "eyeOffset": null,
+    "verdictT1": "open",
+    "verdictT2": "closed",
+    "warn": [
+     "뉴스 블록 경고 (7일 기사 16)"
+    ],
+    "top10": [
+     "tool:gov.kr",
+     "commercial:goldpond.kr",
+     "ugc:in.naver.com",
+     "gov:yongin.go.kr",
+     "finco:banksalad.com",
+     "gov:samcheok.go.kr",
+     "gov:yeonje.go.kr",
+     "gov:sejong.go.kr",
+     "gov:seosan.go.kr",
+     "gov:suyeong.go.kr"
+    ]
+   },
+   "ledger": {
+    "verdict": "PASS",
+    "relatedSlugs": [
+     "move-in-14day-deadline-fine",
+     "move-in-report-missing-fine",
+     "move-in-report-required-documents",
+     "online-resident-transfer-procedure"
+    ]
+   },
+   "holdBy": "pipeline",
+   "holdReason": "재측정 2026-12-07: 7일 기사 16"
+  },
+  {
    "id": "빈틈:종부세 개편",
    "query": "종부세 개편",
    "altQueries": [],
@@ -4934,12 +5012,12 @@
    "label": "낮음",
    "reasons": [
     "3단어 이상",
-    "웹문서 66만건",
+    "웹문서 67만건",
     "검색량 눈금 2.9",
     "비슷한 우리 글 1편"
    ],
    "condition": "기초연금 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 롱키워드 항목(앞말 \"기초연금 수급\")",
-   "measuredAt": "2026-12-05",
+   "measuredAt": "2026-12-07",
    "demand": {
     "rel30": 2.9,
     "ratio7": 0.96,
@@ -4947,7 +5025,7 @@
    },
    "serp": {
     "rank": null,
-    "webDocCount": 660305,
+    "webDocCount": 674153,
     "openSlots": 3,
     "wallTop5": 3,
     "mainGovAbove": 3,
@@ -4955,12 +5033,12 @@
     "toolAbove": 0,
     "fincoAbove": 0,
     "naverAbove": 0,
-    "newsWall": 16,
+    "newsWall": 19,
     "eyeOffset": null,
     "verdictT1": "open",
     "verdictT2": "closed",
     "warn": [
-     "뉴스 블록 경고 (7일 기사 16)"
+     "뉴스 블록 경고 (7일 기사 19)"
     ],
     "top10": [
      "gov:basicpension.mohw.go.kr",
@@ -4971,8 +5049,8 @@
      "stale-commercial:antennagom.com",
      "gov:basicpension.mohw.go.kr",
      "gov:basicpension.mohw.go.kr",
-     "gov:daegu.go.kr",
-     "gov:basicpension.mohw.go.kr"
+     "public:nps.or.kr",
+     "gov:daegu.go.kr"
     ]
    },
    "ledger": {
@@ -4997,92 +5075,7 @@
     }
    },
    "holdBy": "pipeline",
-   "holdReason": "재측정 2026-12-05: 7일 기사 16"
-  },
-  {
-   "id": "빈틈:ISA 계좌 비과세 한도",
-   "query": "ISA 계좌 비과세 한도",
-   "altQueries": [
-    "ISA 계좌 비과세"
-   ],
-   "track": "T2",
-   "family": "A",
-   "cluster": "savings",
-   "status": "hold",
-   "autoPick": false,
-   "manual": true,
-   "addedBy": "naver-longtail",
-   "addedAt": "2026-10-25",
-   "score": 10,
-   "label": "낮음",
-   "reasons": [
-    "3단어 이상",
-    "금융사 7",
-    "비슷한 우리 글 1편"
-   ],
-   "condition": "ISA 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 롱키워드 항목(앞말 \"ISA 계좌\")",
-   "measuredAt": "2026-12-05",
-   "demand": {
-    "rel30": 0.1,
-    "ratio7": 1.14,
-    "activeDays30": 19
-   },
-   "serp": {
-    "rank": null,
-    "webDocCount": 84491,
-    "openSlots": 2,
-    "wallTop5": 1,
-    "mainGovAbove": 0,
-    "publicAbove": 0,
-    "toolAbove": 1,
-    "fincoAbove": 7,
-    "naverAbove": 0,
-    "newsWall": 22,
-    "eyeOffset": null,
-    "verdictT1": "open",
-    "verdictT2": "closed",
-    "warn": [
-     "뉴스 블록 경고 (7일 기사 22)",
-     "금융사 7 — 상업 의도, 광고 블록이 위에 설 수 있다"
-    ],
-    "top10": [
-     "finco:obank.kbstar.com",
-     "finco:securities.miraeasset.com",
-     "finco:obank.kbstar.com",
-     "commercial:jinipost.com",
-     "tool:finlife.fss.or.kr",
-     "finco:shinhansec.com",
-     "finco:toss.im",
-     "finco:kbsec.com",
-     "commercial:mynamuhbegin.com",
-     "finco:kbsec.com"
-    ]
-   },
-   "ledger": {
-    "verdict": "PASS",
-    "relatedSlugs": [
-     "isa-account-advantages-tax-exempt-basis",
-     "isa-account-comparison",
-     "isa-disadvantages-principal-withdrawal",
-     "isa-discretionary-vs-trust-comparison",
-     "isa-early-termination-tax"
-    ]
-   },
-   "longtail": {
-    "words": 4,
-    "site": {
-     "cell": "3단어 이상 · 열림",
-     "cellN": 101,
-     "cellTop10": 30,
-     "cellRate": 29.7,
-     "band": "3만~10만",
-     "bandN": 45,
-     "bandTop10": 8,
-     "bandRate": 17.8
-    }
-   },
-   "holdBy": "pipeline",
-   "holdReason": "재측정 2026-12-05: 7일 기사 22"
+   "holdReason": "재측정 2026-12-07: 7일 기사 19"
   },
   {
    "id": "빈틈:햇살론유스 신청",
@@ -5373,72 +5366,6 @@
    "holdReason": "재측정 2026-12-06: 상위5 관공서·공단·도구 4"
   },
   {
-   "id": "빈틈:전세보증보험 비용",
-   "query": "전세보증보험 비용",
-   "altQueries": [],
-   "track": "T2",
-   "family": "A",
-   "cluster": "realestate",
-   "status": "hold",
-   "autoPick": false,
-   "manual": true,
-   "addedBy": "wave-split",
-   "wave": "전세보증보험",
-   "addedAt": "2026-10-17",
-   "score": 10,
-   "label": "낮음",
-   "reasons": [
-    "웹문서 132만건",
-    "검색량 눈금 2"
-   ],
-   "condition": "전세보증보험 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 기존 전세보증보험 글 4편과 세부 키워드 다르게. 선점 항목(주제 \"전세보증보험\")",
-   "measuredAt": "2026-12-05",
-   "demand": {
-    "rel30": 2,
-    "ratio7": 0.87
-   },
-   "serp": {
-    "rank": null,
-    "webDocCount": 1321844,
-    "openSlots": 2,
-    "wallTop5": 5,
-    "mainGovAbove": 2,
-    "publicAbove": 1,
-    "toolAbove": 2,
-    "fincoAbove": 2,
-    "naverAbove": 0,
-    "newsWall": 14,
-    "eyeOffset": null,
-    "verdictT1": "closed",
-    "verdictT2": "closed",
-    "warn": [],
-    "top10": [
-     "gov:housing.seoul.go.kr",
-     "public:khug.or.kr",
-     "tool:xn--989a00af8jnslv3dba.com",
-     "gov:housing.seoul.go.kr",
-     "tool:jhnsoft.co.kr",
-     "commercial:zippoom.com",
-     "finco:kbthink.com",
-     "finco:banksalad.com",
-     "public:khug.or.kr",
-     "commercial:ajd.co.kr"
-    ]
-   },
-   "ledger": {
-    "verdict": "PASS",
-    "relatedSlugs": [
-     "jeonse-deposit-guarantee-application-timing",
-     "jeonse-deposit-guarantee-eligibility-conditions",
-     "jeonse-deposit-insurance-3company-comparison",
-     "jeonse-guarantee-hug-vs-sgi-compare",
-     "youth-jeonse-deposit-return-hug"
-    ]
-   },
-   "holdBy": "pipeline",
-   "holdReason": "재측정 2026-12-05: 상위5 관공서·공단·도구 5"
-  },
-  {
    "id": "빈틈:실손보험 청구 서류",
    "query": "실손보험 청구 서류",
    "altQueries": [],
@@ -5459,7 +5386,7 @@
     "비슷한 우리 글 1편"
    ],
    "condition": "실손보험 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 롱키워드 항목(앞말 \"실손보험 청구\")",
-   "measuredAt": "2026-12-05",
+   "measuredAt": "2026-12-07",
    "demand": {
     "rel30": 3.3,
     "ratio7": 0.84,
@@ -5467,7 +5394,7 @@
    },
    "serp": {
     "rank": null,
-    "webDocCount": 233222,
+    "webDocCount": 231579,
     "openSlots": 1,
     "wallTop5": 4,
     "mainGovAbove": 1,
@@ -5475,7 +5402,7 @@
     "toolAbove": 0,
     "fincoAbove": 3,
     "naverAbove": 0,
-    "newsWall": 13,
+    "newsWall": 15,
     "eyeOffset": null,
     "verdictT1": "closed",
     "verdictT2": "closed",
@@ -5487,9 +5414,9 @@
      "public:silson24.or.kr",
      "commercial:samsunglife.com",
      "finco:samsungfire.com",
+     "finco:hanwhalife.com",
      "public:fss.or.kr",
      "finco:hi.co.kr",
-     "finco:hanwhalife.com",
      "naver:pay.naver.com"
     ]
    },
@@ -5517,7 +5444,7 @@
     }
    },
    "holdBy": "pipeline",
-   "holdReason": "재측정 2026-12-05: 상위5 관공서·공단·도구 4"
+   "holdReason": "재측정 2026-12-07: 상위5 관공서·공단·도구 4"
   },
   {
    "id": "빈틈:청년도약계좌 신청",
@@ -5584,6 +5511,159 @@
    },
    "holdBy": "pipeline",
    "holdReason": "재측정 2026-12-06: 7일 기사 48"
+  },
+  {
+   "id": "빈틈:ISA 계좌 비과세 한도",
+   "query": "ISA 계좌 비과세 한도",
+   "altQueries": [
+    "ISA 계좌 비과세"
+   ],
+   "track": "T2",
+   "family": "A",
+   "cluster": "savings",
+   "status": "hold",
+   "autoPick": false,
+   "manual": true,
+   "addedBy": "naver-longtail",
+   "addedAt": "2026-10-25",
+   "score": 5,
+   "label": "낮음",
+   "reasons": [
+    "3단어 이상",
+    "금융사 8",
+    "비슷한 우리 글 1편"
+   ],
+   "condition": "ISA 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 롱키워드 항목(앞말 \"ISA 계좌\")",
+   "measuredAt": "2026-12-07",
+   "demand": {
+    "rel30": 0.1,
+    "ratio7": 1.14,
+    "activeDays30": 19
+   },
+   "serp": {
+    "rank": null,
+    "webDocCount": 84401,
+    "openSlots": 1,
+    "wallTop5": 1,
+    "mainGovAbove": 0,
+    "publicAbove": 0,
+    "toolAbove": 1,
+    "fincoAbove": 8,
+    "naverAbove": 0,
+    "newsWall": 23,
+    "eyeOffset": null,
+    "verdictT1": "open",
+    "verdictT2": "closed",
+    "warn": [
+     "뉴스 블록 경고 (7일 기사 23)",
+     "금융사 8 — 상업 의도, 광고 블록이 위에 설 수 있다"
+    ],
+    "top10": [
+     "finco:obank.kbstar.com",
+     "finco:securities.miraeasset.com",
+     "commercial:jinipost.com",
+     "finco:obank.kbstar.com",
+     "tool:finlife.fss.or.kr",
+     "finco:shinhansec.com",
+     "finco:tossbank.com",
+     "finco:kbsec.com",
+     "finco:toss.im",
+     "finco:kbsec.com"
+    ]
+   },
+   "ledger": {
+    "verdict": "PASS",
+    "relatedSlugs": [
+     "isa-account-advantages-tax-exempt-basis",
+     "isa-account-comparison",
+     "isa-disadvantages-principal-withdrawal",
+     "isa-discretionary-vs-trust-comparison",
+     "isa-early-termination-tax"
+    ]
+   },
+   "longtail": {
+    "words": 4,
+    "site": {
+     "cell": "3단어 이상 · 열림",
+     "cellN": 101,
+     "cellTop10": 30,
+     "cellRate": 29.7,
+     "band": "3만~10만",
+     "bandN": 45,
+     "bandTop10": 8,
+     "bandRate": 17.8
+    }
+   },
+   "holdBy": "pipeline",
+   "holdReason": "재측정 2026-12-07: 7일 기사 23"
+  },
+  {
+   "id": "빈틈:전세보증보험 비용",
+   "query": "전세보증보험 비용",
+   "altQueries": [],
+   "track": "T2",
+   "family": "A",
+   "cluster": "realestate",
+   "status": "hold",
+   "autoPick": false,
+   "manual": true,
+   "addedBy": "wave-split",
+   "wave": "전세보증보험",
+   "addedAt": "2026-10-17",
+   "score": 5,
+   "label": "낮음",
+   "reasons": [
+    "웹문서 133만건",
+    "검색량 눈금 2"
+   ],
+   "condition": "전세보증보험 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 특정 금융사 권유·\"가능\" 표현 금지(금소법 가드), 정보 프레임. 기존 전세보증보험 글 4편과 세부 키워드 다르게. 선점 항목(주제 \"전세보증보험\")",
+   "measuredAt": "2026-12-07",
+   "demand": {
+    "rel30": 2,
+    "ratio7": 0.87
+   },
+   "serp": {
+    "rank": null,
+    "webDocCount": 1333905,
+    "openSlots": 2,
+    "wallTop5": 5,
+    "mainGovAbove": 2,
+    "publicAbove": 2,
+    "toolAbove": 2,
+    "fincoAbove": 2,
+    "naverAbove": 0,
+    "newsWall": 16,
+    "eyeOffset": null,
+    "verdictT1": "closed",
+    "verdictT2": "closed",
+    "warn": [
+     "뉴스 블록 경고 (7일 기사 16)"
+    ],
+    "top10": [
+     "gov:housing.seoul.go.kr",
+     "public:khug.or.kr",
+     "tool:xn--989a00af8jnslv3dba.com",
+     "gov:housing.seoul.go.kr",
+     "public:khug.or.kr",
+     "tool:jhnsoft.co.kr",
+     "commercial:zippoom.com",
+     "finco:kbthink.com",
+     "commercial:naezipscan.com",
+     "finco:banksalad.com"
+    ]
+   },
+   "ledger": {
+    "verdict": "PASS",
+    "relatedSlugs": [
+     "jeonse-deposit-guarantee-application-timing",
+     "jeonse-deposit-guarantee-eligibility-conditions",
+     "jeonse-deposit-insurance-3company-comparison",
+     "jeonse-guarantee-hug-vs-sgi-compare",
+     "youth-jeonse-deposit-return-hug"
+    ]
+   },
+   "holdBy": "pipeline",
+   "holdReason": "재측정 2026-12-07: 상위5 관공서·공단·도구 5 · 7일 기사 16"
   },
   {
    "id": "빈틈:ISA 계좌 이전",
@@ -5728,6 +5808,86 @@
    "holdReason": "재측정 2026-12-06: 7일 기사 35"
   },
   {
+   "id": "빈틈:연말정산 소득공제 한도",
+   "query": "연말정산 소득공제 한도",
+   "altQueries": [],
+   "track": "T2",
+   "family": "A",
+   "cluster": "tax",
+   "status": "hold",
+   "autoPick": false,
+   "manual": true,
+   "addedBy": "naver-longtail",
+   "addedAt": "2026-10-25",
+   "score": 5,
+   "label": "낮음",
+   "reasons": [
+    "3단어 이상",
+    "웹문서 45만건",
+    "비슷한 우리 글 2편"
+   ],
+   "condition": "연말정산 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 롱키워드 항목(앞말 \"연말정산 소득공제\")",
+   "measuredAt": "2026-12-07",
+   "demand": {
+    "rel30": 0.6,
+    "ratio7": 0.87,
+    "activeDays30": 28
+   },
+   "serp": {
+    "rank": null,
+    "webDocCount": 445064,
+    "openSlots": 2,
+    "wallTop5": 3,
+    "mainGovAbove": 3,
+    "publicAbove": 0,
+    "toolAbove": 0,
+    "fincoAbove": 2,
+    "naverAbove": 0,
+    "newsWall": 44,
+    "eyeOffset": null,
+    "verdictT1": "closed",
+    "verdictT2": "closed",
+    "warn": [],
+    "top10": [
+     "gov:nts.go.kr",
+     "commercial:help.3o3.co.kr",
+     "gov:nts.go.kr",
+     "finco:card.hyundaicard.com",
+     "gov:nts.go.kr",
+     "gov:nts.go.kr",
+     "gov:nts.go.kr",
+     "gov:nts.go.kr",
+     "finco:kbthink.com",
+     "org:koreatax.org"
+    ]
+   },
+   "ledger": {
+    "verdict": "PASS",
+    "relatedSlugs": [
+     "dependent-deduction-guide",
+     "dual-employment-year-end-tax-combined-filing",
+     "holiday-bonus-tax-withholding-year-end",
+     "hometax-mobile-guide",
+     "long-term-mortgage-interest-deduction-2026"
+    ]
+   },
+   "longtail": {
+    "words": 3,
+    "site": {
+     "cell": "3단어 이상 · 열림",
+     "cellN": 101,
+     "cellTop10": 30,
+     "cellRate": 29.7,
+     "band": "30만~100만",
+     "bandN": 189,
+     "bandTop10": 11,
+     "bandRate": 5.8
+    }
+   },
+   "holdBy": "pipeline",
+   "holdReason": "재측정 2026-12-07: 7일 기사 44"
+  },
+  {
    "id": "빈틈:부모급여 어린이집",
    "query": "부모급여 어린이집",
    "altQueries": [],
@@ -5787,88 +5947,6 @@
    },
    "holdBy": "pipeline",
    "holdReason": "재측정 2026-12-06: 7일 기사 66"
-  },
-  {
-   "id": "빈틈:연말정산 소득공제 한도",
-   "query": "연말정산 소득공제 한도",
-   "altQueries": [],
-   "track": "T2",
-   "family": "A",
-   "cluster": "tax",
-   "status": "hold",
-   "autoPick": false,
-   "manual": true,
-   "addedBy": "naver-longtail",
-   "addedAt": "2026-10-25",
-   "score": 0,
-   "label": "낮음",
-   "reasons": [
-    "3단어 이상",
-    "웹문서 45만건",
-    "비슷한 우리 글 2편"
-   ],
-   "condition": "연말정산 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 롱키워드 항목(앞말 \"연말정산 소득공제\")",
-   "measuredAt": "2026-12-05",
-   "demand": {
-    "rel30": 0.6,
-    "ratio7": 0.87,
-    "activeDays30": 28
-   },
-   "serp": {
-    "rank": null,
-    "webDocCount": 447538,
-    "openSlots": 1,
-    "wallTop5": 4,
-    "mainGovAbove": 4,
-    "publicAbove": 0,
-    "toolAbove": 0,
-    "fincoAbove": 2,
-    "naverAbove": 0,
-    "newsWall": 39,
-    "eyeOffset": null,
-    "verdictT1": "closed",
-    "verdictT2": "closed",
-    "warn": [
-     "뉴스 블록 경고 (7일 기사 39)"
-    ],
-    "top10": [
-     "gov:nts.go.kr",
-     "commercial:help.3o3.co.kr",
-     "gov:nts.go.kr",
-     "gov:nts.go.kr",
-     "gov:nts.go.kr",
-     "gov:nts.go.kr",
-     "finco:kbthink.com",
-     "gov:nts.go.kr",
-     "finco:cardif.co.kr",
-     "naver:mybiz.pay.naver.com"
-    ]
-   },
-   "ledger": {
-    "verdict": "PASS",
-    "relatedSlugs": [
-     "dependent-deduction-guide",
-     "dual-employment-year-end-tax-combined-filing",
-     "holiday-bonus-tax-withholding-year-end",
-     "hometax-mobile-guide",
-     "long-term-mortgage-interest-deduction-2026"
-    ]
-   },
-   "longtail": {
-    "words": 3,
-    "site": {
-     "cell": "3단어 이상 · 열림",
-     "cellN": 101,
-     "cellTop10": 30,
-     "cellRate": 29.7,
-     "band": "30만~100만",
-     "bandN": 189,
-     "bandTop10": 11,
-     "bandRate": 5.8
-    }
-   },
-   "holdBy": "pipeline",
-   "holdReason": "재측정 2026-12-05: 상위5 관공서·공단·도구 4 · 7일 기사 39"
   },
   {
    "id": "빈틈:기초연금 기준 계산",
@@ -11052,65 +11130,191 @@
    "rejectedBy": "pipeline"
   },
   {
-   "id": "빈틈:조기재취업수당 금액",
-   "query": "조기재취업수당 금액",
+   "id": "빈틈:본인부담상한제 실비",
+   "query": "본인부담상한제 실비",
    "altQueries": [],
    "track": "T2",
    "family": "A",
-   "cluster": "unemployment",
+   "cluster": "insurance-labor",
    "status": "proposed",
    "autoPick": true,
    "manual": true,
    "addedBy": "wave-split",
-   "wave": "조기재취업수당",
-   "addedAt": "2026-12-06",
-   "score": 55,
+   "wave": "본인부담상한제",
+   "addedAt": "2026-12-07",
+   "score": 75,
+   "label": "높음",
+   "reasons": [
+    "자리 열림",
+    "빈자리 6",
+    "뉴스 벽 없음",
+    "웹문서 2만건"
+   ],
+   "condition": "본인부담상한제 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 기존 본인부담상한제 글 1편과 세부 키워드 다르게. 선점 항목(주제 \"본인부담상한제\")",
+   "measuredAt": "2026-12-07",
+   "demand": {
+    "rel30": 0.7,
+    "ratio7": 0.95,
+    "born": false
+   },
+   "serp": {
+    "rank": null,
+    "openSlots": 6,
+    "wallTop5": 3,
+    "mainGovAbove": 1,
+    "publicAbove": 2,
+    "toolAbove": 0,
+    "fincoAbove": 0,
+    "naverAbove": 0,
+    "newsWall": 0,
+    "eyeOffset": null,
+    "webDocCount": 17170,
+    "verdictT1": "open",
+    "verdictT2": "open",
+    "warn": [],
+    "top10": [
+     "gov:cheongwon.go.kr",
+     "public:nhis.or.kr",
+     "public:fss.or.kr",
+     "commercial:weavrlog.care",
+     "commercial:cms.eroum.co.kr",
+     "org:kiri.or.kr",
+     "commercial:gov.jjyu.co.kr",
+     "commercial:consumernews.co.kr",
+     "public:fss.or.kr",
+     "commercial:consumernews.co.kr"
+    ]
+   },
+   "ledger": {
+    "verdict": "PASS",
+    "relatedSlugs": [
+     "nhis-copayment-cap-refund-application"
+    ]
+   }
+  },
+  {
+   "id": "빈틈:부모급여 지급일",
+   "query": "부모급여 지급일",
+   "altQueries": [],
+   "track": "T2",
+   "family": "B",
+   "cluster": "gov-support",
+   "status": "proposed",
+   "autoPick": true,
+   "manual": true,
+   "addedBy": "wave-split",
+   "wave": "부모급여",
+   "addedAt": "2026-12-07",
+   "score": 60,
    "label": "중간",
    "reasons": [
     "자리 열림",
     "뉴스 벽 없음",
-    "웹문서 11만건"
+    "웹문서 10만건",
+    "검색량 눈금 6.1"
    ],
-   "condition": "조기재취업수당 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 기존 조기재취업수당 글 2편과 세부 키워드 다르게. 선점 항목(주제 \"조기재취업수당\")",
-   "measuredAt": "2026-12-06",
+   "condition": "부모급여 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 기존 부모급여 글 1편과 세부 키워드 다르게. 선점 항목(주제 \"부모급여\")",
+   "measuredAt": "2026-12-07",
    "demand": {
-    "rel30": 0.5,
-    "ratio7": 1.05,
+    "rel30": 6.1,
+    "ratio7": 0.13,
     "born": false
    },
    "serp": {
     "rank": null,
     "openSlots": 3,
     "wallTop5": 3,
-    "mainGovAbove": 2,
+    "mainGovAbove": 3,
     "publicAbove": 0,
-    "toolAbove": 2,
+    "toolAbove": 0,
     "fincoAbove": 0,
     "naverAbove": 0,
-    "newsWall": 0,
+    "newsWall": 3,
     "eyeOffset": null,
-    "webDocCount": 108502,
+    "webDocCount": 103362,
     "verdictT1": "open",
     "verdictT2": "open",
     "warn": [],
     "top10": [
-     "tool:gov.kr",
-     "gov:law.go.kr",
-     "gov:portal.scourt.go.kr",
-     "commercial:yellowit.co.kr",
-     "commercial:nicesongtoyou.com",
-     "commercial:gov.jjyu.co.kr",
-     "law:nodong.kr",
-     "gov:portal.scourt.go.kr",
-     "tool:work24.go.kr",
-     "gov:moel.go.kr"
+     "gov:yangcheon.go.kr",
+     "gov:110.go.kr",
+     "commercial:dalseong.daegu.kr",
+     "gov:ddc.go.kr",
+     "commercial:jung.daegu.kr",
+     "gov:bokjiro.go.kr",
+     "gov:ulsan.go.kr",
+     "gov:gn.go.kr",
+     "gov:korea.kr",
+     "commercial:suseong.kr"
     ]
    },
    "ledger": {
     "verdict": "PASS",
     "relatedSlugs": [
-     "early-reemployment-allowance-application",
-     "early-reemployment-allowance-deadline"
+     "parental-benefit-2026-infant-cash"
+    ]
+   }
+  },
+  {
+   "id": "빈틈:부모급여 지연",
+   "query": "부모급여 지연",
+   "altQueries": [],
+   "track": "T2",
+   "family": "A",
+   "cluster": "gov-support",
+   "status": "proposed",
+   "autoPick": true,
+   "manual": true,
+   "addedBy": "wave-split",
+   "wave": "부모급여",
+   "addedAt": "2026-12-07",
+   "score": 60,
+   "label": "중간",
+   "reasons": [
+    "자리 열림",
+    "빈자리 4",
+    "웹문서 92만건",
+    "검색량 눈금 2.5"
+   ],
+   "condition": "부모급여 의 금액·기한·대상은 소관 부처·공단 공고와 법령 원문에서 확인한 뒤 단정 표기. 기존 부모급여 글 1편과 세부 키워드 다르게. 선점 항목(주제 \"부모급여\")",
+   "measuredAt": "2026-12-07",
+   "demand": {
+    "rel30": 2.5,
+    "ratio7": 0.09,
+    "born": false
+   },
+   "serp": {
+    "rank": null,
+    "openSlots": 4,
+    "wallTop5": 2,
+    "mainGovAbove": 2,
+    "publicAbove": 0,
+    "toolAbove": 0,
+    "fincoAbove": 0,
+    "naverAbove": 0,
+    "newsWall": 12,
+    "eyeOffset": null,
+    "webDocCount": 917382,
+    "verdictT1": "open",
+    "verdictT2": "open",
+    "warn": [],
+    "top10": [
+     "commercial:wikitree.co.kr",
+     "gov:korea.kr",
+     "gov:acrc.go.kr",
+     "press:segye.com",
+     "commercial:imaeil.com",
+     "press:nocutnews.co.kr",
+     "commercial:gab1899.com",
+     "commercial:kyeongin.com",
+     "press:khan.co.kr",
+     "press:biz.chosun.com"
+    ]
+   },
+   "ledger": {
+    "verdict": "PASS",
+    "relatedSlugs": [
+     "parental-benefit-2026-infant-cash"
     ]
    }
   }
