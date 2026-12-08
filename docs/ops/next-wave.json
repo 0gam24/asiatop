@@ -8,11 +8,11 @@
   "seen = 뉴스 제목 첫 관측일·일별 제목 수(30일 보존). 자매 awoo 주제와 지원금·바우처·상품권·쿠폰은 뽑지 않는다."
  ],
  "meta": {
-  "measuredAt": "2026-12-07",
+  "measuredAt": "2026-12-08",
   "anchor": "실업급여 최근 28일 평균 = 100",
   "window": {
-   "start": "2026-10-12",
-   "end": "2026-12-06",
+   "start": "2026-10-13",
+   "end": "2026-12-07",
    "days": 56
   },
   "lastYear": {
@@ -26,156 +26,33 @@
   },
   "calls": {
    "news": 28,
-   "trend": 22
+   "trend": 21
   },
   "families": 43,
   "measured": 43,
-  "newsTitles": 2523
+  "newsTitles": 2543
  },
  "items": [
   {
-   "term": "종부세",
-   "stage": "rising",
-   "score": 813.1,
-   "level": 254.1,
-   "base": 78.3,
-   "growth": 3.2,
-   "fromZero": false,
-   "weekly": [
-    5.9,
-    6.1,
-    6.9,
-    17.5,
-    36,
-    20.8,
-    178,
-    254.1
-   ],
-   "season": null,
-   "mentions": 55,
-   "firstSeen": "2026-09-07",
-   "isNew": false,
-   "posts": 15,
-   "lastPost": "2026-11-28",
-   "cluster": "realestate",
-   "queued": 0,
-   "calendar": null,
-   "sources": [
-    "감시 목록"
-   ],
-   "keywords": [
-    "종부세"
-   ],
-   "sample": [
-    "\"실거주 1세대 1주택의 종부세 과세 등 핵심 문제점 해소 못한 채 통과 ...",
-    "세법개정안 국회 본회의 통과…실거주 1주택 종부세 공제 14억원"
-   ]
-  },
-  {
-   "term": "근로장려금",
-   "stage": "rising",
-   "score": 496.4,
-   "level": 330.9,
-   "base": 214,
-   "growth": 1.5,
-   "fromZero": false,
-   "weekly": [
-    77,
-    82.3,
-    81.1,
-    120.2,
-    235.9,
-    133.2,
-    272.8,
-    330.9
-   ],
-   "season": {
-    "up": 1.1,
-    "peakMonth": 2,
-    "lastYear": 190.3
-   },
-   "mentions": 10,
-   "firstSeen": "2026-09-07",
-   "isNew": false,
-   "posts": 14,
-   "lastPost": "2026-12-05",
-   "cluster": "tax",
-   "queued": 1,
-   "calendar": null,
-   "sources": [
-    "감시 목록"
-   ],
-   "keywords": [
-    "근로장려금",
-    "근로장려금 신청"
-   ],
-   "sample": [
-    "자녀장려금 1인당 최대?…근로장려금과 함께 받으려면?",
-    "소상공인 근로장려금 최대 360만원…카드매출 세액공제 1년 연장"
-   ]
-  },
-  {
-   "term": "연말정산",
-   "stage": "rising",
-   "score": 190.1,
-   "level": 118.8,
-   "base": 74,
-   "growth": 1.6,
-   "fromZero": false,
-   "weekly": [
-    20.5,
-    23.4,
-    34.2,
-    51.2,
-    65.9,
-    70.5,
-    85.7,
-    118.8
-   ],
-   "season": {
-    "up": 9,
-    "peakMonth": 1,
-    "lastYear": 159.4
-   },
-   "mentions": 49,
-   "firstSeen": "2026-09-07",
-   "isNew": false,
-   "posts": 39,
-   "lastPost": "2026-12-05",
-   "cluster": "tax",
-   "queued": 1,
-   "calendar": null,
-   "sources": [
-    "감시 목록"
-   ],
-   "keywords": [
-    "연말정산"
-   ],
-   "sample": [
-    "더 똑똑해진 핀테크, 연말정산 절세 코칭도",
-    "진도군, 연말정산 앞두고 고향사랑기부제 참여 확대 나서"
-   ]
-  },
-  {
    "term": "세이브택스 환급",
    "stage": "rising",
-   "score": 166.2,
-   "level": 37.6,
-   "base": 11,
-   "growth": 3.4,
+   "score": 391.6,
+   "level": 75.3,
+   "base": 11.2,
+   "growth": 6.7,
    "fromZero": false,
    "weekly": [
-    2.9,
-    3.1,
-    7.7,
-    3.9,
-    4.8,
-    13.6,
-    14.6,
-    37.6
+    2.6,
+    3.6,
+    7.3,
+    3.8,
+    4.6,
+    17.1,
+    11.8,
+    75.3
    ],
    "season": null,
-   "mentions": 20,
+   "mentions": 14,
    "firstSeen": "2026-12-01",
    "isNew": false,
    "posts": 0,
@@ -197,22 +74,184 @@
    ]
   },
   {
-   "term": "아동수당",
+   "term": "종부세",
    "stage": "rising",
-   "score": 93.4,
-   "level": 66.7,
-   "base": 46.1,
+   "score": 356.6,
+   "level": 187.7,
+   "base": 99.1,
+   "growth": 1.9,
+   "fromZero": false,
+   "weekly": [
+    5.5,
+    6.2,
+    7.7,
+    23.8,
+    29.2,
+    29.4,
+    238.6,
+    187.7
+   ],
+   "season": null,
+   "mentions": 47,
+   "firstSeen": "2026-09-07",
+   "isNew": false,
+   "posts": 15,
+   "lastPost": "2026-11-28",
+   "cluster": "realestate",
+   "queued": 0,
+   "calendar": null,
+   "sources": [
+    "감시 목록"
+   ],
+   "keywords": [
+    "종부세"
+   ],
+   "sample": [
+    "‘2027년 매도’ 셈법 실거주 1주택 종부세 공제 14억으로 확정… 다주택...",
+    "\"실거주 1세대 1주택의 종부세 과세 등 핵심 문제점 해소 못한 채 통과 ..."
+   ]
+  },
+  {
+   "term": "연말정산",
+   "stage": "rising",
+   "score": 272.8,
+   "level": 143.6,
+   "base": 74.6,
+   "growth": 1.9,
+   "fromZero": false,
+   "weekly": [
+    20.1,
+    23.3,
+    36.9,
+    55.1,
+    65.4,
+    70.6,
+    87.9,
+    143.6
+   ],
+   "season": {
+    "up": 9,
+    "peakMonth": 1,
+    "lastYear": 159.4
+   },
+   "mentions": 34,
+   "firstSeen": "2026-09-07",
+   "isNew": false,
+   "posts": 39,
+   "lastPost": "2026-12-07",
+   "cluster": "tax",
+   "queued": 1,
+   "calendar": null,
+   "sources": [
+    "감시 목록"
+   ],
+   "keywords": [
+    "연말정산"
+   ],
+   "sample": [
+    "인천 서해구, 마을공동체 연말정산 '함께라서 괜찮아'··· 공동체 12개...",
+    "[김포 소식]‘위기브’ 도입 기념 ‘연말정산 기부 이벤트’ 실시 등"
+   ]
+  },
+  {
+   "term": "육아휴직급여",
+   "stage": "rising",
+   "score": 218.7,
+   "level": 156.2,
+   "base": 108,
    "growth": 1.4,
    "fromZero": false,
    "weekly": [
-    25.2,
-    35.6,
-    22.4,
-    26.2,
-    21.2,
-    54.1,
-    63,
-    66.7
+    108.8,
+    107.9,
+    129.8,
+    118.5,
+    106.1,
+    103.9,
+    114,
+    156.2
+   ],
+   "season": {
+    "up": 1.1,
+    "peakMonth": 1,
+    "lastYear": 86.8
+   },
+   "mentions": 7,
+   "firstSeen": "2026-09-07",
+   "isNew": false,
+   "posts": 8,
+   "lastPost": "2026-11-09",
+   "cluster": "insurance-labor",
+   "queued": 0,
+   "calendar": null,
+   "sources": [
+    "뉴스"
+   ],
+   "keywords": [
+    "육아휴직급여",
+    "육아휴직급여 신청"
+   ],
+   "sample": [
+    "남편 직장에 이름만 올리고 '2176만원'… 출산·육아휴직 급여 타낸 수법...",
+    "남편 회사 다니는 척…출산·육아휴직 급여 2100만원 '꿀꺽'"
+   ]
+  },
+  {
+   "term": "전기차 세액공제",
+   "stage": "rising",
+   "score": 120.1,
+   "level": 23.1,
+   "base": 3,
+   "growth": 7.7,
+   "fromZero": false,
+   "weekly": [
+    0,
+    2.4,
+    0.9,
+    1.4,
+    0.7,
+    1.3,
+    7,
+    23.1
+   ],
+   "season": null,
+   "mentions": 6,
+   "firstSeen": "2026-10-23",
+   "isNew": false,
+   "posts": 0,
+   "lastPost": null,
+   "cluster": null,
+   "queued": 0,
+   "calendar": null,
+   "sources": [
+    "뉴스"
+   ],
+   "keywords": [
+    "전기차 세액공제",
+    "전기차세액공제"
+   ],
+   "sample": [
+    "실거주 1주택 종부세 공제 14억…전기차 세액공제·주가누르기 방지법 ...",
+    "종부세 비거주 4년까지 거주 인정…전기차 세액공제·주가누르기 방지법..."
+   ]
+  },
+  {
+   "term": "아동수당",
+   "stage": "rising",
+   "score": 101.6,
+   "level": 67.7,
+   "base": 45.9,
+   "growth": 1.5,
+   "fromZero": false,
+   "weekly": [
+    25.5,
+    34.4,
+    24.5,
+    22.5,
+    21.3,
+    57.6,
+    58.7,
+    67.7
    ],
    "season": null,
    "mentions": 1,
@@ -237,27 +276,27 @@
   {
    "term": "건강보험료",
    "stage": "rising",
-   "score": 68.8,
-   "level": 43,
-   "base": 26.3,
-   "growth": 1.6,
+   "score": 55.3,
+   "level": 39.5,
+   "base": 28.1,
+   "growth": 1.4,
    "fromZero": false,
    "weekly": [
-    19.5,
-    22.3,
-    22.1,
-    19.5,
-    20.1,
-    17,
-    41.7,
-    43
+    17.5,
+    22.4,
+    22.9,
+    18.1,
+    19,
+    18,
+    47.3,
+    39.5
    ],
    "season": {
     "up": 1.1,
     "peakMonth": 1,
     "lastYear": 23.7
    },
-   "mentions": 10,
+   "mentions": 13,
    "firstSeen": "2026-09-07",
    "isNew": false,
    "posts": 21,
@@ -273,72 +312,33 @@
    ],
    "sample": [
     "무주택자이자 최저 건강보험료 납부자에게 '1억 8천 세금 폭탄'...충남 ...",
-    "창원 마산회원구, 저소득 구민 건강보험료 지원 우수기관 선정"
-   ]
-  },
-  {
-   "term": "자녀장려금",
-   "stage": "rising",
-   "score": 47,
-   "level": 26.1,
-   "base": 14.9,
-   "growth": 1.8,
-   "fromZero": false,
-   "weekly": [
-    18.5,
-    8.3,
-    7.9,
-    6.9,
-    8.3,
-    7.4,
-    28.9,
-    26.1
-   ],
-   "season": null,
-   "mentions": 2,
-   "firstSeen": "2026-09-07",
-   "isNew": false,
-   "posts": 10,
-   "lastPost": "2026-12-03",
-   "cluster": "tax",
-   "queued": 0,
-   "calendar": null,
-   "sources": [
-    "감시 목록"
-   ],
-   "keywords": [
-    "자녀장려금",
-    "자녀장려금 신청"
-   ],
-   "sample": [
-    "자녀장려금 1인당 최대?…근로장려금과 함께 받으려면?",
-    "12월 1일 지나면 끝…근로·자녀장려금 26만 가구 '마지막 기회'"
+    "건강보험료 인상에 자영업자 연말 경영부담 가중"
    ]
   },
   {
    "term": "양도세",
    "stage": "rising",
-   "score": 25.3,
-   "level": 15.8,
-   "base": 10.1,
-   "growth": 1.6,
+   "score": 29.1,
+   "level": 17.1,
+   "base": 9.9,
+   "growth": 1.7,
    "fromZero": false,
    "weekly": [
-    10.9,
+    10.4,
     10.7,
-    10.5,
+    10.2,
     9.9,
-    10.8,
-    9.2,
-    10.1,
-    15.8
+    10.2,
+    9,
+    10.7,
+    17.1
    ],
    "season": {
     "up": 2.5,
     "peakMonth": 2,
     "lastYear": 13.1
    },
-   "mentions": 18,
+   "mentions": 13,
    "firstSeen": "2026-09-07",
    "isNew": false,
    "posts": 17,
@@ -360,20 +360,20 @@
   {
    "term": "버팀목전세자금대출",
    "stage": "rising",
-   "score": 11.2,
-   "level": 8,
+   "score": 16.2,
+   "level": 9.5,
    "base": 5.7,
-   "growth": 1.4,
+   "growth": 1.7,
    "fromZero": false,
    "weekly": [
-    9,
-    6.6,
-    6,
+    8.5,
     6.2,
-    5.4,
-    5.1,
-    6.6,
-    8
+    6,
+    6,
+    5.2,
+    5.2,
+    6.9,
+    9.5
    ],
    "season": null,
    "mentions": 0,
@@ -396,20 +396,20 @@
   {
    "term": "청년미래적금",
    "stage": "soon",
-   "score": 636.3,
-   "level": 181.8,
-   "base": 320.1,
-   "growth": 0.6,
+   "score": 712.6,
+   "level": 203.6,
+   "base": 311.5,
+   "growth": 0.7,
    "fromZero": false,
    "weekly": [
-    1717.8,
+    1305.6,
+    340.5,
+    323.5,
+    251.6,
     392.1,
-    298.4,
-    299.8,
-    342.5,
-    346.9,
-    270.9,
-    181.8
+    285.3,
+    257,
+    203.6
    ],
    "season": {
     "up": 3.5,
@@ -422,7 +422,7 @@
    "posts": 11,
    "lastPost": "2026-11-13",
    "cluster": "savings",
-   "queued": 6,
+   "queued": 5,
    "calendar": null,
    "sources": [
     "감시 목록"
@@ -439,27 +439,27 @@
   {
    "term": "기초연금",
    "stage": "soon",
-   "score": 103.4,
-   "level": 54.4,
-   "base": 49.7,
-   "growth": 1.1,
+   "score": 116.5,
+   "level": 61.3,
+   "base": 48.8,
+   "growth": 1.3,
    "fromZero": false,
    "weekly": [
-    48.3,
-    60,
-    63.5,
-    79.4,
-    47.9,
-    37.7,
-    63.6,
-    54.4
+    50.4,
+    60.3,
+    59.7,
+    76.2,
+    44.7,
+    39.2,
+    62.4,
+    61.3
    ],
    "season": {
     "up": 1.9,
     "peakMonth": 1,
     "lastYear": 42.2
    },
-   "mentions": 3,
+   "mentions": 2,
    "firstSeen": "2026-09-07",
    "isNew": false,
    "posts": 7,
@@ -475,27 +475,27 @@
     "기초연금 신청"
    ],
    "sample": [
-    "초고령사회 맞아 기초연금 개편 본격화..저소득 노인에 재원 집중",
-    "기초연금 34만9700원인데 왜 7만원만?…2026년 감액 기준 살펴보니"
+    "기초연금 단독 247만·부부 395만2000원…'소득인정액'은 이렇게 계산한...",
+    "'기초연금 개편' 예산 짜고 법 고치고…사회적 합의는 뒷전"
    ]
   },
   {
    "term": "자동차세 연납",
    "stage": "soon",
-   "score": 48.3,
-   "level": 3.8,
-   "base": 1.9,
-   "growth": 2,
+   "score": 58.4,
+   "level": 4.6,
+   "base": 2,
+   "growth": 2.3,
    "fromZero": false,
    "weekly": [
-    1.1,
     1,
-    1.1,
+    1,
     1.2,
+    1.1,
     1.4,
     1.9,
-    2.3,
-    3.8
+    2.6,
+    4.6
    ],
    "season": {
     "up": 12.7,
@@ -525,20 +525,20 @@
   {
    "term": "부가세 신고",
    "stage": "soon",
-   "score": 43.5,
-   "level": 4.1,
+   "score": 46.6,
+   "level": 4.4,
    "base": 3.4,
-   "growth": 1.2,
+   "growth": 1.3,
    "fromZero": false,
    "weekly": [
-    7.5,
-    8.2,
-    7.3,
-    4.7,
-    3.1,
+    7.4,
+    8.6,
+    6.8,
+    3.6,
     3,
-    4,
-    4.1
+    3.1,
+    4.1,
+    4.4
    ],
    "season": {
     "up": 10.6,
@@ -565,20 +565,20 @@
   {
    "term": "햇살론",
    "stage": "soon",
-   "score": 38.4,
-   "level": 25.6,
-   "base": 28.5,
-   "growth": 0.9,
+   "score": 41.7,
+   "level": 27.8,
+   "base": 28,
+   "growth": 1,
    "fromZero": false,
    "weekly": [
-    30.7,
-    28.8,
-    27.6,
-    26.6,
+    29.3,
+    28.5,
+    26.4,
+    26.2,
     28.9,
-    28.2,
-    28.4,
-    25.6
+    27.4,
+    27.8,
+    27.8
    ],
    "season": {
     "up": 1.5,
@@ -602,65 +602,149 @@
    "sample": []
   },
   {
-   "term": "육아휴직급여",
-   "stage": "growing",
-   "score": 192.5,
-   "level": 148.1,
-   "base": 109.8,
-   "growth": 1.3,
+   "term": "자녀장려금",
+   "stage": "soon",
+   "score": 26.2,
+   "level": 15.4,
+   "base": 18.1,
+   "growth": 0.9,
    "fromZero": false,
    "weekly": [
-    115.2,
-    110.5,
-    115.5,
-    136.9,
-    108.8,
-    107.3,
-    113.3,
-    148.1
+    19,
+    8.3,
+    7,
+    6.8,
+    8.2,
+    7.4,
+    38.7,
+    15.4
    ],
    "season": {
-    "up": 1.1,
+    "up": 1.7,
     "peakMonth": 1,
-    "lastYear": 86.8
+    "lastYear": 9.2
    },
-   "mentions": 7,
+   "mentions": 2,
    "firstSeen": "2026-09-07",
    "isNew": false,
-   "posts": 8,
-   "lastPost": "2026-11-09",
-   "cluster": "insurance-labor",
+   "posts": 10,
+   "lastPost": "2026-12-07",
+   "cluster": "tax",
    "queued": 0,
+   "calendar": null,
+   "sources": [
+    "감시 목록"
+   ],
+   "keywords": [
+    "자녀장려금",
+    "자녀장려금 신청"
+   ],
+   "sample": [
+    "자녀장려금 1인당 최대?…근로장려금과 함께 받으려면?",
+    "12월 1일 지나면 끝…근로·자녀장려금 26만 가구 '마지막 기회'"
+   ]
+  },
+  {
+   "term": "실업급여",
+   "stage": "growing",
+   "score": 238.3,
+   "level": 198.6,
+   "base": 171.3,
+   "growth": 1.2,
+   "fromZero": false,
+   "weekly": [
+    177.1,
+    162.8,
+    175.2,
+    180.4,
+    172.2,
+    160.6,
+    181.2,
+    198.6
+   ],
+   "season": {
+    "up": 1.2,
+    "peakMonth": 1,
+    "lastYear": 154
+   },
+   "mentions": 41,
+   "firstSeen": "2026-09-07",
+   "isNew": false,
+   "posts": 37,
+   "lastPost": "2026-12-04",
+   "cluster": "unemployment",
+   "queued": 2,
    "calendar": null,
    "sources": [
     "뉴스"
    ],
    "keywords": [
-    "육아휴직급여",
-    "육아휴직급여 신청"
+    "실업급여",
+    "실업급여 신청"
    ],
    "sample": [
-    "남편 직장에 이름만 올리고 '2176만원'… 출산·육아휴직 급여 타낸 수법...",
-    "남편 회사 다니는 척…출산·육아휴직 급여 2100만원 '꿀꺽'"
+    "프리랜서도 실업급여·출산급여 혜택…정부24서 맞춤형 지원 안내",
+    "실업급여 수급 중 취업하면 근로계약서 등 첨부"
    ]
+  },
+  {
+   "term": "ISA 계좌",
+   "stage": "growing",
+   "score": 84.9,
+   "level": 65.3,
+   "base": 50.2,
+   "growth": 1.3,
+   "fromZero": false,
+   "weekly": [
+    69.5,
+    61.8,
+    59.2,
+    57.6,
+    50.3,
+    45.1,
+    55.1,
+    65.3
+   ],
+   "season": {
+    "up": 1.2,
+    "peakMonth": 1,
+    "lastYear": 197.2
+   },
+   "mentions": 0,
+   "firstSeen": null,
+   "isNew": false,
+   "posts": 16,
+   "lastPost": "2026-12-05",
+   "cluster": "savings",
+   "queued": 4,
+   "calendar": null,
+   "sources": [
+    "감시 목록"
+   ],
+   "keywords": [
+    "ISA 계좌",
+    "ISA계좌",
+    "ISA 계좌 신청"
+   ],
+   "sample": []
   },
   {
    "term": "주휴수당",
    "stage": "growing",
-   "score": 77.9,
-   "level": 64.9,
-   "base": 56.1,
+   "score": 84,
+   "level": 70,
+   "base": 56,
    "growth": 1.2,
    "fromZero": false,
    "weekly": [
-    54.4,
-    51.8,
-    58.3,
-    59.3,
-    56.5,
-    50.6,
-    61.2,
-    64.9
+    52.2,
+    50.9,
+    58.8,
+    56.4,
+    54.7,
+    50.1,
+    63.3,
+    70
    ],
    "season": {
     "up": 1,
@@ -687,22 +771,748 @@
    ]
   },
   {
-   "term": "재산세",
+   "term": "디딤돌대출",
    "stage": "growing",
-   "score": 17.9,
-   "level": 13.8,
-   "base": 11,
+   "score": 78.6,
+   "level": 65.5,
+   "base": 56.9,
+   "growth": 1.2,
+   "fromZero": false,
+   "weekly": [
+    71.4,
+    71.4,
+    65.7,
+    61.3,
+    57,
+    53,
+    60.7,
+    65.5
+   ],
+   "season": {
+    "up": 1.3,
+    "peakMonth": 1,
+    "lastYear": 42.5
+   },
+   "mentions": 0,
+   "firstSeen": "2026-10-11",
+   "isNew": false,
+   "posts": 8,
+   "lastPost": "2026-10-06",
+   "cluster": "realestate",
+   "queued": 0,
+   "calendar": null,
+   "sources": [
+    "감시 목록"
+   ],
+   "keywords": [
+    "디딤돌대출",
+    "디딤돌대출 신청"
+   ],
+   "sample": []
+  },
+  {
+   "term": "연금저축",
+   "stage": "growing",
+   "score": 50.7,
+   "level": 39,
+   "base": 30.5,
    "growth": 1.3,
    "fromZero": false,
    "weekly": [
-    13.9,
-    14.5,
-    11.5,
-    8.8,
-    9,
+    25.7,
+    28.8,
+    28.6,
+    26.9,
+    30,
+    29,
+    32.5,
+    39
+   ],
+   "season": {
+    "up": 1.1,
+    "peakMonth": 1,
+    "lastYear": 58.1
+   },
+   "mentions": 0,
+   "firstSeen": null,
+   "isNew": false,
+   "posts": 16,
+   "lastPost": "2026-12-05",
+   "cluster": "pension",
+   "queued": 0,
+   "calendar": null,
+   "sources": [
+    "감시 목록"
+   ],
+   "keywords": [
+    "연금저축"
+   ],
+   "sample": []
+  },
+  {
+   "term": "퇴직연금",
+   "stage": "growing",
+   "score": 47.9,
+   "level": 39.9,
+   "base": 33.3,
+   "growth": 1.2,
+   "fromZero": false,
+   "weekly": [
+    27.5,
+    26.8,
+    50.2,
+    36.3,
+    34.1,
+    32.4,
+    33.3,
+    39.9
+   ],
+   "season": {
+    "up": 1.5,
+    "peakMonth": 1,
+    "lastYear": 39.8
+   },
+   "mentions": 10,
+   "firstSeen": "2026-09-07",
+   "isNew": false,
+   "posts": 17,
+   "lastPost": "2026-10-29",
+   "cluster": "pension",
+   "queued": 1,
+   "calendar": null,
+   "sources": [
+    "뉴스"
+   ],
+   "keywords": [
+    "퇴직연금",
+    "퇴직연금 신청"
+   ],
+   "sample": [
+    "연말정산 앞두고 IRP 갈아타기…은행 퇴직연금 6조원 증권사로",
+    "[박은영의 금융! 바로 알고 활용하기] 퇴직연금 IRP 운용 수수료, 차이가..."
+   ]
+  },
+  {
+   "term": "청약통장",
+   "stage": "growing",
+   "score": 15.5,
+   "level": 12.9,
+   "base": 10.7,
+   "growth": 1.2,
+   "fromZero": false,
+   "weekly": [
+    12.7,
+    12.2,
+    10.8,
+    10.1,
+    10.8,
+    10.3,
+    11.2,
+    12.9
+   ],
+   "season": {
+    "up": 1.1,
+    "peakMonth": 1,
+    "lastYear": 12.4
+   },
+   "mentions": 6,
+   "firstSeen": "2026-09-07",
+   "isNew": false,
+   "posts": 13,
+   "lastPost": "2026-11-29",
+   "cluster": "realestate",
+   "queued": 3,
+   "calendar": null,
+   "sources": [
+    "감시 목록"
+   ],
+   "keywords": [
+    "청약통장"
+   ],
+   "sample": [
+    "청약통장 없이 위례 중대형 주거시설..호반써밋 에디션 위례 오늘 청약",
+    "청약통장 필요 없는 '화성 향남 롯데캐슬 시그니처' 무순위…분양가는..."
+   ]
+  },
+  {
+   "term": "조기재취업수당",
+   "stage": "growing",
+   "score": 13.6,
+   "level": 11.3,
+   "base": 9.1,
+   "growth": 1.2,
+   "fromZero": false,
+   "weekly": [
     10.6,
-    13.5,
-    13.8
+    9.5,
+    9.8,
+    10.1,
+    8.6,
+    8.6,
+    10.1,
+    11.3
+   ],
+   "season": null,
+   "mentions": 0,
+   "firstSeen": null,
+   "isNew": false,
+   "posts": 3,
+   "lastPost": "2026-11-21",
+   "cluster": "unemployment",
+   "queued": 1,
+   "calendar": null,
+   "sources": [
+    "감시 목록"
+   ],
+   "keywords": [
+    "조기재취업수당",
+    "조기재취업수당 신청"
+   ],
+   "sample": []
+  },
+  {
+   "term": "종부세 공제",
+   "stage": "growing",
+   "score": 11.4,
+   "level": 2.2,
+   "base": 0.5,
+   "growth": 4.9,
+   "fromZero": false,
+   "weekly": [
+    0,
+    0,
+    0,
+    0.4,
+    0.2,
+    0.1,
+    1.1,
+    2.2
+   ],
+   "season": null,
+   "mentions": 19,
+   "firstSeen": "2026-11-10",
+   "isNew": false,
+   "posts": 0,
+   "lastPost": null,
+   "cluster": null,
+   "queued": 0,
+   "calendar": null,
+   "sources": [
+    "뉴스"
+   ],
+   "keywords": [
+    "종부세 공제",
+    "종부세공제"
+   ],
+   "sample": [
+    "‘2027년 매도’ 셈법 실거주 1주택 종부세 공제 14억으로 확정… 다주택...",
+    "세법개정안 국회 본회의 통과…실거주 1주택 종부세 공제 14억원"
+   ]
+  },
+  {
+   "term": "국민연금",
+   "stage": "steady",
+   "score": 296.6,
+   "level": 296.6,
+   "base": 295.5,
+   "growth": 1,
+   "fromZero": false,
+   "weekly": [
+    429.4,
+    318.4,
+    274.5,
+    327.9,
+    277.2,
+    243.3,
+    366,
+    296.6
+   ],
+   "season": {
+    "up": 1.2,
+    "peakMonth": 1,
+    "lastYear": 227
+   },
+   "mentions": 18,
+   "firstSeen": "2026-09-07",
+   "isNew": false,
+   "posts": 42,
+   "lastPost": "2026-12-04",
+   "cluster": "pension",
+   "queued": 1,
+   "calendar": {
+    "event": "국민연금 보험료율 10.0% 적용 (2026년 9.5%에서 0.5%p 인상)",
+    "peakDate": "2027-01-01"
+   },
+   "sources": [
+    "감시 목록"
+   ],
+   "keywords": [
+    "국민연금",
+    "국민연금 신청"
+   ],
+   "sample": [
+    "국민연금 조기·연기 손익분기점은?…5년 당기면 30%↓, 5년 미루면 36%↑",
+    "신한라이프, 자산운용그룹장에 ‘국민연금 출신’ 배치"
+   ]
+  },
+  {
+   "term": "근로장려금",
+   "stage": "steady",
+   "score": 231.9,
+   "level": 231.9,
+   "base": 234.6,
+   "growth": 1,
+   "fromZero": false,
+   "weekly": [
+    74.7,
+    80.5,
+    87.8,
+    150,
+    204.4,
+    128.7,
+    370.6,
+    231.9
+   ],
+   "season": {
+    "up": 1.1,
+    "peakMonth": 2,
+    "lastYear": 190.3
+   },
+   "mentions": 11,
+   "firstSeen": "2026-09-07",
+   "isNew": false,
+   "posts": 14,
+   "lastPost": "2026-12-07",
+   "cluster": "tax",
+   "queued": 1,
+   "calendar": null,
+   "sources": [
+    "감시 목록"
+   ],
+   "keywords": [
+    "근로장려금",
+    "근로장려금 신청"
+   ],
+   "sample": [
+    "자녀장려금 1인당 최대?…근로장려금과 함께 받으려면?",
+    "근로장려금 12월 17일 지급 예정…15만원 미만·환수 예상 땐 지급 유보"
+   ]
+  },
+  {
+   "term": "최저임금",
+   "stage": "steady",
+   "score": 68.8,
+   "level": 62.5,
+   "base": 55.5,
+   "growth": 1.1,
+   "fromZero": false,
+   "weekly": [
+    54.3,
+    54.3,
+    60.1,
+    57.5,
+    55.4,
+    51.7,
+    59.4,
+    62.5
+   ],
+   "season": {
+    "up": 1.3,
+    "peakMonth": 1,
+    "lastYear": 44.3
+   },
+   "mentions": 0,
+   "firstSeen": null,
+   "isNew": false,
+   "posts": 6,
+   "lastPost": "2026-11-21",
+   "cluster": "unemployment",
+   "queued": 0,
+   "calendar": null,
+   "sources": [
+    "감시 목록"
+   ],
+   "keywords": [
+    "최저임금"
+   ],
+   "sample": []
+  },
+  {
+   "term": "청년도약계좌",
+   "stage": "steady",
+   "score": 43.3,
+   "level": 43.3,
+   "base": 45,
+   "growth": 1,
+   "fromZero": false,
+   "weekly": [
+    91.4,
+    53.1,
+    46.3,
+    43.5,
+    47.4,
+    44.2,
+    43.3,
+    43.3
+   ],
+   "season": {
+    "up": 0.8,
+    "peakMonth": 1,
+    "lastYear": 201
+   },
+   "mentions": 0,
+   "firstSeen": null,
+   "isNew": false,
+   "posts": 11,
+   "lastPost": "2026-10-06",
+   "cluster": "savings",
+   "queued": 3,
+   "calendar": null,
+   "sources": [
+    "감시 목록"
+   ],
+   "keywords": [
+    "청년도약계좌",
+    "청년도약계좌 신청"
+   ],
+   "sample": []
+  },
+  {
+   "term": "종합소득세",
+   "stage": "steady",
+   "score": 25.8,
+   "level": 32.3,
+   "base": 39.2,
+   "growth": 0.8,
+   "fromZero": false,
+   "weekly": [
+    17.6,
+    16.7,
+    34.7,
+    49.6,
+    33.5,
+    29.2,
+    55,
+    32.3
+   ],
+   "season": {
+    "up": 1.4,
+    "peakMonth": 1,
+    "lastYear": 29.5
+   },
+   "mentions": 3,
+   "firstSeen": "2026-09-07",
+   "isNew": false,
+   "posts": 51,
+   "lastPost": "2026-11-15",
+   "cluster": "tax",
+   "queued": 0,
+   "calendar": null,
+   "sources": [
+    "감시 목록"
+   ],
+   "keywords": [
+    "종합소득세"
+   ],
+   "sample": [
+    "종합소득세 경정청구, 놓친 연말정산 공제 돌려받으려면",
+    "강유정, 2013년에 세금 체납으로 아파트 압류 이력...\"종합소득세 가능..."
+   ]
+  },
+  {
+   "term": "실손보험",
+   "stage": "steady",
+   "score": 21.6,
+   "level": 21.6,
+   "base": 21.9,
+   "growth": 1,
+   "fromZero": false,
+   "weekly": [
+    20.2,
+    20.4,
+    20,
+    20.2,
+    20.8,
+    22.2,
+    22.6,
+    21.6
+   ],
+   "season": {
+    "up": 0.9,
+    "peakMonth": 1,
+    "lastYear": 23.4
+   },
+   "mentions": 35,
+   "firstSeen": "2026-10-10",
+   "isNew": false,
+   "posts": 19,
+   "lastPost": "2026-12-07",
+   "cluster": "insurance-personal",
+   "queued": 0,
+   "calendar": null,
+   "sources": [
+    "감시 목록"
+   ],
+   "keywords": [
+    "실손보험"
+   ],
+   "sample": [
+    "[취재수첩] 실손보험 30년, 함께 해답 찾아야",
+    "국민 5명중 4명 가입 ‘실손보험’…“비급여 과잉이용, 보험료 상승 유..."
+   ]
+  },
+  {
+   "term": "본인부담상한제",
+   "stage": "steady",
+   "score": 19.9,
+   "level": 18.1,
+   "base": 16.8,
+   "growth": 1.1,
+   "fromZero": false,
+   "weekly": [
+    17.4,
+    24.9,
+    14.8,
+    15.5,
+    16.8,
+    16.5,
+    17,
+    18.1
+   ],
+   "season": {
+    "up": 0.8,
+    "peakMonth": 1,
+    "lastYear": 13.7
+   },
+   "mentions": 0,
+   "firstSeen": "2026-11-27",
+   "isNew": false,
+   "posts": 4,
+   "lastPost": "2026-12-07",
+   "cluster": "insurance-labor",
+   "queued": 1,
+   "calendar": null,
+   "sources": [
+    "감시 목록"
+   ],
+   "keywords": [
+    "본인부담상한제"
+   ],
+   "sample": []
+  },
+  {
+   "term": "퇴직금",
+   "stage": "steady",
+   "score": 19.8,
+   "level": 19.8,
+   "base": 19.4,
+   "growth": 1,
+   "fromZero": false,
+   "weekly": [
+    20.5,
+    19.4,
+    36.8,
+    22.6,
+    21.1,
+    17.8,
+    19.4,
+    19.8
+   ],
+   "season": {
+    "up": 1.3,
+    "peakMonth": 1,
+    "lastYear": 21.7
+   },
+   "mentions": 0,
+   "firstSeen": null,
+   "isNew": false,
+   "posts": 23,
+   "lastPost": "2026-11-20",
+   "cluster": "unemployment",
+   "queued": 2,
+   "calendar": null,
+   "sources": [
+    "감시 목록"
+   ],
+   "keywords": [
+    "퇴직금"
+   ],
+   "sample": []
+  },
+  {
+   "term": "권고사직",
+   "stage": "steady",
+   "score": 18.3,
+   "level": 16.6,
+   "base": 15.1,
+   "growth": 1.1,
+   "fromZero": false,
+   "weekly": [
+    14.4,
+    13.6,
+    14.8,
+    15,
+    14.6,
+    14.5,
+    16.2,
+    16.6
+   ],
+   "season": {
+    "up": 0.8,
+    "peakMonth": 1,
+    "lastYear": 12.8
+   },
+   "mentions": 0,
+   "firstSeen": null,
+   "isNew": false,
+   "posts": 9,
+   "lastPost": "2026-11-16",
+   "cluster": "unemployment",
+   "queued": 1,
+   "calendar": null,
+   "sources": [
+    "감시 목록"
+   ],
+   "keywords": [
+    "권고사직"
+   ],
+   "sample": []
+  },
+  {
+   "term": "신용점수",
+   "stage": "steady",
+   "score": 18.1,
+   "level": 20.1,
+   "base": 21.5,
+   "growth": 0.9,
+   "fromZero": false,
+   "weekly": [
+    20.3,
+    24.6,
+    17,
+    19.4,
+    20,
+    21.7,
+    22.9,
+    20.1
+   ],
+   "season": {
+    "up": 1,
+    "peakMonth": 1,
+    "lastYear": 16.2
+   },
+   "mentions": 0,
+   "firstSeen": null,
+   "isNew": false,
+   "posts": 10,
+   "lastPost": "2026-11-13",
+   "cluster": "credit-loan",
+   "queued": 3,
+   "calendar": null,
+   "sources": [
+    "감시 목록"
+   ],
+   "keywords": [
+    "신용점수"
+   ],
+   "sample": []
+  },
+  {
+   "term": "전세보증보험",
+   "stage": "steady",
+   "score": 17.8,
+   "level": 17.8,
+   "base": 17.9,
+   "growth": 1,
+   "fromZero": false,
+   "weekly": [
+    20.1,
+    20.4,
+    19.1,
+    19.2,
+    18.7,
+    16.7,
+    18.2,
+    17.8
+   ],
+   "season": {
+    "up": 1.1,
+    "peakMonth": 2,
+    "lastYear": 17.5
+   },
+   "mentions": 0,
+   "firstSeen": "2026-12-01",
+   "isNew": false,
+   "posts": 8,
+   "lastPost": "2026-10-25",
+   "cluster": "realestate",
+   "queued": 2,
+   "calendar": null,
+   "sources": [
+    "감시 목록"
+   ],
+   "keywords": [
+    "전세보증보험"
+   ],
+   "sample": []
+  },
+  {
+   "term": "부모급여",
+   "stage": "steady",
+   "score": 15.3,
+   "level": 21.8,
+   "base": 31.7,
+   "growth": 0.7,
+   "fromZero": false,
+   "weekly": [
+    19.8,
+    30.1,
+    22.1,
+    17.7,
+    14.7,
+    21.6,
+    58.8,
+    21.8
+   ],
+   "season": {
+    "up": 1.1,
+    "peakMonth": 1,
+    "lastYear": 17.6
+   },
+   "mentions": 0,
+   "firstSeen": null,
+   "isNew": false,
+   "posts": 5,
+   "lastPost": "2026-12-07",
+   "cluster": "gov-support",
+   "queued": 1,
+   "calendar": null,
+   "sources": [
+    "감시 목록"
+   ],
+   "keywords": [
+    "부모급여",
+    "부모급여 신청"
+   ],
+   "sample": []
+  },
+  {
+   "term": "재산세",
+   "stage": "steady",
+   "score": 14,
+   "level": 12.7,
+   "base": 11.4,
+   "growth": 1.1,
+   "fromZero": false,
+   "weekly": [
+    13.6,
+    13.8,
+    11.4,
+    8.1,
+    9,
+    10.3,
+    14.9,
+    12.7
    ],
    "season": {
     "up": 1.1,
@@ -729,718 +1539,72 @@
    ]
   },
   {
-   "term": "조기재취업수당",
-   "stage": "growing",
-   "score": 13.3,
-   "level": 11.1,
-   "base": 9.2,
-   "growth": 1.2,
-   "fromZero": false,
-   "weekly": [
-    10.9,
-    9.9,
-    9.6,
-    10.8,
-    8.8,
-    8.8,
-    9.9,
-    11.1
-   ],
-   "season": null,
-   "mentions": 0,
-   "firstSeen": null,
-   "isNew": false,
-   "posts": 3,
-   "lastPost": "2026-11-21",
-   "cluster": "unemployment",
-   "queued": 1,
-   "calendar": null,
-   "sources": [
-    "감시 목록"
-   ],
-   "keywords": [
-    "조기재취업수당",
-    "조기재취업수당 신청"
-   ],
-   "sample": []
-  },
-  {
-   "term": "종부세 공제",
-   "stage": "growing",
-   "score": 13,
-   "level": 2.5,
-   "base": 0.5,
-   "growth": 5.4,
-   "fromZero": false,
-   "weekly": [
-    0,
-    0,
-    0.1,
-    0.2,
-    0.5,
-    0,
-    0.9,
-    2.5
-   ],
-   "season": null,
-   "mentions": 18,
-   "firstSeen": "2026-11-10",
-   "isNew": false,
-   "posts": 0,
-   "lastPost": null,
-   "cluster": null,
-   "queued": 0,
-   "calendar": null,
-   "sources": [
-    "뉴스"
-   ],
-   "keywords": [
-    "종부세 공제",
-    "종부세공제"
-   ],
-   "sample": [
-    "세법개정안 국회 본회의 통과…실거주 1주택 종부세 공제 14억원",
-    "실거주 1주택 종부세 공제 14억…가상자산 과세 2029년으로"
-   ]
-  },
-  {
-   "term": "국민연금",
+   "term": "전월세",
    "stage": "steady",
-   "score": 294.7,
-   "level": 294.7,
-   "base": 301.8,
-   "growth": 1,
-   "fromZero": false,
-   "weekly": [
-    412.6,
-    352.5,
-    274.4,
-    325.8,
-    301.9,
-    239.4,
-    364.2,
-    294.7
-   ],
-   "season": {
-    "up": 1.2,
-    "peakMonth": 1,
-    "lastYear": 227
-   },
-   "mentions": 20,
-   "firstSeen": "2026-09-07",
-   "isNew": false,
-   "posts": 42,
-   "lastPost": "2026-12-04",
-   "cluster": "pension",
-   "queued": 1,
-   "calendar": {
-    "event": "국민연금 보험료율 10.0% 적용 (2026년 9.5%에서 0.5%p 인상)",
-    "peakDate": "2027-01-01"
-   },
-   "sources": [
-    "감시 목록"
-   ],
-   "keywords": [
-    "국민연금",
-    "국민연금 신청"
-   ],
-   "sample": [
-    "은퇴후 국민연금 '수령공백' 걱정?…퇴직·개인연금으로 메워요 [지갑을...",
-    "[사설]국민연금 사업주 체납 피해, 가입자 보호 강화해야"
-   ]
-  },
-  {
-   "term": "실업급여",
-   "stage": "steady",
-   "score": 207.6,
-   "level": 188.7,
-   "base": 174.2,
+   "score": 3.1,
+   "level": 2.8,
+   "base": 2.5,
    "growth": 1.1,
    "fromZero": false,
    "weekly": [
-    185.7,
-    167.8,
-    172.8,
-    187.2,
-    178.3,
-    166.4,
-    178,
-    188.7
+    2.9,
+    2.6,
+    2.1,
+    2.2,
+    3.1,
+    2.2,
+    2.4,
+    2.8
    ],
-   "season": {
-    "up": 1.2,
-    "peakMonth": 1,
-    "lastYear": 154
-   },
-   "mentions": 40,
+   "season": null,
+   "mentions": 12,
    "firstSeen": "2026-09-07",
    "isNew": false,
-   "posts": 37,
-   "lastPost": "2026-12-04",
-   "cluster": "unemployment",
-   "queued": 2,
-   "calendar": null,
-   "sources": [
-    "뉴스"
-   ],
-   "keywords": [
-    "실업급여",
-    "실업급여 신청"
-   ],
-   "sample": [
-    "실업급여 수급 중 취업하면 근로계약서 등 첨부",
-    "[국제금융리포트] 美 실업급여 청구 60년來 최저…금리 인상론 지속"
-   ]
-  },
-  {
-   "term": "디딤돌대출",
-   "stage": "steady",
-   "score": 66.9,
-   "level": 60.8,
-   "base": 57.7,
-   "growth": 1.1,
-   "fromZero": false,
-   "weekly": [
-    71.8,
-    75.8,
-    66.3,
-    64.4,
-    58.8,
-    54.9,
-    59.3,
-    60.8
-   ],
-   "season": {
-    "up": 1.3,
-    "peakMonth": 1,
-    "lastYear": 42.5
-   },
-   "mentions": 0,
-   "firstSeen": "2026-10-11",
-   "isNew": false,
-   "posts": 8,
-   "lastPost": "2026-10-06",
+   "posts": 7,
+   "lastPost": "2026-11-12",
    "cluster": "realestate",
    "queued": 0,
    "calendar": null,
    "sources": [
-    "감시 목록"
-   ],
-   "keywords": [
-    "디딤돌대출",
-    "디딤돌대출 신청"
-   ],
-   "sample": []
-  },
-  {
-   "term": "최저임금",
-   "stage": "steady",
-   "score": 65.6,
-   "level": 59.6,
-   "base": 56.4,
-   "growth": 1.1,
-   "fromZero": false,
-   "weekly": [
-    56.9,
-    55.5,
-    59.7,
-    59.6,
-    57.5,
-    52.2,
-    59.4,
-    59.6
-   ],
-   "season": {
-    "up": 1.3,
-    "peakMonth": 1,
-    "lastYear": 44.3
-   },
-   "mentions": 0,
-   "firstSeen": null,
-   "isNew": false,
-   "posts": 6,
-   "lastPost": "2026-11-21",
-   "cluster": "unemployment",
-   "queued": 0,
-   "calendar": null,
-   "sources": [
-    "감시 목록"
-   ],
-   "keywords": [
-    "최저임금"
-   ],
-   "sample": []
-  },
-  {
-   "term": "ISA 계좌",
-   "stage": "steady",
-   "score": 64,
-   "level": 58.2,
-   "base": 50.7,
-   "growth": 1.1,
-   "fromZero": false,
-   "weekly": [
-    72.9,
-    64.4,
-    59.6,
-    61.1,
-    51.3,
-    46.5,
-    54.3,
-    58.2
-   ],
-   "season": {
-    "up": 1.2,
-    "peakMonth": 1,
-    "lastYear": 197.2
-   },
-   "mentions": 0,
-   "firstSeen": null,
-   "isNew": false,
-   "posts": 16,
-   "lastPost": "2026-12-05",
-   "cluster": "savings",
-   "queued": 4,
-   "calendar": null,
-   "sources": [
-    "감시 목록"
-   ],
-   "keywords": [
-    "ISA 계좌",
-    "ISA계좌",
-    "ISA 계좌 신청"
-   ],
-   "sample": []
-  },
-  {
-   "term": "퇴직연금",
-   "stage": "steady",
-   "score": 41.4,
-   "level": 37.6,
-   "base": 33.9,
-   "growth": 1.1,
-   "fromZero": false,
-   "weekly": [
-    28.3,
-    27.3,
-    48.6,
-    38.9,
-    34.6,
-    33,
-    34,
-    37.6
-   ],
-   "season": {
-    "up": 1.5,
-    "peakMonth": 1,
-    "lastYear": 39.8
-   },
-   "mentions": 23,
-   "firstSeen": "2026-09-07",
-   "isNew": false,
-   "posts": 17,
-   "lastPost": "2026-10-29",
-   "cluster": "pension",
-   "queued": 0,
-   "calendar": null,
-   "sources": [
     "뉴스"
    ],
    "keywords": [
-    "퇴직연금",
-    "퇴직연금 신청"
+    "전월세",
+    "전월세 신청"
    ],
    "sample": [
-    "[박은영의 금융! 바로 알고 활용하기] 퇴직연금 IRP 운용 수수료, 차이가...",
-    "퇴직연금 가입…12월 3일 농협 퀴즈 2종 정답"
+    "전월세 부담에 집 샀다… 서울 생애최초 매수 역대 최고(종합)",
+    "정희용 \"빚내서 전월세 구하는 현실 … 이재명 정부 주거정책 민낯\""
    ]
   },
   {
-   "term": "종합소득세",
+   "term": "청년월세",
    "stage": "steady",
-   "score": 39.1,
-   "level": 39.1,
-   "base": 38.2,
-   "growth": 1,
-   "fromZero": false,
-   "weekly": [
-    18.5,
-    17.1,
-    18.1,
-    62.9,
-    37.1,
-    29,
-    48.4,
-    39.1
-   ],
-   "season": {
-    "up": 1.4,
-    "peakMonth": 1,
-    "lastYear": 29.5
-   },
-   "mentions": 2,
-   "firstSeen": "2026-09-07",
-   "isNew": false,
-   "posts": 51,
-   "lastPost": "2026-11-15",
-   "cluster": "tax",
-   "queued": 0,
-   "calendar": null,
-   "sources": [
-    "감시 목록"
-   ],
-   "keywords": [
-    "종합소득세"
-   ],
-   "sample": [
-    "강유정, 2013년에 세금 체납으로 아파트 압류 이력...\"종합소득세 가능...",
-    "세무플랫폼 행정지도 법안, 재경위 통과…종합소득세 환급금 조회는 국..."
-   ]
-  },
-  {
-   "term": "연금저축",
-   "stage": "steady",
-   "score": 37.1,
-   "level": 33.7,
-   "base": 30.7,
+   "score": 2.6,
+   "level": 2.4,
+   "base": 2.2,
    "growth": 1.1,
    "fromZero": false,
    "weekly": [
-    26.9,
-    29,
-    29.3,
-    27.6,
-    30.1,
-    29.9,
-    32.2,
-    33.7
+    1.3,
+    1.9,
+    1.8,
+    1.9,
+    1.8,
+    2,
+    2.7,
+    2.4
    ],
    "season": {
-    "up": 1.1,
+    "up": 1.9,
     "peakMonth": 1,
-    "lastYear": 58.1
+    "lastYear": 1.8
    },
-   "mentions": 0,
-   "firstSeen": null,
+   "mentions": 3,
+   "firstSeen": "2026-10-14",
    "isNew": false,
-   "posts": 16,
-   "lastPost": "2026-12-05",
-   "cluster": "pension",
-   "queued": 0,
-   "calendar": null,
-   "sources": [
-    "감시 목록"
-   ],
-   "keywords": [
-    "연금저축"
-   ],
-   "sample": []
-  },
-  {
-   "term": "청년도약계좌",
-   "stage": "steady",
-   "score": 35.2,
-   "level": 39.1,
-   "base": 45.9,
-   "growth": 0.9,
-   "fromZero": false,
-   "weekly": [
-    107.9,
-    55.9,
-    46.6,
-    46.9,
-    45.2,
-    47.8,
-    44.6,
-    39.1
-   ],
-   "season": {
-    "up": 0.8,
-    "peakMonth": 1,
-    "lastYear": 201
-   },
-   "mentions": 0,
-   "firstSeen": null,
-   "isNew": false,
-   "posts": 11,
-   "lastPost": "2026-10-06",
-   "cluster": "savings",
-   "queued": 3,
-   "calendar": null,
-   "sources": [
-    "감시 목록"
-   ],
-   "keywords": [
-    "청년도약계좌",
-    "청년도약계좌 신청"
-   ],
-   "sample": []
-  },
-  {
-   "term": "퇴직금",
-   "stage": "steady",
-   "score": 18.9,
-   "level": 18.9,
-   "base": 19.8,
-   "growth": 1,
-   "fromZero": false,
-   "weekly": [
-    21.3,
-    19.9,
-    35.8,
-    24.9,
-    21.6,
-    18.5,
-    19.4,
-    18.9
-   ],
-   "season": {
-    "up": 1.3,
-    "peakMonth": 1,
-    "lastYear": 21.7
-   },
-   "mentions": 0,
-   "firstSeen": null,
-   "isNew": false,
-   "posts": 23,
-   "lastPost": "2026-11-20",
-   "cluster": "unemployment",
-   "queued": 2,
-   "calendar": null,
-   "sources": [
-    "감시 목록"
-   ],
-   "keywords": [
-    "퇴직금"
-   ],
-   "sample": []
-  },
-  {
-   "term": "실손보험",
-   "stage": "steady",
-   "score": 18.4,
-   "level": 20.4,
-   "base": 22.3,
-   "growth": 0.9,
-   "fromZero": false,
-   "weekly": [
-    20.5,
-    20.8,
-    20.6,
-    20.9,
-    20.7,
-    22.4,
-    23.7,
-    20.4
-   ],
-   "season": {
-    "up": 0.9,
-    "peakMonth": 1,
-    "lastYear": 23.4
-   },
-   "mentions": 37,
-   "firstSeen": "2026-10-10",
-   "isNew": false,
-   "posts": 18,
-   "lastPost": "2026-11-08",
-   "cluster": "insurance-personal",
-   "queued": 0,
-   "calendar": null,
-   "sources": [
-    "감시 목록"
-   ],
-   "keywords": [
-    "실손보험"
-   ],
-   "sample": [
-    "[취재수첩] 실손보험 30년, 함께 해답 찾아야",
-    "국민 5명중 4명 가입 ‘실손보험’…“비급여 과잉이용, 보험료 상승 유..."
-   ]
-  },
-  {
-   "term": "권고사직",
-   "stage": "steady",
-   "score": 17.7,
-   "level": 16.1,
-   "base": 15.2,
-   "growth": 1.1,
-   "fromZero": false,
-   "weekly": [
-    14.8,
-    14,
-    15.2,
-    15.2,
-    15,
-    15,
-    15.6,
-    16.1
-   ],
-   "season": {
-    "up": 0.8,
-    "peakMonth": 1,
-    "lastYear": 12.8
-   },
-   "mentions": 0,
-   "firstSeen": null,
-   "isNew": false,
-   "posts": 9,
-   "lastPost": "2026-11-16",
-   "cluster": "unemployment",
-   "queued": 1,
-   "calendar": null,
-   "sources": [
-    "감시 목록"
-   ],
-   "keywords": [
-    "권고사직"
-   ],
-   "sample": []
-  },
-  {
-   "term": "신용점수",
-   "stage": "steady",
-   "score": 17.2,
-   "level": 19.1,
-   "base": 22,
-   "growth": 0.9,
-   "fromZero": false,
-   "weekly": [
-    20.3,
-    25.8,
-    17.6,
-    19.4,
-    19.9,
-    21.8,
-    24.3,
-    19.1
-   ],
-   "season": {
-    "up": 1,
-    "peakMonth": 1,
-    "lastYear": 16.2
-   },
-   "mentions": 0,
-   "firstSeen": null,
-   "isNew": false,
-   "posts": 10,
-   "lastPost": "2026-11-13",
-   "cluster": "credit-loan",
-   "queued": 3,
-   "calendar": null,
-   "sources": [
-    "감시 목록"
-   ],
-   "keywords": [
-    "신용점수"
-   ],
-   "sample": []
-  },
-  {
-   "term": "본인부담상한제",
-   "stage": "steady",
-   "score": 17.1,
-   "level": 17.1,
-   "base": 17.2,
-   "growth": 1,
-   "fromZero": false,
-   "weekly": [
-    17.8,
-    25.6,
-    15.8,
-    15.6,
-    17.2,
-    17,
-    17.3,
-    17.1
-   ],
-   "season": {
-    "up": 0.8,
-    "peakMonth": 1,
-    "lastYear": 13.7
-   },
-   "mentions": 0,
-   "firstSeen": "2026-11-27",
-   "isNew": false,
-   "posts": 3,
-   "lastPost": "2026-10-05",
-   "cluster": "insurance-labor",
-   "queued": 1,
-   "calendar": null,
-   "sources": [
-    "감시 목록"
-   ],
-   "keywords": [
-    "본인부담상한제"
-   ],
-   "sample": []
-  },
-  {
-   "term": "전세보증보험",
-   "stage": "steady",
-   "score": 15.1,
-   "level": 16.8,
-   "base": 18.2,
-   "growth": 0.9,
-   "fromZero": false,
-   "weekly": [
-    20.8,
-    20.7,
-    19.7,
-    19.8,
-    19,
-    17.5,
-    18,
-    16.8
-   ],
-   "season": {
-    "up": 1.1,
-    "peakMonth": 2,
-    "lastYear": 17.5
-   },
-   "mentions": 0,
-   "firstSeen": "2026-12-01",
-   "isNew": false,
-   "posts": 8,
-   "lastPost": "2026-10-25",
-   "cluster": "realestate",
-   "queued": 3,
-   "calendar": null,
-   "sources": [
-    "감시 목록"
-   ],
-   "keywords": [
-    "전세보증보험"
-   ],
-   "sample": []
-  },
-  {
-   "term": "부모급여",
-   "stage": "steady",
-   "score": 14.8,
-   "level": 21.2,
-   "base": 32.1,
-   "growth": 0.7,
-   "fromZero": false,
-   "weekly": [
-    20.7,
-    30.5,
-    22.2,
-    19.1,
-    15.2,
-    15.7,
-    65.5,
-    21.2
-   ],
-   "season": {
-    "up": 1.1,
-    "peakMonth": 1,
-    "lastYear": 17.6
-   },
-   "mentions": 0,
-   "firstSeen": null,
-   "isNew": false,
-   "posts": 4,
-   "lastPost": "2026-10-31",
+   "posts": 2,
+   "lastPost": "2026-04-21",
    "cluster": "gov-support",
    "queued": 0,
    "calendar": null,
@@ -1448,156 +1612,31 @@
     "감시 목록"
    ],
    "keywords": [
-    "부모급여",
-    "부모급여 신청"
-   ],
-   "sample": []
-  },
-  {
-   "term": "청약통장",
-   "stage": "steady",
-   "score": 13.3,
-   "level": 12.1,
-   "base": 10.7,
-   "growth": 1.1,
-   "fromZero": false,
-   "weekly": [
-    13.4,
-    12.5,
-    11.5,
-    10.4,
-    11.1,
-    10.2,
-    10.9,
-    12.1
-   ],
-   "season": {
-    "up": 1.1,
-    "peakMonth": 1,
-    "lastYear": 12.4
-   },
-   "mentions": 4,
-   "firstSeen": "2026-09-07",
-   "isNew": false,
-   "posts": 13,
-   "lastPost": "2026-11-29",
-   "cluster": "realestate",
-   "queued": 3,
-   "calendar": null,
-   "sources": [
-    "감시 목록"
-   ],
-   "keywords": [
-    "청약통장"
+    "청년월세",
+    "청년월세 신청"
    ],
    "sample": [
-    "[청약통장 무용론上] 당첨돼도 살 수 없다…가입자 이탈 가속",
-    "\"청약통장, 지금부터 넣는 게 정말 의미가 있나요?\" [사이다 부동산]"
-   ]
-  },
-  {
-   "term": "연금저축계좌",
-   "stage": "steady",
-   "score": 10.3,
-   "level": 10.3,
-   "base": 9.9,
-   "growth": 1,
-   "fromZero": false,
-   "weekly": [
-    9.5,
-    9.4,
-    9,
-    8.2,
-    11.1,
-    8.4,
-    10.1,
-    10.3
-   ],
-   "season": {
-    "up": 1,
-    "peakMonth": 1,
-    "lastYear": 20.3
-   },
-   "mentions": 7,
-   "firstSeen": "2026-10-22",
-   "isNew": false,
-   "posts": 3,
-   "lastPost": "2026-10-19",
-   "cluster": "savings",
-   "queued": 0,
-   "calendar": null,
-   "sources": [
-    "뉴스"
-   ],
-   "keywords": [
-    "연금저축계좌",
-    "연금저축계좌 신청"
-   ],
-   "sample": [
-    "토스증권, 3년간 연금저축계좌 순입금액의 1%를 지원하는 이벤트 열어",
-    "토스증권, 연금저축계좌 순입금액 1% 지급 이벤트 진행...관심도 상승"
-   ]
-  },
-  {
-   "term": "아파트 전세",
-   "stage": "steady",
-   "score": 8.5,
-   "level": 7.3,
-   "base": 7.9,
-   "growth": 0.9,
-   "fromZero": false,
-   "weekly": [
-    8,
-    7.8,
-    7.7,
-    7.3,
-    8.6,
-    7.3,
-    7.8,
-    7.3
-   ],
-   "season": {
-    "up": 1.2,
-    "peakMonth": 1,
-    "lastYear": 4.9
-   },
-   "mentions": 26,
-   "firstSeen": "2026-10-09",
-   "isNew": false,
-   "posts": 0,
-   "lastPost": null,
-   "cluster": null,
-   "queued": 0,
-   "calendar": null,
-   "sources": [
-    "뉴스"
-   ],
-   "keywords": [
-    "아파트 전세",
-    "아파트전세"
-   ],
-   "sample": [
-    "“경기도 아파트 전세 매물 1년 새 33% 감소… 집값 안정 대책, 임대시장...",
-    "경기도 아파트 전세 매물 1년 새 33% 감소…전월셋값 동반 상승"
+    "조지연 의원, \" 전기차 국내 생산 늘리고, 청년 월세 부담 낮춘다 \"... 대...",
+    "월소득 274만원 이하 청년에 월세 최대 20만원 지원"
    ]
   },
   {
    "term": "생산세액공제",
    "stage": "steady",
-   "score": 5.3,
-   "level": 1.5,
-   "base": 0.6,
-   "growth": 2.7,
+   "score": 2.4,
+   "level": 1.1,
+   "base": 0.7,
+   "growth": 1.7,
    "fromZero": false,
    "weekly": [
     0.1,
     0.3,
     0.2,
-    0.5,
-    0.3,
     0.4,
-    1,
-    1.5
+    0.2,
+    0.5,
+    1.3,
+    1.1
    ],
    "season": null,
    "mentions": 8,
@@ -1620,30 +1659,66 @@
    ]
   },
   {
-   "term": "장애연금",
+   "term": "연말 대출",
    "stage": "steady",
-   "score": 3.3,
-   "level": 2.8,
-   "base": 3,
-   "growth": 0.9,
+   "score": 0.2,
+   "level": 0.1,
+   "base": 0.1,
+   "growth": 1.6,
    "fromZero": false,
    "weekly": [
-    2.5,
-    2.8,
-    3.1,
-    2.9,
-    3.1,
-    2.8,
-    3.1,
-    2.8
+    0,
+    0,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1
    ],
-   "season": {
-    "up": 1.2,
-    "peakMonth": 1,
-    "lastYear": 2.4
-   },
-   "mentions": 15,
-   "firstSeen": "2026-12-07",
+   "season": null,
+   "mentions": 7,
+   "firstSeen": "2026-10-16",
+   "isNew": false,
+   "posts": 0,
+   "lastPost": null,
+   "cluster": null,
+   "queued": 0,
+   "calendar": null,
+   "sources": [
+    "뉴스"
+   ],
+   "keywords": [
+    "연말 대출",
+    "연말대출",
+    "연말 대출 신청"
+   ],
+   "sample": [
+    "5대 은행 중 2곳 가계대출 목표치 초과…연말 대출 문턱 여전히 높아",
+    "미리 조인 한도에 고금리까지···연말 '대출 셧다운' 피할 듯"
+   ]
+  },
+  {
+   "term": "적정 연금",
+   "stage": "steady",
+   "score": 0,
+   "level": 0,
+   "base": 0,
+   "growth": null,
+   "fromZero": false,
+   "weekly": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "season": null,
+   "mentions": 9,
+   "firstSeen": "2026-12-08",
    "isNew": true,
    "posts": 0,
    "lastPost": null,
@@ -1654,132 +1729,53 @@
     "뉴스"
    ],
    "keywords": [
-    "장애연금",
-    "장애연금 신청"
+    "적정 연금",
+    "적정연금",
+    "적정 연금 신청"
    ],
    "sample": [
-    "국민연금 장애연금·유족연금 받으려면?…수급 자격과 신청 방법은",
-    "법원 “입영검사 때 시력 낮았다는 이유로 장애연금 거부한 건 위법”"
+    "은퇴 부부, 월 적정 연금은?…'노후준비 부족' 10명 중 7명",
+    "KCGI운용 설문 \"은퇴 후 부부 월 적정 연금 374만원…예상연금 월 255만원..."
    ]
   },
   {
-   "term": "전월세",
+   "term": "예상 연금",
    "stage": "steady",
-   "score": 2.6,
-   "level": 2.6,
-   "base": 2.5,
-   "growth": 1,
+   "score": 0,
+   "level": 0,
+   "base": 0,
+   "growth": null,
    "fromZero": false,
    "weekly": [
-    2.8,
-    2.8,
-    2.2,
-    2.2,
-    2.9,
-    2.5,
-    2.2,
-    2.6
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
    ],
    "season": null,
-   "mentions": 22,
-   "firstSeen": "2026-09-07",
-   "isNew": false,
-   "posts": 7,
-   "lastPost": "2026-11-12",
-   "cluster": "realestate",
+   "mentions": 6,
+   "firstSeen": "2026-12-08",
+   "isNew": true,
+   "posts": 1,
+   "lastPost": "2026-07-23",
+   "cluster": "pension",
    "queued": 0,
    "calendar": null,
    "sources": [
     "뉴스"
    ],
    "keywords": [
-    "전월세",
-    "전월세 신청"
+    "예상 연금",
+    "예상연금",
+    "예상 연금 신청"
    ],
    "sample": [
-    "유승민 \"李대통령, 보고 싶은 숫자만 봐\"…서울 전월세 1년 새 13.9% 감소...",
-    "유승민 “대통령, 보고 싶은 숫자만 봐...1년 새 서울 전월세 13.9% 줄어..."
-   ]
-  },
-  {
-   "term": "청년월세",
-   "stage": "steady",
-   "score": 2.1,
-   "level": 2.1,
-   "base": 2.2,
-   "growth": 1,
-   "fromZero": false,
-   "weekly": [
-    1.4,
-    1.8,
-    1.8,
-    2.1,
-    1.7,
-    1.6,
-    3.2,
-    2.1
-   ],
-   "season": {
-    "up": 1.9,
-    "peakMonth": 1,
-    "lastYear": 1.8
-   },
-   "mentions": 2,
-   "firstSeen": "2026-10-14",
-   "isNew": false,
-   "posts": 2,
-   "lastPost": "2026-04-21",
-   "cluster": "gov-support",
-   "queued": 0,
-   "calendar": null,
-   "sources": [
-    "감시 목록"
-   ],
-   "keywords": [
-    "청년월세",
-    "청년월세 신청"
-   ],
-   "sample": [
-    "월소득 274만원 이하 청년에 월세 최대 20만원 지원",
-    "월소득 274만원 이하 청년, 월세 최대 20만원 지원받는다"
-   ]
-  },
-  {
-   "term": "고용보험료",
-   "stage": "steady",
-   "score": 1.8,
-   "level": 1.8,
-   "base": 1.7,
-   "growth": 1,
-   "fromZero": false,
-   "weekly": [
-    1.7,
-    1.6,
-    1.7,
-    1.8,
-    1.6,
-    1.5,
-    2,
-    1.8
-   ],
-   "season": null,
-   "mentions": 9,
-   "firstSeen": "2026-09-07",
-   "isNew": false,
-   "posts": 3,
-   "lastPost": "2026-11-16",
-   "cluster": "unemployment",
-   "queued": 0,
-   "calendar": null,
-   "sources": [
-    "뉴스"
-   ],
-   "keywords": [
-    "고용보험료"
-   ],
-   "sample": [
-    "고용보험료 올리고 모성보호계정 분리해도 \"재원 부족\"",
-    "경기도시장상권진흥원, 1인 소상공인 고용보험료 최대 30% 지원"
+    "KCGI운용 설문 \"은퇴 후 부부 월 적정 연금 374만원…예상연금 월 255만원...",
+    "은퇴 후 부부 생활비 '월 374만원'…예상 연금으로 매달 119만원 펑크"
    ]
   }
  ],
@@ -1788,7 +1784,6 @@
    "term": "연말정산",
    "firstSeen": "2026-09-07",
    "daily": {
-    "2026-11-07": 2,
     "2026-11-08": 5,
     "2026-11-09": 8,
     "2026-11-10": 6,
@@ -1816,7 +1811,9 @@
     "2026-12-03": 25,
     "2026-12-05": 4,
     "2026-12-04": 5,
-    "2026-12-07": 1
+    "2026-12-07": 10,
+    "2026-12-08": 11,
+    "2026-12-06": 1
    }
   },
   "연말정산환급금": {
@@ -1851,7 +1848,8 @@
     "2026-11-16": 1,
     "2026-11-23": 1,
     "2026-11-25": 1,
-    "2026-12-02": 1
+    "2026-12-02": 1,
+    "2026-12-08": 1
    }
   },
   "연말연금": {
@@ -1893,7 +1891,9 @@
     "2026-12-01": 5,
     "2026-12-03": 3,
     "2026-12-04": 12,
-    "2026-12-06": 8
+    "2026-12-06": 8,
+    "2026-12-07": 1,
+    "2026-12-08": 2
    }
   },
   "청년미래적금": {
@@ -1911,14 +1911,14 @@
    "daily": {
     "2026-11-16": 1,
     "2026-11-19": 1,
-    "2026-12-01": 2
+    "2026-12-01": 2,
+    "2026-12-07": 1
    }
   },
   "종부세": {
    "term": "종부세",
    "firstSeen": "2026-09-07",
    "daily": {
-    "2026-11-07": 1,
     "2026-11-08": 3,
     "2026-11-09": 10,
     "2026-11-10": 14,
@@ -1938,7 +1938,9 @@
     "2026-12-01": 53,
     "2026-12-02": 26,
     "2026-12-03": 8,
-    "2026-12-04": 4
+    "2026-12-04": 4,
+    "2026-12-07": 1,
+    "2026-12-08": 1
    }
   },
   "양도세": {
@@ -1956,7 +1958,8 @@
     "2026-12-02": 4,
     "2026-12-03": 2,
     "2026-12-04": 1,
-    "2026-12-06": 1
+    "2026-12-06": 1,
+    "2026-12-08": 1
    }
   },
   "상속세": {
@@ -1970,14 +1973,15 @@
     "2026-11-23": 1,
     "2026-12-02": 1,
     "2026-12-03": 1,
-    "2026-12-04": 1
+    "2026-12-04": 1,
+    "2026-12-07": 1,
+    "2026-12-08": 1
    }
   },
   "증여세": {
    "term": "증여세",
    "firstSeen": "2026-09-07",
    "daily": {
-    "2026-11-07": 2,
     "2026-11-10": 1,
     "2026-11-11": 1,
     "2026-11-27": 1,
@@ -1985,7 +1989,8 @@
     "2026-12-01": 1,
     "2026-12-03": 1,
     "2026-12-04": 1,
-    "2026-12-05": 1
+    "2026-12-05": 1,
+    "2026-12-08": 1
    }
   },
   "세제특례": {
@@ -2035,7 +2040,8 @@
     "2026-12-03": 9,
     "2026-12-05": 1,
     "2026-12-04": 3,
-    "2026-12-06": 2
+    "2026-12-06": 2,
+    "2026-12-08": 3
    }
   },
   "소득세감면": {
@@ -2066,7 +2072,8 @@
     "2026-12-01": 6,
     "2026-11-30": 1,
     "2026-12-02": 9,
-    "2026-12-03": 6
+    "2026-12-03": 6,
+    "2026-12-08": 1
    }
   },
   "게임세액공제": {
@@ -2083,7 +2090,6 @@
    "term": "퇴직연금",
    "firstSeen": "2026-09-07",
    "daily": {
-    "2026-11-07": 1,
     "2026-11-09": 4,
     "2026-11-08": 2,
     "2026-11-10": 10,
@@ -2111,7 +2117,9 @@
     "2026-12-03": 2,
     "2026-12-04": 17,
     "2026-12-05": 5,
-    "2026-12-06": 5
+    "2026-12-06": 5,
+    "2026-12-07": 6,
+    "2026-12-08": 1
    }
   },
   "연금계좌": {
@@ -2126,14 +2134,14 @@
     "2026-11-27": 1,
     "2026-11-30": 1,
     "2026-12-02": 2,
-    "2026-12-06": 1
+    "2026-12-06": 1,
+    "2026-12-08": 1
    }
   },
   "건강보험료": {
    "term": "건강보험료",
    "firstSeen": "2026-09-07",
    "daily": {
-    "2026-11-07": 1,
     "2026-11-09": 1,
     "2026-11-10": 1,
     "2026-11-11": 1,
@@ -2151,14 +2159,15 @@
     "2026-11-28": 1,
     "2026-12-02": 5,
     "2026-12-03": 3,
-    "2026-12-06": 1
+    "2026-12-06": 1,
+    "2026-12-08": 1,
+    "2026-12-07": 2
    }
   },
   "기초연금": {
    "term": "기초연금",
    "firstSeen": "2026-09-07",
    "daily": {
-    "2026-11-07": 3,
     "2026-11-08": 3,
     "2026-11-10": 2,
     "2026-11-09": 1,
@@ -2177,7 +2186,9 @@
     "2026-12-01": 2,
     "2026-12-02": 1,
     "2026-12-04": 1,
-    "2026-12-06": 2
+    "2026-12-06": 2,
+    "2026-12-08": 1,
+    "2026-12-07": 1
    }
   },
   "건강보험환급금": {
@@ -2198,7 +2209,6 @@
    "term": "국민연금",
    "firstSeen": "2026-09-07",
    "daily": {
-    "2026-11-07": 4,
     "2026-11-09": 22,
     "2026-11-08": 33,
     "2026-11-10": 17,
@@ -2228,7 +2238,8 @@
     "2026-12-05": 3,
     "2026-12-04": 10,
     "2026-12-06": 12,
-    "2026-12-07": 1
+    "2026-12-07": 10,
+    "2026-12-08": 6
    }
   },
   "노후연금": {
@@ -2237,14 +2248,15 @@
    "daily": {
     "2026-11-09": 1,
     "2026-11-20": 1,
-    "2026-11-27": 1
+    "2026-11-27": 1,
+    "2026-12-07": 1,
+    "2026-12-08": 1
    }
   },
   "아동수당": {
    "term": "아동수당",
    "firstSeen": "2026-09-07",
    "daily": {
-    "2026-11-07": 1,
     "2026-11-13": 7,
     "2026-12-03": 2
    }
@@ -2270,7 +2282,8 @@
     "2026-11-27": 1,
     "2026-11-26": 1,
     "2026-11-28": 26,
-    "2026-12-01": 1
+    "2026-12-01": 1,
+    "2026-12-07": 1
    }
   },
   "연금보험": {
@@ -2289,7 +2302,8 @@
    "daily": {
     "2026-11-11": 1,
     "2026-11-26": 1,
-    "2026-12-02": 1
+    "2026-12-02": 1,
+    "2026-12-08": 1
    }
   },
   "고용보험료": {
@@ -2321,7 +2335,8 @@
     "2026-11-30": 10,
     "2026-12-02": 1,
     "2026-12-05": 1,
-    "2026-12-04": 1
+    "2026-12-04": 1,
+    "2026-12-07": 1
    }
   },
   "사회보험": {
@@ -2340,7 +2355,6 @@
    "term": "주택대출",
    "firstSeen": "2026-09-07",
    "daily": {
-    "2026-11-07": 1,
     "2026-11-12": 1,
     "2026-11-13": 1,
     "2026-11-17": 1,
@@ -2395,7 +2409,9 @@
     "2026-12-02": 6,
     "2026-12-03": 2,
     "2026-12-04": 1,
-    "2026-12-06": 1
+    "2026-12-06": 1,
+    "2026-12-08": 3,
+    "2026-12-07": 2
    }
   },
   "사내대출": {
@@ -2421,7 +2437,8 @@
     "2026-11-24": 1,
     "2026-11-25": 4,
     "2026-11-26": 2,
-    "2026-12-01": 1
+    "2026-12-01": 1,
+    "2026-12-07": 1
    }
   },
   "전세대출": {
@@ -2442,7 +2459,8 @@
     "2026-11-29": 1,
     "2026-12-01": 8,
     "2026-12-03": 6,
-    "2026-12-04": 3
+    "2026-12-04": 3,
+    "2026-12-07": 2
    }
   },
   "장기전세": {
@@ -2490,7 +2508,8 @@
     "2026-11-23": 1,
     "2026-11-27": 1,
     "2026-12-04": 1,
-    "2026-12-06": 1
+    "2026-12-06": 1,
+    "2026-12-07": 1
    }
   },
   "아파트청약": {
@@ -2534,7 +2553,8 @@
    "firstSeen": "2026-09-07",
    "daily": {
     "2026-11-08": 1,
-    "2026-11-10": 1
+    "2026-11-10": 1,
+    "2026-12-07": 1
    }
   },
   "정기적금": {
@@ -2560,7 +2580,6 @@
    "term": "근로장려금",
    "firstSeen": "2026-09-07",
    "daily": {
-    "2026-11-07": 1,
     "2026-11-10": 2,
     "2026-11-09": 1,
     "2026-11-11": 2,
@@ -2573,7 +2592,8 @@
     "2026-12-01": 2,
     "2026-12-02": 1,
     "2026-12-03": 2,
-    "2026-12-05": 1
+    "2026-12-05": 1,
+    "2026-12-07": 1
    }
   },
   "고용촉진장려금": {
@@ -2587,7 +2607,6 @@
    "term": "자녀장려금",
    "firstSeen": "2026-09-07",
    "daily": {
-    "2026-11-07": 1,
     "2026-11-08": 1,
     "2026-11-21": 1,
     "2026-11-24": 1,
@@ -2606,7 +2625,6 @@
    "term": "종신보험",
    "firstSeen": "2026-09-07",
    "daily": {
-    "2026-11-07": 1,
     "2026-11-08": 1,
     "2026-11-12": 1,
     "2026-11-14": 1,
@@ -2665,7 +2683,8 @@
     "2026-11-25": 4,
     "2026-12-01": 1,
     "2026-12-04": 3,
-    "2026-12-06": 2
+    "2026-12-06": 2,
+    "2026-12-08": 2
    }
   },
   "재산세": {
@@ -2713,7 +2732,8 @@
    "daily": {
     "2026-11-26": 1,
     "2026-11-29": 1,
-    "2026-12-02": 1
+    "2026-12-02": 1,
+    "2026-12-07": 1
    }
   },
   "국민건강보험환급금": {
@@ -2734,7 +2754,8 @@
    "term": "주택보험료",
    "firstSeen": "2026-10-08",
    "daily": {
-    "2026-11-16": 1
+    "2026-11-16": 1,
+    "2026-12-07": 1
    }
   },
   "태양광세액공제": {
@@ -2831,7 +2852,8 @@
     "2026-11-19": 1,
     "2026-11-22": 2,
     "2026-11-30": 2,
-    "2026-12-01": 1
+    "2026-12-01": 1,
+    "2026-12-07": 2
    }
   },
   "자동차보험": {
@@ -2852,7 +2874,8 @@
    "daily": {
     "2026-11-14": 1,
     "2026-11-23": 1,
-    "2026-12-01": 1
+    "2026-12-01": 1,
+    "2026-12-08": 1
    }
   },
   "가업상속공제": {
@@ -2891,7 +2914,6 @@
    "term": "주식계좌",
    "firstSeen": "2026-10-12",
    "daily": {
-    "2026-11-07": 1,
     "2026-11-30": 1
    }
   },
@@ -2923,7 +2945,6 @@
    "term": "노령연금",
    "firstSeen": "2026-10-13",
    "daily": {
-    "2026-11-07": 1,
     "2026-11-16": 1,
     "2026-12-03": 1,
     "2026-12-04": 2
@@ -2975,7 +2996,9 @@
     "2026-11-10": 5,
     "2026-11-13": 1,
     "2026-11-22": 1,
-    "2026-12-02": 2
+    "2026-12-02": 2,
+    "2026-12-08": 1,
+    "2026-12-07": 1
    }
   },
   "잠자지방세": {
@@ -2984,7 +3007,8 @@
    "daily": {
     "2026-11-13": 2,
     "2026-11-19": 1,
-    "2026-12-03": 1
+    "2026-12-03": 1,
+    "2026-12-08": 1
    }
   },
   "상속공제": {
@@ -3005,7 +3029,6 @@
    "term": "노동특례",
    "firstSeen": "2026-10-14",
    "daily": {
-    "2026-11-07": 1,
     "2026-11-25": 1
    }
   },
@@ -3023,7 +3046,8 @@
     "2026-11-10": 1,
     "2026-11-18": 1,
     "2026-12-03": 1,
-    "2026-12-04": 1
+    "2026-12-04": 1,
+    "2026-12-07": 1
    }
   },
   "특판예금": {
@@ -3046,7 +3070,8 @@
    "firstSeen": "2026-10-15",
    "daily": {
     "2026-11-10": 1,
-    "2026-11-16": 3
+    "2026-11-16": 3,
+    "2026-12-07": 1
    }
   },
   "세금환급": {
@@ -3087,7 +3112,9 @@
     "2026-11-30": 2,
     "2026-12-02": 3,
     "2026-12-03": 1,
-    "2026-12-04": 2
+    "2026-12-04": 2,
+    "2026-12-08": 1,
+    "2026-12-07": 3
    }
   },
   "집단대출": {
@@ -3149,7 +3176,8 @@
     "2026-11-11": 1,
     "2026-11-12": 1,
     "2026-12-02": 1,
-    "2026-12-06": 7
+    "2026-12-06": 7,
+    "2026-12-07": 4
    }
   },
   "특판적금": {
@@ -3225,7 +3253,8 @@
     "2026-11-09": 1,
     "2026-11-23": 2,
     "2026-12-01": 1,
-    "2026-11-30": 3
+    "2026-11-30": 3,
+    "2026-12-07": 1
    }
   },
   "예적금": {
@@ -3368,7 +3397,9 @@
    "firstSeen": "2026-10-21",
    "daily": {
     "2026-11-10": 1,
-    "2026-12-04": 2
+    "2026-12-04": 2,
+    "2026-12-08": 1,
+    "2026-12-07": 1
    }
   },
   "단독대출": {
@@ -3390,7 +3421,8 @@
    "firstSeen": "2026-10-21",
    "daily": {
     "2026-11-10": 1,
-    "2026-11-26": 1
+    "2026-11-26": 1,
+    "2026-12-08": 1
    }
   },
   "임의공급청약": {
@@ -3529,14 +3561,14 @@
     "2026-12-02": 11,
     "2026-12-04": 2,
     "2026-12-03": 2,
-    "2026-12-06": 1
+    "2026-12-06": 1,
+    "2026-12-08": 2
    }
   },
   "줄고월세": {
    "term": "줄고 월세",
    "firstSeen": "2026-10-23",
    "daily": {
-    "2026-11-07": 1,
     "2026-11-10": 1
    }
   },
@@ -3754,7 +3786,8 @@
    "firstSeen": "2026-10-29",
    "daily": {
     "2026-11-25": 1,
-    "2026-12-01": 1
+    "2026-12-01": 1,
+    "2026-12-07": 1
    }
   },
   "버팀목대출": {
@@ -3906,7 +3939,6 @@
    "term": "금관구 월세",
    "firstSeen": "2026-11-02",
    "daily": {
-    "2026-11-07": 1,
     "2026-11-08": 1,
     "2026-11-18": 1
    }
@@ -3932,7 +3964,6 @@
    "term": "아닌데 월세",
    "firstSeen": "2026-11-02",
    "daily": {
-    "2026-11-07": 1,
     "2026-11-08": 1,
     "2026-11-12": 1,
     "2026-11-16": 1
@@ -3973,7 +4004,6 @@
    "term": "연말정산 환급",
    "firstSeen": "2026-11-04",
    "daily": {
-    "2026-11-07": 1,
     "2026-12-02": 1,
     "2026-12-03": 1
    }
@@ -4085,7 +4115,6 @@
    "term": "스텔스통장",
    "firstSeen": "2026-11-06",
    "daily": {
-    "2026-11-07": 1,
     "2026-11-09": 3,
     "2026-11-16": 2
    }
@@ -4104,37 +4133,12 @@
     "2026-11-11": 1
    }
   },
-  "장기보유특별공제": {
-   "term": "장기보유특별공제",
-   "firstSeen": "2026-11-07",
-   "daily": {}
-  },
-  "청년소득공제": {
-   "term": "청년소득공제",
-   "firstSeen": "2026-11-07",
-   "daily": {}
-  },
   "올랐는데통장": {
    "term": "올랐는데 통장",
    "firstSeen": "2026-11-07",
    "daily": {
     "2026-12-01": 1
    }
-  },
-  "개미계좌": {
-   "term": "개미 계좌",
-   "firstSeen": "2026-11-07",
-   "daily": {}
-  },
-  "지역건강보험료": {
-   "term": "지역건강보험료",
-   "firstSeen": "2026-11-07",
-   "daily": {}
-  },
-  "대형연금": {
-   "term": "대형 연금",
-   "firstSeen": "2026-11-07",
-   "daily": {}
   },
   "산재보험": {
    "term": "산재보험",
@@ -4144,26 +4148,6 @@
     "2026-12-06": 1
    }
   },
-  "퇴직공제": {
-   "term": "퇴직공제",
-   "firstSeen": "2026-11-07",
-   "daily": {}
-  },
-  "묶고대출": {
-   "term": "묶고 대출",
-   "firstSeen": "2026-11-07",
-   "daily": {}
-  },
-  "규제대출": {
-   "term": "규제 대출",
-   "firstSeen": "2026-11-07",
-   "daily": {}
-  },
-  "늘리고대출": {
-   "term": "늘리고 대출",
-   "firstSeen": "2026-11-07",
-   "daily": {}
-  },
   "소액대출": {
    "term": "소액대출",
    "firstSeen": "2026-11-07",
@@ -4171,47 +4155,12 @@
     "2026-11-09": 2
    }
   },
-  "떨어진다전세": {
-   "term": "떨어진다 전세",
-   "firstSeen": "2026-11-07",
-   "daily": {
-    "2026-11-07": 1
-   }
-  },
-  "모리잇수다월세": {
-   "term": "모리잇수다 월세",
-   "firstSeen": "2026-11-07",
-   "daily": {}
-  },
-  "일방공제": {
-   "term": "일방 공제",
-   "firstSeen": "2026-11-07",
-   "daily": {}
-  },
   "우승기원적금": {
    "term": "우승기원적금",
    "firstSeen": "2026-11-07",
-   "daily": {}
-  },
-  "제안보험": {
-   "term": "제안 보험",
-   "firstSeen": "2026-11-07",
-   "daily": {}
-  },
-  "농구단적금": {
-   "term": "농구단 적금",
-   "firstSeen": "2026-11-07",
-   "daily": {}
-  },
-  "응원적금": {
-   "term": "응원 적금",
-   "firstSeen": "2026-11-07",
-   "daily": {}
-  },
-  "올라가적금": {
-   "term": "올라가 적금",
-   "firstSeen": "2026-11-07",
-   "daily": {}
+   "daily": {
+    "2026-12-08": 1
+   }
   },
   "아동수당통장": {
    "term": "아동수당통장",
@@ -4220,42 +4169,10 @@
     "2026-11-09": 1
    }
   },
-  "제공하적금": {
-   "term": "제공하 적금",
-   "firstSeen": "2026-11-07",
-   "daily": {}
-  },
-  "기원적금": {
-   "term": "기원 적금",
-   "firstSeen": "2026-11-07",
-   "daily": {}
-  },
-  "서인영통장": {
-   "term": "서인영 통장",
-   "firstSeen": "2026-11-07",
-   "daily": {}
-  },
-  "어르신보험료": {
-   "term": "어르신 보험료",
-   "firstSeen": "2026-11-07",
-   "daily": {}
-  },
-  "사기꾼계좌": {
-   "term": "사기꾼 계좌",
-   "firstSeen": "2026-11-07",
-   "daily": {}
-  },
-  "상생환급": {
-   "term": "상생 환급",
-   "firstSeen": "2026-11-07",
-   "daily": {}
-  },
   "카드월세": {
    "term": "카드 월세",
    "firstSeen": "2026-11-08",
-   "daily": {
-    "2026-11-07": 1
-   }
+   "daily": {}
   },
   "반토막세액공제": {
    "term": "반토막 세액공제",
@@ -4267,44 +4184,32 @@
   "죄인가요연금": {
    "term": "죄인가요 연금",
    "firstSeen": "2026-11-08",
-   "daily": {
-    "2026-11-07": 1
-   }
+   "daily": {}
   },
   "적다고연금": {
    "term": "적다고 연금",
    "firstSeen": "2026-11-08",
-   "daily": {
-    "2026-11-07": 1
-   }
+   "daily": {}
   },
   "잠깐대출": {
    "term": "잠깐 대출",
    "firstSeen": "2026-11-08",
-   "daily": {
-    "2026-11-07": 1
-   }
+   "daily": {}
   },
   "고정형대출": {
    "term": "고정형 대출",
    "firstSeen": "2026-11-08",
-   "daily": {
-    "2026-11-07": 1
-   }
+   "daily": {}
   },
   "피해청약": {
    "term": "피해 청약",
    "firstSeen": "2026-11-08",
-   "daily": {
-    "2026-11-07": 1
-   }
+   "daily": {}
   },
   "밀려나전세": {
    "term": "밀려나 전세",
    "firstSeen": "2026-11-08",
-   "daily": {
-    "2026-11-07": 1
-   }
+   "daily": {}
   },
   "반도체세액공제": {
    "term": "반도체 세액공제",
@@ -4580,7 +4485,8 @@
     "2026-12-01": 8,
     "2026-11-30": 3,
     "2026-12-02": 15,
-    "2026-12-03": 3
+    "2026-12-03": 3,
+    "2026-12-07": 1
    }
   },
   "직장인통장": {
@@ -4921,7 +4827,8 @@
    "term": "버스비 환급",
    "firstSeen": "2026-11-10",
    "daily": {
-    "2026-11-09": 1
+    "2026-11-09": 1,
+    "2026-12-08": 1
    }
   },
   "기부하면세액공제": {
@@ -4929,7 +4836,8 @@
    "firstSeen": "2026-11-11",
    "daily": {
     "2026-11-10": 1,
-    "2026-12-04": 1
+    "2026-12-04": 1,
+    "2026-12-07": 1
    }
   },
   "제휴세액공제": {
@@ -5426,7 +5334,8 @@
     "2026-11-11": 4,
     "2026-11-27": 5,
     "2026-11-30": 2,
-    "2026-12-02": 1
+    "2026-12-02": 1,
+    "2026-12-07": 1
    }
   },
   "농심천심예금": {
@@ -6105,7 +6014,8 @@
    "firstSeen": "2026-11-16",
    "daily": {
     "2026-11-15": 1,
-    "2026-11-18": 1
+    "2026-11-18": 1,
+    "2026-12-08": 1
    }
   },
   "급감대출": {
@@ -6198,7 +6108,8 @@
    "firstSeen": "2026-11-17",
    "daily": {
     "2026-11-16": 1,
-    "2026-11-20": 1
+    "2026-11-20": 1,
+    "2026-12-08": 4
    }
   },
   "조회보험료": {
@@ -6380,7 +6291,8 @@
    "term": "연동 적금",
    "firstSeen": "2026-11-17",
    "daily": {
-    "2026-11-16": 2
+    "2026-11-16": 2,
+    "2026-12-08": 1
    }
   },
   "출산장려금": {
@@ -6692,7 +6604,8 @@
    "firstSeen": "2026-11-18",
    "daily": {
     "2026-11-18": 3,
-    "2026-11-17": 66
+    "2026-11-17": 66,
+    "2026-12-08": 1
    }
   },
   "맞춤보험": {
@@ -7548,7 +7461,9 @@
    "term": "부부 연금",
    "firstSeen": "2026-11-23",
    "daily": {
-    "2026-11-23": 1
+    "2026-11-23": 1,
+    "2026-12-08": 1,
+    "2026-12-07": 1
    }
   },
   "단독연금": {
@@ -7649,7 +7564,8 @@
    "firstSeen": "2026-11-24",
    "daily": {
     "2026-11-23": 1,
-    "2026-11-30": 1
+    "2026-11-30": 1,
+    "2026-12-07": 1
    }
   },
   "넘었지연금": {
@@ -7719,7 +7635,8 @@
    "term": "부담 보험료",
    "firstSeen": "2026-11-24",
    "daily": {
-    "2026-11-24": 1
+    "2026-11-24": 1,
+    "2026-12-08": 1
    }
   },
   "경총보험료": {
@@ -7782,7 +7699,8 @@
    "term": "식고 전세",
    "firstSeen": "2026-11-24",
    "daily": {
-    "2026-11-23": 1
+    "2026-11-23": 1,
+    "2026-12-07": 1
    }
   },
   "무게대출": {
@@ -8134,7 +8052,8 @@
    "daily": {
     "2026-11-25": 1,
     "2026-12-01": 2,
-    "2026-12-02": 1
+    "2026-12-02": 1,
+    "2026-12-08": 1
    }
   },
   "점검청약": {
@@ -8557,7 +8476,8 @@
    "term": "간병보험",
    "firstSeen": "2026-11-26",
    "daily": {
-    "2026-11-25": 1
+    "2026-11-25": 1,
+    "2026-12-08": 1
    }
   },
   "충당한환급금": {
@@ -8969,7 +8889,8 @@
     "2026-11-27": 1,
     "2026-11-30": 1,
     "2026-12-03": 3,
-    "2026-12-04": 1
+    "2026-12-04": 1,
+    "2026-12-08": 4
    }
   },
   "연기세액공제": {
@@ -10043,7 +9964,8 @@
    "term": "포인트 환급",
    "firstSeen": "2026-12-01",
    "daily": {
-    "2026-12-01": 2
+    "2026-12-01": 2,
+    "2026-12-08": 3
    }
   },
   "비대면환급": {
@@ -10559,7 +10481,8 @@
    "term": "첨단산업 세액공제",
    "firstSeen": "2026-12-04",
    "daily": {
-    "2026-12-03": 1
+    "2026-12-03": 1,
+    "2026-12-08": 1
    }
   },
   "나니세액공제": {
@@ -10588,7 +10511,8 @@
    "term": "정의선 세액공제",
    "firstSeen": "2026-12-04",
    "daily": {
-    "2026-12-03": 3
+    "2026-12-03": 3,
+    "2026-12-08": 1
    }
   },
   "제작비용세액공제": {
@@ -10700,7 +10624,8 @@
    "term": "주고 전세",
    "firstSeen": "2026-12-04",
    "daily": {
-    "2026-12-03": 1
+    "2026-12-03": 1,
+    "2026-12-08": 1
    }
   },
   "중저신용자대출": {
@@ -11130,6 +11055,428 @@
    "firstSeen": "2026-12-07",
    "daily": {
     "2026-12-06": 1
+   }
+  },
+  "임금수당": {
+   "term": "임금 수당",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-08": 1
+   }
+  },
+  "적정연금": {
+   "term": "적정 연금",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-08": 1,
+    "2026-12-07": 8
+   }
+  },
+  "예상연금": {
+   "term": "예상 연금",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 6
+   }
+  },
+  "필요연금": {
+   "term": "필요 연금",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 1
+   }
+  },
+  "긁을까연금": {
+   "term": "긁을까 연금",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 1
+   }
+  },
+  "투자계좌": {
+   "term": "투자 계좌",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 1
+   }
+  },
+  "취약지역세액공제": {
+   "term": "취약지역 세액공제",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 1
+   }
+  },
+  "이자공제": {
+   "term": "이자공제",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 1
+   }
+  },
+  "비즈넵환급": {
+   "term": "비즈넵 환급",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-08": 2
+   }
+  },
+  "음식점업환급": {
+   "term": "음식점업 환급",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-08": 1
+   }
+  },
+  "사업자환급": {
+   "term": "사업자 환급",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-08": 1
+   }
+  },
+  "노크세액공제": {
+   "term": "노크 세액공제",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-08": 1
+   }
+  },
+  "부가세공제": {
+   "term": "부가세 공제",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-08": 2
+   }
+  },
+  "사업자특례": {
+   "term": "사업자 특례",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-08": 1
+   }
+  },
+  "매입액세액공제": {
+   "term": "매입액 세액공제",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-08": 1
+   }
+  },
+  "은퇴하면연금": {
+   "term": "은퇴하면 연금",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 1
+   }
+  },
+  "재가급여": {
+   "term": "재가급여",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-08": 1
+   }
+  },
+  "의료보험료": {
+   "term": "의료보험료",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 1
+   }
+  },
+  "소개팅서연금": {
+   "term": "소개팅서 연금",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-08": 1
+   }
+  },
+  "슬림화보험": {
+   "term": "슬림화 보험",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 1
+   }
+  },
+  "출산급여": {
+   "term": "출산급여",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 1
+   }
+  },
+  "정액수당": {
+   "term": "정액수당",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 1
+   }
+  },
+  "장기고정금리대출": {
+   "term": "장기고정금리 대출",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-08": 1
+   }
+  },
+  "부동산수첩전세": {
+   "term": "부동산수첩 전세",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-08": 1
+   }
+  },
+  "직썰대출": {
+   "term": "직썰 대출",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-08": 1
+   }
+  },
+  "집은커녕월세": {
+   "term": "집은커녕 월세",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-08": 1
+   }
+  },
+  "첨단대출": {
+   "term": "첨단대출",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-08": 1
+   }
+  },
+  "국힘대출": {
+   "term": "국힘 대출",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 3
+   }
+  },
+  "국민의힘대출": {
+   "term": "국민의힘 대출",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 1
+   }
+  },
+  "한강변청약": {
+   "term": "한강변 청약",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 1
+   }
+  },
+  "기획대출": {
+   "term": "기획 대출",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 1
+   }
+  },
+  "넘겼다대출": {
+   "term": "넘겼다 대출",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 1
+   }
+  },
+  "실수요자대출": {
+   "term": "실수요자 대출",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 1
+   }
+  },
+  "장동혁대출": {
+   "term": "장동혁 대출",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 1
+   }
+  },
+  "조정훈대출": {
+   "term": "조정훈 대출",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 1
+   }
+  },
+  "노도강월세": {
+   "term": "노도강 월세",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-08": 1
+   }
+  },
+  "반전세": {
+   "term": "반전세",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-08": 1,
+    "2026-12-07": 2
+   }
+  },
+  "서울발전세": {
+   "term": "서울발 전세",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 1
+   }
+  },
+  "이제전세": {
+   "term": "이제 전세",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 1
+   }
+  },
+  "그래픽전세": {
+   "term": "그래픽 전세",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 1
+   }
+  },
+  "진입월세": {
+   "term": "진입 월세",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 1
+   }
+  },
+  "특별전세": {
+   "term": "특별전세",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 1
+   }
+  },
+  "돌파월세": {
+   "term": "돌파 월세",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 2
+   }
+  },
+  "고공행진월세": {
+   "term": "고공행진 월세",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 1
+   }
+  },
+  "기획전세": {
+   "term": "기획 전세",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 1
+   }
+  },
+  "외곽월세": {
+   "term": "외곽 월세",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 1
+   }
+  },
+  "디데적금": {
+   "term": "디데 적금",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-08": 1
+   }
+  },
+  "크리스마스적금": {
+   "term": "크리스마스 적금",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-08": 1
+   }
+  },
+  "연말적금": {
+   "term": "연말 적금",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-08": 1
+   }
+  },
+  "특화적금": {
+   "term": "특화 적금",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 1
+   }
+  },
+  "에너지적금": {
+   "term": "에너지 적금",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 1
+   }
+  },
+  "개편연금": {
+   "term": "개편 연금",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-08": 1
+   }
+  },
+  "출산연금": {
+   "term": "출산 연금",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-08": 1
+   }
+  },
+  "車보험료": {
+   "term": "車보험료",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-08": 1
+   }
+  },
+  "중국환급": {
+   "term": "중국 환급",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 1
+   }
+  },
+  "온라인보험": {
+   "term": "온라인 보험",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 1
+   }
+  },
+  "수리보험료": {
+   "term": "수리 보험료",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 1
+   }
+  },
+  "운전자보험료": {
+   "term": "운전자 보험료",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-03": 1
+   }
+  },
+  "장기렌터자동차세": {
+   "term": "장기렌터자동차세",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-08": 1
+   }
+  },
+  "베렉스브루급여": {
+   "term": "베렉스브루 급여",
+   "firstSeen": "2026-12-08",
+   "daily": {
+    "2026-12-07": 1
    }
   }
  }
