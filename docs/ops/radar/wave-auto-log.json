@@ -170,7 +170,7 @@
    "withVolume": 0
   },
   "국민연금 보험료": {
-   "at": "2026-11-28",
+   "at": "2026-12-10",
    "added": [],
    "measured": 0,
    "withVolume": 0
@@ -200,10 +200,10 @@
    "withVolume": 0
   },
   "신용점수": {
-   "at": "2026-11-28",
+   "at": "2026-12-10",
    "added": [],
-   "measured": 1,
-   "withVolume": 1
+   "measured": 0,
+   "withVolume": 0
   },
   "신용점수 올리기": {
    "at": "2026-12-06",
@@ -274,13 +274,13 @@
    "withVolume": 0
   },
   "청년월세지원": {
-   "at": "2026-11-27",
+   "at": "2026-12-10",
    "added": [],
-   "measured": 3,
-   "withVolume": 3
+   "measured": 4,
+   "withVolume": 4
   },
   "퇴사 후 건강보험": {
-   "at": "2026-11-27",
+   "at": "2026-12-10",
    "added": [],
    "measured": 0,
    "withVolume": 0
@@ -292,16 +292,16 @@
    "withVolume": 1
   },
   "햇살론유스": {
-   "at": "2026-11-28",
-   "added": [
-    "햇살론유스 부결"
-   ],
-   "measured": 1,
-   "withVolume": 1
+   "at": "2026-12-10",
+   "added": [],
+   "measured": 0,
+   "withVolume": 0
   },
   "확정일자": {
-   "at": "2026-11-28",
-   "added": [],
+   "at": "2026-12-10",
+   "added": [
+    "확정일자 조회"
+   ],
    "measured": 3,
    "withVolume": 3
   },
