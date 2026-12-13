@@ -108,10 +108,10 @@
    "withVolume": 7
   },
   "근로장려금": {
-   "at": "2026-12-05",
+   "at": "2026-12-13",
    "added": [],
    "measured": 6,
-   "withVolume": 6
+   "withVolume": 7
   },
   "자동차세": {
    "at": "2026-10-07",
@@ -130,7 +130,7 @@
    "withVolume": 7
   },
   "청년도약계좌": {
-   "at": "2026-12-04",
+   "at": "2026-12-13",
    "added": [],
    "measured": 0,
    "withVolume": 0
@@ -172,7 +172,7 @@
    "withVolume": 0
   },
   "권고사직": {
-   "at": "2026-12-05",
+   "at": "2026-12-13",
    "added": [],
    "measured": 0,
    "withVolume": 0
@@ -228,7 +228,7 @@
    "withVolume": 2
   },
   "자녀장려금": {
-   "at": "2026-12-02",
+   "at": "2026-12-13",
    "added": [],
    "measured": 2,
    "withVolume": 2
@@ -240,10 +240,10 @@
    "withVolume": 2
   },
   "재산세": {
-   "at": "2026-12-02",
+   "at": "2026-12-13",
    "added": [],
-   "measured": 2,
-   "withVolume": 2
+   "measured": 5,
+   "withVolume": 5
   },
   "전세사기": {
    "at": "2026-12-07",
@@ -260,7 +260,7 @@
    "withVolume": 2
   },
   "종부세": {
-   "at": "2026-12-02",
+   "at": "2026-12-13",
    "added": [],
    "measured": 6,
    "withVolume": 7
