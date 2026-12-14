@@ -17,10 +17,10 @@
    "withVolume": 9
   },
   "기초연금": {
-   "at": "2026-12-07",
+   "at": "2026-12-14",
    "added": [],
-   "measured": 1,
-   "withVolume": 1
+   "measured": 2,
+   "withVolume": 2
   },
   "주휴수당": {
    "at": "2026-12-08",
@@ -35,10 +35,10 @@
    "withVolume": 3
   },
   "퇴직금": {
-   "at": "2026-12-05",
+   "at": "2026-12-14",
    "added": [],
-   "measured": 4,
-   "withVolume": 4
+   "measured": 5,
+   "withVolume": 5
   },
   "청년월세": {
    "at": "2026-12-12",
@@ -178,10 +178,10 @@
    "withVolume": 0
   },
   "디딤돌대출": {
-   "at": "2026-12-05",
+   "at": "2026-12-14",
    "added": [],
-   "measured": 1,
-   "withVolume": 1
+   "measured": 2,
+   "withVolume": 2
   },
   "버팀목전세자금대출": {
    "at": "2026-12-11",
@@ -192,7 +192,7 @@
    "withVolume": 2
   },
   "비상금대출": {
-   "at": "2026-12-05",
+   "at": "2026-12-14",
    "added": [],
    "measured": 0,
    "withVolume": 0
@@ -204,13 +204,13 @@
    "withVolume": 0
   },
   "신용점수 올리기": {
-   "at": "2026-12-06",
+   "at": "2026-12-14",
    "added": [],
    "measured": 0,
    "withVolume": 0
   },
   "실손보험 청구": {
-   "at": "2026-12-06",
+   "at": "2026-12-14",
    "added": [],
    "measured": 1,
    "withVolume": 1
