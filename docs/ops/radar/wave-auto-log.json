@@ -77,7 +77,7 @@
    "withVolume": 1
   },
   "아동수당": {
-   "at": "2026-12-06",
+   "at": "2026-12-15",
    "added": [],
    "measured": 3,
    "withVolume": 3
@@ -96,7 +96,7 @@
    "manual": true
   },
   "청약통장": {
-   "at": "2026-12-06",
+   "at": "2026-12-15",
    "added": [],
    "measured": 1,
    "withVolume": 1
@@ -216,8 +216,10 @@
    "withVolume": 1
   },
   "연차수당": {
-   "at": "2026-12-06",
-   "added": [],
+   "at": "2026-12-15",
+   "added": [
+    "연차수당 지급일"
+   ],
    "measured": 3,
    "withVolume": 3
   },
@@ -234,10 +236,10 @@
    "withVolume": 2
   },
   "자동차세 연납": {
-   "at": "2026-12-08",
+   "at": "2026-12-15",
    "added": [],
-   "measured": 2,
-   "withVolume": 2
+   "measured": 3,
+   "withVolume": 3
   },
   "재산세": {
    "at": "2026-12-13",
@@ -252,12 +254,12 @@
    "withVolume": 1
   },
   "조기재취업수당": {
-   "at": "2026-12-06",
+   "at": "2026-12-15",
    "added": [
-    "조기재취업수당 금액"
+    "조기재취업수당 조건"
    ],
-   "measured": 2,
-   "withVolume": 2
+   "measured": 1,
+   "withVolume": 1
   },
   "종부세": {
    "at": "2026-12-13",
@@ -430,6 +432,12 @@
    "added": [],
    "measured": 6,
    "withVolume": 7
+  },
+  "연금소득세": {
+   "at": "2026-12-15",
+   "added": [],
+   "measured": 0,
+   "withVolume": 0
   }
  }
 }
