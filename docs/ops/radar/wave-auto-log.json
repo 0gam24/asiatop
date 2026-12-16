@@ -11,10 +11,10 @@
    "withVolume": 3
   },
   "실업급여": {
-   "at": "2026-12-08",
+   "at": "2026-12-17",
    "added": [],
    "measured": 6,
-   "withVolume": 9
+   "withVolume": 12
   },
   "기초연금": {
    "at": "2026-12-14",
@@ -23,7 +23,7 @@
    "withVolume": 2
   },
   "주휴수당": {
-   "at": "2026-12-08",
+   "at": "2026-12-17",
    "added": [],
    "measured": 2,
    "withVolume": 2
@@ -153,7 +153,7 @@
    "withVolume": 8
   },
   "실손보험": {
-   "at": "2026-12-07",
+   "at": "2026-12-17",
    "added": [],
    "measured": 2,
    "withVolume": 2
@@ -223,7 +223,7 @@
    "withVolume": 3
   },
   "원천징수영수증": {
-   "at": "2026-12-07",
+   "at": "2026-12-17",
    "added": [],
    "measured": 2,
    "withVolume": 2
@@ -247,10 +247,10 @@
    "withVolume": 5
   },
   "전세사기": {
-   "at": "2026-12-07",
+   "at": "2026-12-17",
    "added": [],
-   "measured": 1,
-   "withVolume": 1
+   "measured": 0,
+   "withVolume": 0
   },
   "조기재취업수당": {
    "at": "2026-12-15",
@@ -311,7 +311,7 @@
    "withVolume": 0
   },
   "ISA 계좌": {
-   "at": "2026-12-08",
+   "at": "2026-12-17",
    "added": [],
    "measured": 3,
    "withVolume": 3
