@@ -121,10 +121,12 @@
    "withVolume": 1
   },
   "청년미래적금": {
-   "at": "2026-12-11",
-   "added": [],
-   "measured": 6,
-   "withVolume": 7
+   "at": "2026-12-18",
+   "added": [
+    "청년미래적금 신청기간"
+   ],
+   "measured": 5,
+   "withVolume": 5
   },
   "청년도약계좌": {
    "at": "2026-12-13",
@@ -165,7 +167,7 @@
    "withVolume": 0
   },
   "국민연금 보험료": {
-   "at": "2026-12-10",
+   "at": "2026-12-18",
    "added": [],
    "measured": 0,
    "withVolume": 0
@@ -197,7 +199,7 @@
    "withVolume": 0
   },
   "신용점수": {
-   "at": "2026-12-10",
+   "at": "2026-12-18",
    "added": [],
    "measured": 0,
    "withVolume": 0
@@ -267,19 +269,19 @@
    "withVolume": 7
   },
   "주민등록등본 발급": {
-   "at": "2026-12-09",
+   "at": "2026-12-18",
    "added": [],
    "measured": 0,
    "withVolume": 0
   },
   "청년월세지원": {
-   "at": "2026-12-10",
+   "at": "2026-12-18",
    "added": [],
-   "measured": 4,
-   "withVolume": 4
+   "measured": 5,
+   "withVolume": 5
   },
   "퇴사 후 건강보험": {
-   "at": "2026-12-10",
+   "at": "2026-12-18",
    "added": [],
    "measured": 0,
    "withVolume": 0
