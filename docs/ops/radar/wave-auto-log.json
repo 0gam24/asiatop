@@ -47,7 +47,7 @@
    "withVolume": 1
   },
   "전입신고": {
-   "at": "2026-12-12",
+   "at": "2026-12-20",
    "added": [],
    "measured": 3,
    "withVolume": 3
@@ -99,26 +99,26 @@
    "withVolume": 1
   },
   "건강보험료": {
-   "at": "2026-12-12",
+   "at": "2026-12-20",
    "added": [],
    "measured": 6,
    "withVolume": 7
   },
   "근로장려금": {
-   "at": "2026-12-13",
+   "at": "2026-12-20",
    "added": [],
    "measured": 6,
-   "withVolume": 7
+   "withVolume": 10
   },
   "자동차세": {
    "at": "2026-10-07",
    "manual": true
   },
   "전세보증보험": {
-   "at": "2026-12-12",
+   "at": "2026-12-20",
    "added": [],
-   "measured": 1,
-   "withVolume": 1
+   "measured": 2,
+   "withVolume": 2
   },
   "청년미래적금": {
    "at": "2026-12-18",
@@ -141,7 +141,7 @@
    "withVolume": 3
   },
   "종합소득세": {
-   "at": "2026-12-12",
+   "at": "2026-12-20",
    "added": [],
    "measured": 2,
    "withVolume": 2
@@ -305,7 +305,7 @@
    "withVolume": 3
   },
   "ETF 추천": {
-   "at": "2026-12-11",
+   "at": "2026-12-20",
    "added": [],
    "measured": 0,
    "withVolume": 0
