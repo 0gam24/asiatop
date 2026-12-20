@@ -17,10 +17,10 @@
    "withVolume": 12
   },
   "기초연금": {
-   "at": "2026-12-14",
+   "at": "2026-12-21",
    "added": [],
-   "measured": 2,
-   "withVolume": 2
+   "measured": 3,
+   "withVolume": 3
   },
   "주휴수당": {
    "at": "2026-12-17",
@@ -29,10 +29,10 @@
    "withVolume": 2
   },
   "최저임금": {
-   "at": "2026-12-12",
+   "at": "2026-12-21",
    "added": [],
-   "measured": 3,
-   "withVolume": 3
+   "measured": 4,
+   "withVolume": 4
   },
   "퇴직금": {
    "at": "2026-12-14",
@@ -41,7 +41,7 @@
    "withVolume": 5
   },
   "청년월세": {
-   "at": "2026-12-12",
+   "at": "2026-12-21",
    "added": [],
    "measured": 1,
    "withVolume": 1
@@ -173,7 +173,7 @@
    "withVolume": 0
   },
   "권고사직": {
-   "at": "2026-12-13",
+   "at": "2026-12-21",
    "added": [],
    "measured": 0,
    "withVolume": 0
@@ -229,7 +229,7 @@
    "withVolume": 2
   },
   "자녀장려금": {
-   "at": "2026-12-13",
+   "at": "2026-12-21",
    "added": [],
    "measured": 2,
    "withVolume": 2
@@ -241,7 +241,7 @@
    "withVolume": 3
   },
   "재산세": {
-   "at": "2026-12-13",
+   "at": "2026-12-21",
    "added": [],
    "measured": 5,
    "withVolume": 5
