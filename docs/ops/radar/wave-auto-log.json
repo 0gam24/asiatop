@@ -129,7 +129,7 @@
    "withVolume": 5
   },
   "청년도약계좌": {
-   "at": "2026-12-13",
+   "at": "2026-12-22",
    "added": [],
    "measured": 0,
    "withVolume": 0
@@ -179,7 +179,7 @@
    "withVolume": 0
   },
   "디딤돌대출": {
-   "at": "2026-12-14",
+   "at": "2026-12-22",
    "added": [],
    "measured": 2,
    "withVolume": 2
@@ -191,7 +191,7 @@
    "withVolume": 1
   },
   "비상금대출": {
-   "at": "2026-12-14",
+   "at": "2026-12-22",
    "added": [],
    "measured": 0,
    "withVolume": 0
@@ -203,7 +203,7 @@
    "withVolume": 0
   },
   "신용점수 올리기": {
-   "at": "2026-12-14",
+   "at": "2026-12-22",
    "added": [],
    "measured": 0,
    "withVolume": 0
@@ -235,10 +235,12 @@
    "withVolume": 2
   },
   "자동차세 연납": {
-   "at": "2026-12-15",
-   "added": [],
-   "measured": 3,
-   "withVolume": 3
+   "at": "2026-12-22",
+   "added": [
+    "자동차세 연납 할인율"
+   ],
+   "measured": 5,
+   "withVolume": 5
   },
   "재산세": {
    "at": "2026-12-21",
@@ -261,10 +263,10 @@
    "withVolume": 1
   },
   "종부세": {
-   "at": "2026-12-13",
+   "at": "2026-12-22",
    "added": [],
    "measured": 6,
-   "withVolume": 7
+   "withVolume": 8
   },
   "주민등록등본 발급": {
    "at": "2026-12-18",
