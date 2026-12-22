@@ -35,10 +35,10 @@
    "withVolume": 4
   },
   "퇴직금": {
-   "at": "2026-12-14",
+   "at": "2026-12-23",
    "added": [],
-   "measured": 5,
-   "withVolume": 5
+   "measured": 6,
+   "withVolume": 6
   },
   "청년월세": {
    "at": "2026-12-21",
@@ -75,10 +75,10 @@
    "withVolume": 0
   },
   "아동수당": {
-   "at": "2026-12-15",
+   "at": "2026-12-23",
    "added": [],
-   "measured": 3,
-   "withVolume": 3
+   "measured": 2,
+   "withVolume": 2
   },
   "부모급여": {
    "at": "2026-12-16",
@@ -147,12 +147,10 @@
    "withVolume": 2
   },
   "연말정산": {
-   "at": "2026-12-16",
-   "added": [
-    "연말정산 지급일"
-   ],
+   "at": "2026-12-23",
+   "added": [],
    "measured": 6,
-   "withVolume": 8
+   "withVolume": 6
   },
   "실손보험": {
    "at": "2026-12-17",
@@ -161,7 +159,7 @@
    "withVolume": 2
   },
   "부가세 신고": {
-   "at": "2026-12-16",
+   "at": "2026-12-23",
    "added": [],
    "measured": 0,
    "withVolume": 0
@@ -209,7 +207,7 @@
    "withVolume": 0
   },
   "실손보험 청구": {
-   "at": "2026-12-14",
+   "at": "2026-12-23",
    "added": [],
    "measured": 1,
    "withVolume": 1
@@ -287,7 +285,7 @@
    "withVolume": 0
   },
   "햇살론": {
-   "at": "2026-12-16",
+   "at": "2026-12-23",
    "added": [],
    "measured": 0,
    "withVolume": 0
