@@ -93,7 +93,7 @@
    "manual": true
   },
   "청약통장": {
-   "at": "2026-12-15",
+   "at": "2026-12-24",
    "added": [],
    "measured": 1,
    "withVolume": 1
@@ -213,12 +213,10 @@
    "withVolume": 1
   },
   "연차수당": {
-   "at": "2026-12-15",
-   "added": [
-    "연차수당 지급일"
-   ],
-   "measured": 3,
-   "withVolume": 3
+   "at": "2026-12-24",
+   "added": [],
+   "measured": 2,
+   "withVolume": 2
   },
   "원천징수영수증": {
    "at": "2026-12-17",
@@ -253,12 +251,10 @@
    "withVolume": 0
   },
   "조기재취업수당": {
-   "at": "2026-12-15",
-   "added": [
-    "조기재취업수당 조건"
-   ],
-   "measured": 1,
-   "withVolume": 1
+   "at": "2026-12-24",
+   "added": [],
+   "measured": 0,
+   "withVolume": 0
   },
   "종부세": {
    "at": "2026-12-22",
@@ -381,7 +377,7 @@
    "withVolume": 0
   },
   "전월세": {
-   "at": "2026-11-17",
+   "at": "2026-12-24",
    "added": [],
    "measured": 4,
    "withVolume": 4
@@ -437,6 +433,18 @@
    "added": [],
    "measured": 0,
    "withVolume": 0
+  },
+  "국민역량계좌": {
+   "at": "2026-12-24",
+   "added": [],
+   "measured": 0,
+   "withVolume": 0
+  },
+  "실손보험료": {
+   "at": "2026-12-24",
+   "added": [],
+   "measured": 1,
+   "withVolume": 1
   }
  }
 }
