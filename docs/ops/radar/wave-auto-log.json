@@ -23,7 +23,7 @@
    "withVolume": 3
   },
   "주휴수당": {
-   "at": "2026-12-17",
+   "at": "2026-12-26",
    "added": [],
    "measured": 2,
    "withVolume": 2
@@ -161,7 +161,7 @@
    "withVolume": 0
   },
   "국민연금 보험료": {
-   "at": "2026-12-18",
+   "at": "2026-12-26",
    "added": [],
    "measured": 0,
    "withVolume": 0
@@ -191,7 +191,7 @@
    "withVolume": 0
   },
   "신용점수": {
-   "at": "2026-12-18",
+   "at": "2026-12-26",
    "added": [],
    "measured": 0,
    "withVolume": 0
@@ -215,7 +215,7 @@
    "withVolume": 2
   },
   "원천징수영수증": {
-   "at": "2026-12-17",
+   "at": "2026-12-26",
    "added": [],
    "measured": 2,
    "withVolume": 2
@@ -241,10 +241,12 @@
    "withVolume": 5
   },
   "전세사기": {
-   "at": "2026-12-17",
-   "added": [],
-   "measured": 0,
-   "withVolume": 0
+   "at": "2026-12-26",
+   "added": [
+    "전세사기 변호사"
+   ],
+   "measured": 1,
+   "withVolume": 1
   },
   "조기재취업수당": {
    "at": "2026-12-24",
@@ -303,10 +305,13 @@
    "withVolume": 0
   },
   "ISA 계좌": {
-   "at": "2026-12-17",
-   "added": [],
-   "measured": 3,
-   "withVolume": 3
+   "at": "2026-12-26",
+   "added": [
+    "ISA 계좌 추천",
+    "ISA 계좌 출금"
+   ],
+   "measured": 4,
+   "withVolume": 4
   },
   "청년일자리도약장려금": {
    "at": "2026-10-13",
