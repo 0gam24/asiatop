@@ -5,7 +5,7 @@
  ],
  "terms": {
   "국민연금": {
-   "at": "2026-12-19",
+   "at": "2026-12-27",
    "added": [],
    "measured": 5,
    "withVolume": 5
@@ -53,8 +53,10 @@
    "withVolume": 3
   },
   "여권 재발급": {
-   "at": "2026-12-19",
-   "added": [],
+   "at": "2026-12-27",
+   "added": [
+    "여권 재발급 준비물"
+   ],
    "measured": 5,
    "withVolume": 5
   },
@@ -179,7 +181,7 @@
    "withVolume": 2
   },
   "버팀목전세자금대출": {
-   "at": "2026-12-19",
+   "at": "2026-12-27",
    "added": [],
    "measured": 1,
    "withVolume": 1
@@ -261,19 +263,19 @@
    "withVolume": 8
   },
   "주민등록등본 발급": {
-   "at": "2026-12-18",
+   "at": "2026-12-27",
    "added": [],
    "measured": 0,
    "withVolume": 0
   },
   "청년월세지원": {
-   "at": "2026-12-18",
+   "at": "2026-12-27",
    "added": [],
-   "measured": 5,
-   "withVolume": 5
+   "measured": 4,
+   "withVolume": 4
   },
   "퇴사 후 건강보험": {
-   "at": "2026-12-18",
+   "at": "2026-12-27",
    "added": [],
    "measured": 0,
    "withVolume": 0
