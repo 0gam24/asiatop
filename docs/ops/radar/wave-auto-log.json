@@ -17,10 +17,10 @@
    "withVolume": 9
   },
   "기초연금": {
-   "at": "2026-12-21",
+   "at": "2026-12-28",
    "added": [],
-   "measured": 3,
-   "withVolume": 3
+   "measured": 2,
+   "withVolume": 2
   },
   "주휴수당": {
    "at": "2026-12-26",
@@ -61,10 +61,10 @@
    "withVolume": 5
   },
   "운전면허 갱신": {
-   "at": "2026-12-19",
+   "at": "2026-12-28",
    "added": [],
    "measured": 6,
-   "withVolume": 6
+   "withVolume": 7
   },
   "주민등록등본": {
    "at": "2026-10-07",
@@ -99,16 +99,16 @@
    "withVolume": 1
   },
   "건강보험료": {
-   "at": "2026-12-20",
+   "at": "2026-12-28",
    "added": [],
    "measured": 6,
    "withVolume": 7
   },
   "근로장려금": {
-   "at": "2026-12-20",
+   "at": "2026-12-28",
    "added": [],
    "measured": 6,
-   "withVolume": 10
+   "withVolume": 9
   },
   "자동차세": {
    "at": "2026-10-07",
@@ -287,18 +287,18 @@
    "withVolume": 0
   },
   "햇살론유스": {
-   "at": "2026-12-19",
-   "added": [],
-   "measured": 0,
-   "withVolume": 0
+   "at": "2026-12-28",
+   "added": [
+    "햇살론유스 신청방법"
+   ],
+   "measured": 1,
+   "withVolume": 1
   },
   "확정일자": {
-   "at": "2026-12-19",
-   "added": [
-    "확정일자 서류"
-   ],
-   "measured": 3,
-   "withVolume": 3
+   "at": "2026-12-28",
+   "added": [],
+   "measured": 2,
+   "withVolume": 2
   },
   "ETF 추천": {
    "at": "2026-12-20",
