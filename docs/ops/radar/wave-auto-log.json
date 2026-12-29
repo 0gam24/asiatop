@@ -77,10 +77,10 @@
    "withVolume": 0
   },
   "아동수당": {
-   "at": "2026-12-23",
+   "at": "2026-12-30",
    "added": [],
-   "measured": 2,
-   "withVolume": 2
+   "measured": 3,
+   "withVolume": 3
   },
   "부모급여": {
    "at": "2026-12-25",
@@ -145,7 +145,7 @@
    "withVolume": 2
   },
   "연말정산": {
-   "at": "2026-12-23",
+   "at": "2026-12-30",
    "added": [],
    "measured": 6,
    "withVolume": 6
@@ -157,7 +157,7 @@
    "withVolume": 1
   },
   "부가세 신고": {
-   "at": "2026-12-23",
+   "at": "2026-12-30",
    "added": [],
    "measured": 0,
    "withVolume": 0
@@ -169,7 +169,7 @@
    "withVolume": 0
   },
   "권고사직": {
-   "at": "2026-12-21",
+   "at": "2026-12-30",
    "added": [],
    "measured": 0,
    "withVolume": 0
@@ -279,10 +279,10 @@
    "withVolume": 0
   },
   "햇살론": {
-   "at": "2026-12-23",
+   "at": "2026-12-30",
    "added": [],
-   "measured": 0,
-   "withVolume": 0
+   "measured": 2,
+   "withVolume": 2
   },
   "햇살론유스": {
    "at": "2026-12-28",
@@ -299,7 +299,7 @@
    "withVolume": 2
   },
   "ETF 추천": {
-   "at": "2026-12-20",
+   "at": "2026-12-30",
    "added": [],
    "measured": 0,
    "withVolume": 0
