@@ -47,10 +47,10 @@
    "withVolume": 1
   },
   "전입신고": {
-   "at": "2026-12-20",
+   "at": "2026-12-29",
    "added": [],
-   "measured": 3,
-   "withVolume": 3
+   "measured": 4,
+   "withVolume": 4
   },
   "여권 재발급": {
    "at": "2026-12-27",
@@ -115,7 +115,7 @@
    "manual": true
   },
   "전세보증보험": {
-   "at": "2026-12-20",
+   "at": "2026-12-29",
    "added": [],
    "measured": 2,
    "withVolume": 2
@@ -139,7 +139,7 @@
    "withVolume": 3
   },
   "종합소득세": {
-   "at": "2026-12-20",
+   "at": "2026-12-29",
    "added": [],
    "measured": 2,
    "withVolume": 2
@@ -223,18 +223,16 @@
    "withVolume": 2
   },
   "자녀장려금": {
-   "at": "2026-12-21",
+   "at": "2026-12-29",
    "added": [],
    "measured": 2,
    "withVolume": 2
   },
   "자동차세 연납": {
-   "at": "2026-12-22",
-   "added": [
-    "자동차세 연납 할인율"
-   ],
-   "measured": 5,
-   "withVolume": 5
+   "at": "2026-12-29",
+   "added": [],
+   "measured": 4,
+   "withVolume": 4
   },
   "재산세": {
    "at": "2026-12-21",
@@ -448,6 +446,12 @@
    "added": [],
    "measured": 1,
    "withVolume": 1
+  },
+  "연금계좌 세액공제": {
+   "at": "2026-12-29",
+   "added": [],
+   "measured": 0,
+   "withVolume": 0
   }
  }
 }
