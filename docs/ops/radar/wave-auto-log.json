@@ -29,10 +29,10 @@
    "withVolume": 2
   },
   "최저임금": {
-   "at": "2026-12-21",
+   "at": "2026-12-31",
    "added": [],
-   "measured": 4,
-   "withVolume": 4
+   "measured": 3,
+   "withVolume": 3
   },
   "퇴직금": {
    "at": "2026-12-23",
@@ -41,10 +41,10 @@
    "withVolume": 6
   },
   "청년월세": {
-   "at": "2026-12-21",
+   "at": "2026-12-31",
    "added": [],
-   "measured": 1,
-   "withVolume": 1
+   "measured": 2,
+   "withVolume": 2
   },
   "전입신고": {
    "at": "2026-12-29",
@@ -175,10 +175,10 @@
    "withVolume": 0
   },
   "디딤돌대출": {
-   "at": "2026-12-22",
+   "at": "2026-12-31",
    "added": [],
-   "measured": 2,
-   "withVolume": 2
+   "measured": 3,
+   "withVolume": 3
   },
   "버팀목전세자금대출": {
    "at": "2026-12-27",
@@ -187,7 +187,7 @@
    "withVolume": 1
   },
   "비상금대출": {
-   "at": "2026-12-22",
+   "at": "2026-12-31",
    "added": [],
    "measured": 0,
    "withVolume": 0
@@ -235,7 +235,7 @@
    "withVolume": 4
   },
   "재산세": {
-   "at": "2026-12-21",
+   "at": "2026-12-31",
    "added": [],
    "measured": 5,
    "withVolume": 5
@@ -452,6 +452,12 @@
    "added": [],
    "measured": 0,
    "withVolume": 0
+  },
+  "소득세": {
+   "at": "2026-12-31",
+   "added": [],
+   "measured": 2,
+   "withVolume": 2
   }
  }
 }
