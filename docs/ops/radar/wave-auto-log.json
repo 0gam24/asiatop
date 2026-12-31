@@ -121,19 +121,19 @@
    "withVolume": 2
   },
   "청년미래적금": {
-   "at": "2026-12-25",
+   "at": "2027-01-01",
    "added": [],
    "measured": 4,
    "withVolume": 4
   },
   "청년도약계좌": {
-   "at": "2026-12-22",
+   "at": "2027-01-01",
    "added": [],
    "measured": 0,
    "withVolume": 0
   },
   "연금저축": {
-   "at": "2026-12-25",
+   "at": "2027-01-01",
    "added": [],
    "measured": 3,
    "withVolume": 3
@@ -199,13 +199,13 @@
    "withVolume": 0
   },
   "신용점수 올리기": {
-   "at": "2026-12-22",
+   "at": "2027-01-01",
    "added": [],
    "measured": 0,
    "withVolume": 0
   },
   "실손보험 청구": {
-   "at": "2026-12-23",
+   "at": "2027-01-01",
    "added": [],
    "measured": 1,
    "withVolume": 1
@@ -255,10 +255,10 @@
    "withVolume": 0
   },
   "종부세": {
-   "at": "2026-12-22",
+   "at": "2027-01-01",
    "added": [],
    "measured": 6,
-   "withVolume": 8
+   "withVolume": 7
   },
   "주민등록등본 발급": {
    "at": "2026-12-27",
