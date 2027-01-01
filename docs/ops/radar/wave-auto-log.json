@@ -35,10 +35,12 @@
    "withVolume": 3
   },
   "퇴직금": {
-   "at": "2026-12-23",
-   "added": [],
-   "measured": 6,
-   "withVolume": 6
+   "at": "2027-01-02",
+   "added": [
+    "퇴직금 지급일"
+   ],
+   "measured": 5,
+   "withVolume": 5
   },
   "청년월세": {
    "at": "2026-12-31",
@@ -71,7 +73,7 @@
    "manual": true
   },
   "본인부담상한제": {
-   "at": "2026-12-25",
+   "at": "2027-01-02",
    "added": [],
    "measured": 0,
    "withVolume": 0
@@ -93,7 +95,7 @@
    "manual": true
   },
   "청약통장": {
-   "at": "2026-12-24",
+   "at": "2027-01-02",
    "added": [],
    "measured": 1,
    "withVolume": 1
@@ -211,7 +213,7 @@
    "withVolume": 1
   },
   "연차수당": {
-   "at": "2026-12-24",
+   "at": "2027-01-02",
    "added": [],
    "measured": 2,
    "withVolume": 2
@@ -249,7 +251,7 @@
    "withVolume": 1
   },
   "조기재취업수당": {
-   "at": "2026-12-24",
+   "at": "2027-01-02",
    "added": [],
    "measured": 0,
    "withVolume": 0
@@ -305,13 +307,10 @@
    "withVolume": 0
   },
   "ISA 계좌": {
-   "at": "2026-12-26",
-   "added": [
-    "ISA 계좌 추천",
-    "ISA 계좌 출금"
-   ],
-   "measured": 4,
-   "withVolume": 4
+   "at": "2027-01-02",
+   "added": [],
+   "measured": 3,
+   "withVolume": 3
   },
   "청년일자리도약장려금": {
    "at": "2026-10-13",
